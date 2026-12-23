@@ -58,6 +58,20 @@ Mục lục: từ điển KPI · ngưỡng có nguồn và ngưỡng kinh nghi�
 | Chi phí mỗi người nhớ | Chi phí / (Người tiếp cận × Tỷ lệ nhớ) | Thấp | 55 |
 | Tốc độ phễu | Cơ hội × Tỷ lệ thắng × Giá trị hợp đồng / Chu kỳ bán | Cao | 56 |
 | Tỷ lệ giữ chân ngày 30 | Người còn dùng ở ngày 30 / Người cài đặt | Cao | 57 |
+| Tỷ lệ được chọn trong hộp trả lời | Câu hỏi được dẫn / Câu hỏi có hộp trả lời | Tăng | 58 |
+| Tỷ lệ hiện diện trong tìm kiếm mạng xã hội | Từ khóa có nội dung nhắc thương hiệu trong 10 kết quả đầu / Tổng từ khóa | Tăng | 59 |
+| Tỷ lệ tải từ từ khóa ngành hàng | Lượt tải / Lượt hiển thị duy nhất của từ khóa ngành hàng | Tăng | 60 |
+| Độ đầy đủ dữ liệu sản phẩm | Số mã có đủ thuộc tính bắt buộc / Tổng số mã | Tăng | 61 |
+| Tỷ trọng kệ hàng tự nhiên trên sàn | Vị trí tự nhiên của thương hiệu / Tổng vị trí tự nhiên quan sát | Tăng | 62 |
+| TACoS | Chi quảng cáo trên sàn / Tổng doanh thu thuần của gian hàng | Ổn định hoặc giảm khi doanh thu tăng | 63 |
+| Mức nâng tuyệt đối (brand lift) | Tỷ lệ nhóm xem − Tỷ lệ nhóm đối chứng | Dương, khoảng tin cậy không chứa 0 | 64 |
+| Tỷ lệ tin nghi giả tái xuất | Tin xuất hiện lại trong 30 ngày / Tin đã gỡ | Giảm | 65 |
+| Tỷ lệ mang thông điệp | Bài có thông điệp chính / Tổng số bài | Tăng | 66 |
+| Tỷ lệ mã có từ 5 đánh giá | Số mã có ít nhất 5 đánh giá thật / Tổng số mã | Tăng | 67 |
+| Chi phí mỗi mẫu thắng | Tổng chi phí sản xuất / Số mẫu thắng | Giảm | 68 |
+| Tỷ lệ nhận diện khách | Đơn có mã khách dùng được / Tổng số đơn | Tăng | 69 |
+| Lợi nhuận tăng thêm của ưu đãi | Khách × Mức tăng thêm × Đóng góp − Chi phí ưu đãi và tin | Dương | 70 |
+| Nhịp chi | Chi lũy kế / Kế hoạch lũy kế | Gần 100% | 71 |
 | GIVT, SIVT | Impression không hợp lệ từng loại / Tổng impression | Thấp | 19 |
 
 ## Ngưỡng có nguồn và ngưỡng kinh nghiệm
@@ -67,6 +81,8 @@ Mục lục: từ điển KPI · ngưỡng có nguồn và ngưỡng kinh nghi�
 | LCP 2,5 giây; INP 200 ms; CLS 0,1 ở phân vị 75 | Chuẩn | Google [6] |
 | Viewability: 50% điểm ảnh trong 1 giây (hiển thị), 2 giây (video) | Chuẩn | MRC [22] |
 | Báo spam dưới 0,1%, không chạm 0,3% | Chuẩn | Google [23] |
+| Khoảng 2.000 phản hồi mỗi chỉ số brand lift với chiến dịch mạnh, 4.100 ở ngân sách tối thiểu | Khuyến nghị của công cụ | Google [110] |
+| Khả năng mua cao nhất ở mức 4,0-4,7 sao | Nghiên cứu tại Mỹ, 2017 | Medill Spiegel [106]; không phải mục tiêu bắt buộc |
 | Tỷ lệ thương hiệu và kích hoạt 60:40, 62:38 | Chuẩn, phụ thuộc bối cảnh | Binet và Field [24][51] |
 | MMM: tối thiểu hai năm dữ liệu tuần, khoảng 10 quan sát mỗi biến | Khuyến nghị của công cụ | Robyn [20]; Meridian tránh đưa một con số tối thiểu duy nhất [19] |
 | Đưa tỷ trọng thương hiệu lên 35-40% | Kinh nghiệm | Bước đi trung gian cho doanh nghiệp minh hoạ |
@@ -77,13 +93,18 @@ Mục lục: từ điển KPI · ngưỡng có nguồn và ngưỡng kinh nghi�
 | Hệ số thận trọng 0,5-0,7 cho doanh thu tìm kiếm bỏ lỡ | Kinh nghiệm | |
 | Giữ 5-10% khách không gửi tin | Kinh nghiệm | Phải tính cỡ mẫu |
 | Chạy mỗi câu hỏi GEO 10 lần | Kinh nghiệm | Số lần phụ thuộc sai số mong muốn |
+| Họp khi kênh lệch nhịp chi trên 15% | Kinh nghiệm | Chỉnh theo quy mô ngân sách |
 
 ## Thuật ngữ viết tắt
 
 | Viết tắt | Viết đầy đủ | Nghĩa tiếng Việt |
 |----|------------|------------|
 | A/B test | A/B testing | Thử nghiệm so hai phiên bản |
+| ABM | Account-Based Marketing | Marketing theo danh sách tài khoản mục tiêu |
+| AEO | Answer Engine Optimisation | Tối ưu để được chọn trong hộp trả lời của công cụ tìm kiếm |
 | AI Overviews | AI Overviews | Phần tóm tắt do AI tạo trên trang kết quả của Google |
+| ASO | App Store Optimisation | Tối ưu cho kho ứng dụng |
+| AVE | Advertising Value Equivalent | Giá trị quảng cáo tương đương, không nên dùng để đo PR |
 | BDI, CDI | Brand / Category Development Index | Chỉ số phát triển thương hiệu, ngành hàng theo vùng |
 | CAC | Customer Acquisition Cost | Chi phí có một khách mới |
 | CDP | Customer Data Platform | Nền tảng dữ liệu khách hàng |
@@ -102,6 +123,7 @@ Mục lục: từ điển KPI · ngưỡng có nguồn và ngưỡng kinh nghi�
 | GA4 | Google Analytics 4 | Công cụ phân tích website của Google |
 | GEO | Generative Engine Optimization | Tối ưu để được trợ lý AI nhắc tới |
 | GMV | Gross Merchandise Value | Tổng giá trị hàng hóa |
+| GTIN | Global Trade Item Number | Mã số thương phẩm toàn cầu, thường in dưới mã vạch |
 | iROAS | Incremental ROAS | Doanh thu tăng thêm trên chi phí |
 | IVT | Invalid Traffic | Lưu lượng không hợp lệ |
 | KOC | Key Opinion Consumer | Người tiêu dùng có ảnh hưởng |
@@ -120,6 +142,8 @@ Mục lục: từ điển KPI · ngưỡng có nguồn và ngưỡng kinh nghi�
 | STP | Segmentation, Targeting, Positioning | Phân khúc, chọn mục tiêu, định vị |
 | SRM | Sample Ratio Mismatch | Lệch tỷ lệ mẫu |
 | TAM, SAM, SOM | Total / Serviceable / Obtainable Market | Tổng thị trường, phần phục vụ được, phần giành được |
+| TACoS | Total Advertising Cost of Sales | Chi quảng cáo trên tổng doanh thu của gian hàng |
+| UGC | User-Generated Content | Nội dung do khách tạo |
 | UTM | Urchin Tracking Module | Tham số ghi nguồn trên liên kết |
 | VoC | Voice of the Customer | Tiếng nói khách hàng |
 | WAPE, MASE | Weighted Absolute Percentage Error, Mean Absolute Scaled Error | Các thước đo sai số dự báo |
@@ -133,3 +157,5 @@ Mục lục: từ điển KPI · ngưỡng có nguồn và ngưỡng kinh nghi�
 - [23] Google: Email sender guidelines: https://support.google.com/a/answer/81126
 - [24] IPA: The next chapter for The Long and The Short of It: https://ipa.co.uk/knowledge/ipa-blog/the-next-chapter-for-the-long-and-the-short-of-it/
 - [51] IPA: Developing a post-Covid budgeting methodology: https://ipa.co.uk/knowledge/ipa-blog/developing-a-post-covid-budgeting-methodology/
+- [106] Medill Spiegel Research Center: How Online Reviews Influence Sales: https://spiegel.medill.northwestern.edu/how-online-reviews-influence-sales/
+- [110] Google Ads Help: trạng thái và chỉ số đo lường Lift: https://support.google.com/google-ads/answer/12383701

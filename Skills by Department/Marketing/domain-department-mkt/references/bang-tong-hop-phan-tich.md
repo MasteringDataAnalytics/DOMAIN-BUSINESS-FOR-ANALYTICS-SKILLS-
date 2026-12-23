@@ -1,4 +1,4 @@
-# Bảng tổng hợp 57 phân tích
+# Bảng tổng hợp 71 phân tích
 
 Dùng để chọn phân tích và lấy nhanh công thức chính. Chi tiết nằm ở `references/pt/PT-NN.md`.
 
@@ -77,7 +77,7 @@ Dùng để chọn phân tích và lấy nhanh công thức chính. Chi tiết n
 |---|---|---|---|---|
 | 39 | Chất lượng dữ liệu đo lường | Số liệu marketing đang dùng để ra quyết định khớp với đơn hàng thật tới đâu? | Tỷ lệ khớp đo lường | Đơn nguồn ghi nhận / Đơn hệ thống bán hàng |
 | 40 | So sánh mô hình ghi nhận và mức khai vượt của nền tảng | Các nền tảng quảng cáo đang nhận công cho bao nhiêu doanh thu so với thực tế? | Hệ số khai vượt | Doanh thu nền tảng báo / Doanh thu nội bộ |
-| 41 | Phần tăng thêm thật | Nếu tắt quảng cáo này thì mất bao nhiêu doanh thu? | iROAS | Doanh thu tăng thêm / Chi phí thử nghiệm |
+| 41 | Phần tăng thêm thật | Nếu tắt quảng cáo này thì mất bao nhiêu doanh thu? | GTIN | Global Trade Item Number | Mã số thương phẩm toàn cầu, thường in dưới mã vạch |
 | 42 | Mô hình hỗn hợp marketing | Mỗi kênh đóng góp bao nhiêu vào doanh thu, kể cả tác động trễ và phần không theo dõi được? | ROI theo mô hình | Doanh thu đóng góp / Chi phí kênh |
 | 43 | Thử nghiệm A/B | Phiên bản mới thật sự tốt hơn, hay kết quả chỉ là may rủi? | Chênh lệch CVR | CVR bản mới − CVR bản cũ, kèm khoảng tin cậy |
 | 44 | Dự báo nhu cầu và kịch bản ngân sách | Năm tới sẽ bán được bao nhiêu với từng mức ngân sách, và dự báo có đáng tin không? | WAPE | Tổng sai số tuyệt đối / Tổng thực tế |
@@ -104,6 +104,30 @@ Dùng để chọn phân tích và lấy nhanh công thức chính. Chi tiết n
 | 56 | Marketing cho khách hàng doanh nghiệp | Marketing mang về bao nhiêu hợp đồng thật cho đội kinh doanh, và cơ hội đang nghẽn ở bước nào? | Tốc độ phễu | Cơ hội × Tỷ lệ thắng × Giá trị / Chu kỳ bán |
 | 57 | Thu hút và giữ chân người dùng ứng dụng | Nguồn cài đặt nào mang về người dùng ở lại, và ứng dụng có đáng đầu tư tiếp không? | Tỷ lệ giữ chân ngày 30 | Người còn dùng ở ngày 30 / Người cài đặt |
 
+## Nhóm J. Công cụ trả lời (AEO), tìm kiếm mới và bán lẻ số
+
+| PT | Tên | Câu hỏi kinh doanh | Chỉ số chính | Công thức |
+|---|---|---|---|---|
+| 58 | Tối ưu công cụ trả lời (AEO) | Khi khách đặt câu hỏi trên Google, chuyên môn của thương hiệu có nằm trong hộp trả lời không? | Tỷ lệ được chọn trong hộp trả lời | Câu hỏi được dẫn / Câu hỏi có hộp trả lời |
+| 59 | Tìm kiếm trên mạng xã hội và video | Khi khách tìm sản phẩm trên TikTok, YouTube, họ thấy thương hiệu hay thấy đối thủ? | Tỷ lệ hiện diện trong tìm kiếm mạng xã hội | Từ khóa có nội dung nhắc thương hiệu trong 10 kết quả đầu / Tổng từ khóa |
+| 60 | Tối ưu kho ứng dụng (ASO) | Người vào kho ứng dụng có tìm thấy và chịu tải ứng dụng của mình không? | Tỷ lệ tải từ từ khóa ngành hàng | Lượt tải / Lượt hiển thị duy nhất của từ khóa ngành hàng |
+| 61 | Dữ liệu sản phẩm và mua sắm qua AI | Dữ liệu sản phẩm có đủ và đúng để Google, sàn và trợ lý AI gợi ý hàng của mình không? | Độ đầy đủ dữ liệu sản phẩm | Số mã có đủ thuộc tính bắt buộc / Tổng số mã |
+| 62 | Kệ hàng số và tìm kiếm trên sàn | Khi khách gõ từ khóa trên Shopee, TikTok Shop, thương hiệu chiếm bao nhiêu chỗ trên trang kết quả? | Tỷ trọng kệ hàng tự nhiên trên sàn | Vị trí tự nhiên của thương hiệu / Tổng vị trí tự nhiên quan sát |
+| 63 | Quảng cáo trên sàn (retail media) | Quảng cáo trong sàn tạo thêm đơn mới, hay chỉ trả tiền cho đơn đằng nào cũng có? | TACoS | Chi quảng cáo trên sàn / Tổng doanh thu thuần của gian hàng |
+
+## Nhóm K. Truyền thông thương hiệu, uy tín và dữ liệu khách hàng
+
+| PT | Tên | Câu hỏi kinh doanh | Chỉ số chính | Công thức |
+|---|---|---|---|---|
+| 64 | Kế hoạch truyền thông chéo kênh và brand lift | Chiến dịch thương hiệu tiếp cận bao nhiêu người thật, và có làm họ nhớ, thích thương hiệu hơn không? | Mức nâng tuyệt đối (brand lift) | Tỷ lệ nhóm xem − Tỷ lệ nhóm đối chứng |
+| 65 | Bảo vệ thương hiệu trực tuyến | Bao nhiêu gian hàng đang bán hàng giả, phá giá hoặc mạo danh thương hiệu, và xử lý có kịp không? | Tỷ lệ tin nghi giả tái xuất | Tin xuất hiện lại trong 30 ngày / Tin đã gỡ |
+| 66 | Quan hệ công chúng và báo chí | Bài báo về thương hiệu có mang đúng thông điệp và làm khách hành động không, hay chỉ nhiều bài? | Tỷ lệ mang thông điệp | Bài có thông điệp chính / Tổng số bài |
+| 67 | Đánh giá sản phẩm, nội dung khách tạo và cộng đồng | Đánh giá và cộng đồng của khách có đang giúp bán hàng, và sản phẩm nào còn thiếu bằng chứng từ người dùng? | Tỷ lệ mã có từ 5 đánh giá | Số mã có ít nhất 5 đánh giá thật / Tổng số mã |
+| 68 | Kinh tế sản xuất nội dung và mẫu quảng cáo | Mỗi mẫu quảng cáo thắng tốn bao nhiêu tiền, và cách sản xuất nào đáng làm thêm? | Chi phí mỗi mẫu thắng | Tổng chi phí sản xuất / Số mẫu thắng |
+| 69 | Dữ liệu bên thứ nhất và khả năng nhận diện khách | Doanh nghiệp nhận ra được bao nhiêu phần trăm khách của mình, và được phép dùng dữ liệu của bao nhiêu người? | Tỷ lệ nhận diện khách | Đơn có mã khách dùng được / Tổng số đơn |
+| 70 | Dự đoán hành vi và cá nhân hóa | Nên gửi ưu đãi cho ai để họ thật sự mua thêm, thay vì tặng tiền cho người đằng nào cũng mua? | Lợi nhuận tăng thêm của ưu đãi | Khách × Mức tăng thêm × Đóng góp − Chi phí ưu đãi và tin |
+| 71 | Giám sát nhịp chi và cảnh báo bất thường | Tháng này có tiêu vượt kế hoạch không, và khi số liệu lệch thì bao lâu mới phát hiện? | Nhịp chi | Chi lũy kế / Kế hoạch lũy kế |
+
 ## Bản đồ độ phủ
 
 | Góc nhìn | Câu hỏi | Phân tích |
@@ -113,13 +137,15 @@ Dùng để chọn phân tích và lấy nhanh công thức chính. Chi tiết n
 | Sản phẩm (Product) | Bán gì, mã nào nên giữ? | 51, 10, 46, 38 |
 | Giá (Price) | Giá nào có lãi nhất? | 49, 36 |
 | Phân phối (Place) | Khách mua được ở đâu? | 52, 35, 6, 33, 54 |
-| Truyền thông trả phí (Promotion) | Tiền quảng cáo có tạo thêm khách? | 14-19, 31, 55 |
-| Truyền thông sở hữu và lan truyền | Khách tự tìm tới không? | 12, 20-30 |
-| Con người và quy trình (People, Process) | Đội ngũ làm được và làm đúng không? | 13, 45, 47, 54 |
+| Truyền thông trả phí (Promotion) | Tiền quảng cáo có tạo thêm khách? | 14-19, 31, 55, 63, 64 |
+| Tìm kiếm và khám phá | Khách tìm ở Google, hộp trả lời, trợ lý AI, mạng xã hội, sàn, kho ứng dụng có thấy ta không? | 20-27, 58-62 |
+| Truyền thông sở hữu và lan truyền | Khách và báo chí có tự nói về ta không? | 12, 28-30, 66, 67 |
+| Bảo vệ thương hiệu | Hàng giả, phá giá, mạo danh có được xử lý không? | 65, 12, 47 |
+| Con người và quy trình (People, Process) | Đội ngũ làm được và làm đúng không? | 13, 45, 47, 54, 68, 71 |
 | Bằng chứng hữu hình (Physical evidence) | Điểm chạm có nhất quán không? | 11, 34, 52 |
-| Vòng đời khách hàng | Khách có ở lại và giới thiệu không? | 32, 34, 37, 38, 53, 57 |
-| Tài chính và kế hoạch | Marketing có tạo lợi nhuận không? | 1-4, 44, 48 |
-| Đo lường và nhân quả | Con số có đúng không? | 39-43 |
+| Vòng đời khách hàng | Khách có ở lại và giới thiệu không? | 32, 34, 37, 38, 53, 57, 67, 70 |
+| Tài chính và kế hoạch | Marketing có tạo lợi nhuận không? | 1-4, 44, 48, 71 |
+| Đo lường và nhân quả | Con số có đúng không? | 39-43, 64, 69 |
 | Mô hình kinh doanh riêng | Bán cho doanh nghiệp, qua chat, qua ứng dụng? | 54, 56, 57 |
 
 Ngoài phạm vi: marketing xuất khẩu theo từng nước, truyền thông nhà đầu tư, truyền thông tuyển dụng và marketing cho tổ chức phi lợi nhuận.

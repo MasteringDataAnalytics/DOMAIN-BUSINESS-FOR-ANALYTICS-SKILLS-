@@ -55,3 +55,28 @@ Gốc của cây là **giá trị cải thiện đạt được trong năm**, b�
 Gốc của cây là **doanh thu thương hiệu**, bằng quy mô thị trường nhân thị phần (PT 50). Đi xuống, doanh thu gồm hai đường. Đường bán trực tiếp bằng số khách mua × số đơn mỗi khách × giá trị đơn, chịu tác động của danh mục sản phẩm (PT 51) và chương trình thành viên (PT 53). Đường qua đối tác bằng số điểm bán × doanh thu mỗi điểm (PT 52, 56). Hàng dưới là các kênh hỗ trợ: truyền thông ngoài kênh số giúp nhiều người biết hơn, chat giúp chốt đơn, ứng dụng giúp khách quay lại.
 
 **Ví dụ truy vết (minh họa).** Doanh thu của Thương hiệu Minh Họa tăng 50 tỷ đồng. PT 50 cho thấy 25,7 tỷ là do thị trường tự tăng, phần giành được là 24,3 tỷ. Đi theo đường bán trực tiếp, nhóm sản phẩm mới đang âm 1,9 tỷ sau marketing (PT 51). Đi theo đường đối tác, hết hàng ở chuỗi làm mất tối đa 1,38 tỷ (PT 52). Kết luận: đặt mốc dừng cho sản phẩm mới, sửa hết hàng trước khi mở thêm điểm bán.
+
+## Nhóm J. Công cụ trả lời (AEO), tìm kiếm mới và bán lẻ số
+
+Gốc của cây là **doanh thu từ người chủ động tìm**. Nhánh thứ nhất là tìm trên Google và mạng xã hội: số lần thương hiệu được thấy (PT 58, 59) nhân tỷ lệ bấm (PT 21) và doanh thu mỗi lượt ghé (PT 33). Nhánh thứ hai là tìm trên sàn: số lần sản phẩm được thấy nhờ vị trí tự nhiên (PT 62) và quảng cáo (PT 63), nhân tỷ lệ bấm và doanh thu mỗi lượt. Dữ liệu sản phẩm (PT 61) nằm dưới cả hai nhánh, vì dữ liệu sai làm sản phẩm bị ẩn ở mọi nơi.
+
+**Ví dụ truy vết (minh họa).** Thương hiệu Minh Họa thấy doanh thu Shopee phụ thuộc quảng cáo. PT 62 cho thấy 24 trong 66 vị trí trên trang kết quả là vị trí mua, tỷ trọng tự nhiên chỉ 8,8%. PT 63 cho thấy quảng cáo từ khóa thương hiệu có ROAS 11,0 nhưng phần tăng thêm chỉ 0,9. Lần xuống PT 61, 14 mã đang bị từ chối vì dữ liệu sai. Kết luận: sửa dữ liệu và trang sản phẩm trước, rồi chuyển tiền sang từ khóa ngành hàng.
+
+### SEO, AEO, GEO khác nhau thế nào?
+
+| Lớp tìm kiếm | Khách thấy ở đâu | Chỉ số chính | Phân tích |
+|---|---|---|---|
+| SEO (tối ưu công cụ tìm kiếm) | Danh sách kết quả của Google | Lượt hiển thị, tỷ lệ bấm | PT 20-24 |
+| AEO (tối ưu công cụ trả lời) | AI Overviews, đoạn trích nổi bật, Mọi người cũng hỏi | Tỷ lệ được chọn làm nguồn | PT 58 |
+| GEO (tối ưu cho trợ lý AI) | ChatGPT, Gemini, AI Mode | Tỷ lệ được nhắc, được dẫn | PT 25-27 |
+| Tìm trên mạng xã hội | TikTok, YouTube, Facebook | Tỷ lệ hiện diện | PT 59 |
+| ASO (tối ưu kho ứng dụng) | App Store, Google Play | Tỷ lệ tải theo nguồn | PT 60 |
+| Tìm trên sàn | Shopee, TikTok Shop | Tỷ trọng kệ hàng | PT 62 |
+
+: Bảng 11.1. Các lớp tìm kiếm và phân tích tương ứng. Ranh giới giữa AEO và GEO chưa thống nhất trong ngành; Google coi cả hai vẫn dựa trên SEO.[100]
+
+## Nhóm K. Truyền thông thương hiệu, uy tín và dữ liệu khách hàng
+
+Gốc của cây là **đóng góp tăng thêm**, phần lợi nhuận chỉ có nhờ hoạt động marketing. Phần thu bằng số người được tác động (PT 64, 66) × mức tăng trên mỗi người (PT 64, 70) × giá trị mỗi người (PT 04). Phần chi gồm sản xuất nội dung (PT 68), truyền thông (PT 71) và ưu đãi (PT 70). Hàng dưới là ba điều kiện nền: đánh giá thật của khách (PT 67), thương hiệu không bị hàng giả làm hỏng (PT 65) và khả năng nhận ra khách (PT 69).
+
+**Ví dụ truy vết (minh họa).** Thương hiệu Minh Họa gửi ưu đãi cho 40.000 khách có nguy cơ rời bỏ và mất 76,8 triệu đồng. PT 70 cho thấy khoản mất lớn nhất nằm ở nhóm đằng nào cũng mua. PT 69 cho thấy chỉ 19,1% số đơn là của khách đã đồng ý nhận quảng cáo, nên tệp nhận tin bị dồn vào khách quen. Kết luận: mở rộng tệp có đồng ý tại cửa hàng, và chỉ gửi ưu đãi cho nhóm dễ thuyết phục.

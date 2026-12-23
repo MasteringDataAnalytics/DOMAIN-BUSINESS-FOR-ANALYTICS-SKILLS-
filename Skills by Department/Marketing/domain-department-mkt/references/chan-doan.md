@@ -17,7 +17,7 @@ Mục lục: quy trình 10 bước · thứ tự triển khai · cây triệu ch
 
 ## Thứ tự triển khai đề xuất
 
-Không cần làm cả 57 phân tích. Thứ tự dưới đây dành cho một dự án chẩn đoán khoảng 8-10 tuần:
+Không cần làm cả 71 phân tích. Thứ tự dưới đây dành cho một dự án chẩn đoán khoảng 8-10 tuần:
 
 | Giai đoạn | Mục đích | Phân tích |
 |---|---|---|
@@ -72,6 +72,20 @@ Không cần làm cả 57 phân tích. Thứ tự dưới đây dành cho một 
 | Không biết biển quảng cáo, sự kiện có tác dụng không | 55 | 41, 9 |
 | Nhiều khách doanh nghiệp để lại thông tin, ít hợp đồng | 56 | 5, 45 |
 | Nhiều lượt cài ứng dụng, ít người dùng | 57 | 19, 34 |
+| Google trả lời thay, thương hiệu không có trong hộp trả lời | 58 | 21, 23, 25 |
+| Khách tìm trên TikTok, YouTube chỉ thấy đối thủ | 59 | 28, 31 |
+| Ứng dụng khó tìm trong kho ứng dụng | 60 | 57 |
+| Sản phẩm bị từ chối trong quảng cáo mua sắm, AI gợi ý sai | 61 | 25, 39 |
+| Tắt quảng cáo trên sàn là mất đơn | 62, 63 | 35, 41 |
+| ROAS trên sàn cao nhưng gian hàng không lãi thêm | 63 | 35, 40 |
+| Chiến dịch thương hiệu nhiều lượt xem, không biết có tác dụng không | 64 | 7, 9 |
+| Hàng giả, phá giá, mạo danh | 65 | 12, 47 |
+| Nhiều tin PR nhưng không ai nhớ thông điệp | 66 | 8, 26 |
+| Sản phẩm mới ít đánh giá, khó bán | 67 | 38, 33 |
+| Làm nhiều nội dung nhưng ít mẫu quảng cáo thắng | 68 | 17, 45 |
+| Không nhận ra được khách cũ, tệp gửi tin nhỏ dần | 69 | 32, 47 |
+| Gửi ưu đãi nhiều mà lợi nhuận không tăng | 70 | 32, 36 |
+| Cuối tháng mới biết vượt ngân sách | 71 | 39, 18 |
 
 ## Nguyên tắc đọc kết quả
 
@@ -138,7 +152,20 @@ Không cần làm cả 57 phân tích. Thứ tự dưới đây dành cho một 
 | Trò chuyện | Nhật ký chat, thời gian phản hồi, đơn sau chat | Zalo OA, công cụ chat, tổng đài | 54 |
 | Ngoài kênh số | Hợp đồng, vị trí, khảo sát nhớ quảng cáo, mã sự kiện | Marketing, đơn vị nghiên cứu | 55 |
 | Khách doanh nghiệp | Khách tiềm năng, cơ hội, hợp đồng, lý do thua | CRM | 56 |
-| Ứng dụng | Cài đặt theo nguồn, sự kiện, giữ chân | Công cụ đo ứng dụng, GA4 | 57 |
+| Ứng dụng | Cài đặt theo nguồn, sự kiện, giữ chân; lượt hiển thị trong kho ứng dụng | Công cụ đo ứng dụng, GA4, App Store Connect, Google Play Console | 57, 60 |
+| Hộp trả lời | Bộ câu hỏi, loại hộp trả lời, trang được dẫn | Công cụ theo dõi thứ hạng, Search Console | 58 |
+| Tìm kiếm mạng xã hội | Từ khóa, 10 kết quả đầu, lượt xem theo nguồn | TikTok, YouTube, kiểm tra tay | 59 |
+| Dữ liệu sản phẩm | Thuộc tính, trạng thái duyệt, lỗi theo mã | Merchant Center, danh mục Meta, sàn | 61 |
+| Kệ hàng số | Vị trí theo từ khóa, giá, đánh giá của mình và đối thủ | Sàn, công cụ theo dõi sàn | 62 |
+| Quảng cáo trên sàn | Chi, doanh thu theo loại quảng cáo, khách mới | Shopee Ads, TikTok Shop | 63 |
+| Chiến dịch thương hiệu | Kế hoạch truyền thông, người tiếp cận, khảo sát nâng nhận thức | Đơn vị mua truyền thông, nền tảng | 64 |
+| Bảo vệ thương hiệu | Tin đăng nghi giả, đại lý được phép, hồ sơ gỡ | Pháp chế, sàn | 65 |
+| PR | Danh sách tin bài, chi phí, thông điệp chính | Truyền thông, công cụ theo dõi báo chí | 66 |
+| Đánh giá, cộng đồng | Đánh giá theo sản phẩm, thành viên, bài đăng | Sàn, website, nhóm cộng đồng | 67 |
+| Sản xuất nội dung | Danh sách mẫu, chi phí, giờ công, thời gian duyệt | Đội sáng tạo, kế toán | 68 |
+| Nhận diện khách | Đơn có mã khách, bản ghi đồng ý theo kênh | CRM, hệ thống bán hàng | 69 |
+| Thử nghiệm ưu đãi | Ai nhận, ai không nhận, kết quả mua | CRM | 70 |
+| Nhịp chi | Kế hoạch theo ngày, chi thực, nhật ký thay đổi | Marketing, tài khoản quảng cáo | 71 |
 | Quản trị AI | Danh mục công cụ AI, dữ liệu đưa vào, nội dung do AI tạo và nhãn | Marketing, pháp lý | 45, 47 |
 | Khách hàng | Bản đồ hành trình, chỉ số gắn kết, khảo sát, tiêu chuẩn chất lượng | CX, CSKH, R&D | 34, 38 |
 | Tuân thủ | Quy tắc đạo đức, báo cáo bền vững, hồ sơ tuân thủ, kiểm toán | Pháp lý, CSR | 47 |

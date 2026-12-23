@@ -202,6 +202,44 @@ def khai_vuot(kenh, doanh_thu_that=None):
     if doanh_thu_that: o['nen_tang_nhan_pct_doanh_thu_that'] = r(a / doanh_thu_that * 100, 1)
     return o
 
+@lenh('brand_lift', '64', 'Mức nâng tuyệt đối, tương đối, so với dư địa; giá trị p; chi phí mỗi người được nâng', {'doi_chung_pct': 21, 'xem_pct': 27, 'n_doi_chung': 2400, 'n_xem': 2400, 'nguoi_tiep_can': 6000000, 'chi': 1800000000})
+def brand_lift(doi_chung_pct, xem_pct, n_doi_chung, n_xem, nguoi_tiep_can=None, chi=None):
+    duong(n_doi_chung=n_doi_chung, n_xem=n_xem, doi_chung_pct=doi_chung_pct)
+    if not (doi_chung_pct < 100 and 0 <= xem_pct <= 100): raise ValueError('tỷ lệ phải nằm trong khoảng 0 tới 100')
+    a, b = doi_chung_pct / 100, xem_pct / 100; d = b - a; q = (a * n_doi_chung + b * n_xem) / (n_doi_chung + n_xem)
+    p = math.erfc(abs(d) / math.sqrt(q * (1 - q) * (1 / n_doi_chung + 1 / n_xem)) / math.sqrt(2)); se = math.sqrt(a * (1 - a) / n_doi_chung + b * (1 - b) / n_xem)
+    o = {'nang_tuyet_doi_diem': r(d * 100, 2), 'ktc95_diem': [r((d - 1.95996 * se) * 100, 2), r((d + 1.95996 * se) * 100, 2)], 'nang_tuong_doi_pct': r(d / a * 100, 1), 'nang_so_voi_du_dia_pct': r(d / (1 - a) * 100, 1), 'p': float(f'{p:.2g}'), 'ket_luan': 'có ý nghĩa ở mức 5%' if p < .05 else 'chưa đủ chắc chắn để kết luận'}
+    if nguoi_tiep_can and d > 0:
+        o['nguoi_duoc_nang'] = round(nguoi_tiep_can * d)
+        if chi: o['chi_phi_moi_nguoi_duoc_nang'] = tien(chi / (nguoi_tiep_can * d))
+    o['ghi_chu'] = 'Chỉ đúng khi nhóm đối chứng được chia ngẫu nhiên. Chỉ áp cho nền tảng đã đo, không áp cho cả chiến dịch.' + ('' if p < .05 else ' Mức nâng chưa có ý nghĩa thì không nên báo cáo chi phí mỗi người được nâng.')
+    return o
+
+@lenh('uu_dai', '70, 32', 'Lợi nhuận tăng thêm của ưu đãi theo nhóm khách, từ thử nghiệm có nhóm không nhận', {'nhom': {'Dễ thuyết phục': [10000, 14, 8], 'Một phần': [10000, 12.5, 9.5], 'Đằng nào cũng mua': [10000, 22, 21.6], 'Phản ứng ngược': [10000, 9, 10]}, 'dong_gop_moi_don': 152000, 'gia_tri_uu_dai': 30000, 'chi_phi_tin': 800})
+def uu_dai(nhom, dong_gop_moi_don, gia_tri_uu_dai, chi_phi_tin=0):
+    duong(dong_gop_moi_don=dong_gop_moi_don); b = {}
+    for k, (n, nh, kh) in nhom.items():
+        duong(so_khach=n); u = (nh - kh) / 100; b[k] = {'muc_tang_them_diem': r(nh - kh, 2), 'don_tang_them': r(n * u, 1), 'loi_nhuan_tang_them': round(n * u * dong_gop_moi_don - n * nh / 100 * gia_tri_uu_dai - n * chi_phi_tin)}
+    L = [v['loi_nhuan_tang_them'] for v in b.values()]
+    return {'nhom': b, 'gui_tat_ca': sum(L), 'chi_gui_nhom_co_lai': sum(x for x in L if x > 0), 'nhom_nen_gui': [k for k, v in b.items() if v['loi_nhuan_tang_them'] > 0], 'ghi_chu': 'Ba số mỗi nhóm: số khách, % mua khi nhận, % mua khi không nhận. Kiểm tra mức tăng thêm có ý nghĩa thống kê bằng lệnh ab trước khi dùng.'}
+
+@lenh('nhip_chi', '71', 'Nhịp chi theo kênh và dự báo cuối tháng', {'ngan_sach_thang': 5.5, 'kenh': {'Meta Ads': [0.6, 0.78], 'Google Ads': [0.45, 0.44], 'TikTok Ads': [0.35, 0.46], 'Quảng cáo trên sàn': [0.4, 0.42], 'Khác': [0.8, 0.95]}, 'nguong_lech_pct': 15})
+def nhip_chi(ngan_sach_thang, kenh, nguong_lech_pct=15):
+    for k, v in kenh.items(): duong(**{'ke_hoach_' + k: v[0]})
+    a, b = (sum(v[i] for v in kenh.values()) for i in (0, 1)); f = ngan_sach_thang * b / a
+    return {'nhip_chi_pct': {k: r(v[1] / v[0] * 100, 1) for k, v in kenh.items()}, 'nhip_chung_pct': r(b / a * 100, 1), 'du_bao_cuoi_thang': r(f, 2), 'vuot_ngan_sach': r(f - ngan_sach_thang, 2), 'kenh_can_xem': [k for k, v in kenh.items() if abs(v[1] / v[0] - 1) * 100 > nguong_lech_pct], 'ghi_chu': 'Hai số mỗi kênh: kế hoạch lũy kế, thực chi lũy kế. Kế hoạch phải có trọng số ngày đôi, ngày lương; chia đều theo ngày sẽ cảnh báo sai.'}
+
+@lenh('quang_cao_san', '63', 'Quảng cáo trên sàn: TACoS, ROAS báo cáo và iROAS so với hòa vốn', {'doanh_thu_gian_hang': 78, 'bien_pct': 40, 'loai': {'Từ khóa thương hiệu': [1.2, 13.2, 0.9], 'Từ khóa ngành hàng': [2.4, 12.0, 3.1], 'Gợi ý, khám phá': [1.6, 7.2, 2.2], 'Livestream': [0.8, 3.6, 1.8]}})
+def quang_cao_san(doanh_thu_gian_hang, bien_pct, loai):
+    duong(doanh_thu_gian_hang=doanh_thu_gian_hang, bien_pct=bien_pct); h = 100 / bien_pct; o = {}; co = all(len(v) > 2 and v[2] is not None for v in loai.values())
+    for k, v in loai.items():
+        duong(**{'chi_' + k: v[0]}); o[k] = {'roas_bao_cao': r(v[1] / v[0], 2)}
+        if len(v) > 2 and v[2] is not None: o[k].update({'iroas': v[2], 'so_voi_hoa_von': 'trên' if v[2] > h * 1.02 else 'dưới' if v[2] < h * .98 else 'ngang'})
+    c = sum(v[0] for v in loai.values()); q = {'loai': o, 'tacos_pct': r(c / doanh_thu_gian_hang * 100, 1), 'roas_hoa_von': r(h, 2), 'roas_bao_cao_chung': r(sum(v[1] for v in loai.values()) / c, 2)}
+    if co: q['iroas_chung'] = r(sum(v[0] * v[2] for v in loai.values()) / c, 2)
+    q['ghi_chu'] = 'Ba số mỗi loại: chi, doanh thu sàn báo, iROAS từ thử nghiệm (có thể bỏ). ROI của GMV Max gộp cả đơn tự nhiên, không so với ROAS kênh khác.'
+    return q
+
 def chay(ten, dl): return LENH[ten][0](**dl)
 def test():
     V = {k: chay(k, v[3]) for k, v in LENH.items()}; K = []
@@ -224,6 +262,10 @@ def test():
     v = chay('ab', {'n_a': 52140, 'don_a': 1302, 'n_b': 49310, 'don_b': 1331}); e('AB lệch chi2', v['srm_chi2'], 78.9, .05); e('AB bù phiên', v['neu_phien_thieu_khong_mua']['chenh_tuong_doi_pct'], 2.2, .05); e('AB bù phiên p', v['neu_phien_thieu_khong_mua']['p'], .57, .006); e('AB cận trên tương đối', v['ktc95_tuong_doi_pct'][1], 16.6, .1)
     v = V['san_hai_ky']; e('sàn hai kỳ cộng khớp', sum(v['tach_thay_doi'].values()), v['thay_doi'], .003); e('sàn hai kỳ voucher', v['tach_thay_doi']['voucher_shop'], -.908, .001); e('sàn hai kỳ sau MKT', v['dong_gop_sau_mkt'][1], .2, 1e-6)
     v = V['chien_dich']; e('chiến dịch lãi', v['lai_so_sach'], 2460 * .05 - 540 * .02 - 90, 1e-6); e('chiến dịch tăng thêm', v['lai_tang_them'], 22.2 - 25, 1e-6); e('chiến dịch hòa vốn', v['don_dat_hoa_von'], 2407, 0)
+    v = V['brand_lift']; e('PT64 tương đối', v['nang_tuong_doi_pct'], 28.6, .05); e('PT64 dư địa', v['nang_so_voi_du_dia_pct'], 7.6, .05); e('PT64 chi phí', v['chi_phi_moi_nguoi_duoc_nang'], 5000, 1)
+    e('PT64 nhận biết p', chay('brand_lift', {'doi_chung_pct': 44, 'xem_pct': 46.5, 'n_doi_chung': 2400, 'n_xem': 2400})['p'], .082, .0005); e('PT64 cân nhắc p', chay('brand_lift', {'doi_chung_pct': 18, 'xem_pct': 18.6, 'n_doi_chung': 2400, 'n_xem': 2400})['p'], .59, .005)
+    v = V['uu_dai']; e('PT70 tất cả', v['gui_tat_ca'] / 1e6, -76.8, .05); e('PT70 nhóm 1', v['nhom']['Dễ thuyết phục']['loi_nhuan_tang_them'] / 1e6, 41.2, .01); e('PT70 nhóm 3', v['nhom']['Đằng nào cũng mua']['loi_nhuan_tang_them'] / 1e6, -67.9, .05)
+    v = V['nhip_chi']; e('PT71 nhịp', v['nhip_chung_pct'], 117.3, .05); e('PT71 dự báo', v['du_bao_cuoi_thang'], 6.45, .005); v = V['quang_cao_san']; e('PT63 TACoS', v['tacos_pct'], 7.7, .05); e('PT63 iROAS', v['iroas_chung'], 2.25, .005); e('PT58 tỷ lệ', chay('ty_le', {'dat': 27, 'tong': 240})['ktc95_pct'][1], 15.9, .05)
     for t, a, b, ok in K: print('ĐẠT ' if ok else 'HỎNG', t, a, b)
     n = sum(not k[3] for k in K); print(f'{len(K) - n}/{len(K)} đạt'); return n
 

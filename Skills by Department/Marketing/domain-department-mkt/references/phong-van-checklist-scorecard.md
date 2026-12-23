@@ -157,8 +157,29 @@ Người hỏi là CMO mới thì bộ câu hỏi CMO dùng để tự trả l�
 - [ ] Kiểm tra giấy tờ và danh tính trước mỗi phiên livestream
 - [ ] Kiểm tra quy trình gỡ nội dung trong 24 giờ
 - [ ] Rà kế hoạch ứng phó khủng hoảng
+- [ ] Quét hàng giả, mạo danh và kiểm tra tốc độ gỡ
+- [ ] Kiểm tra đánh giá thật, không mua đánh giá
 - [ ] Hai người chấm scorecard độc lập
 - [ ] Trình bày kết quả và thống nhất lộ trình
+
+**AEO, tìm kiếm mới và bán lẻ số**
+
+- [ ] Lập bộ 200-500 câu hỏi thật của khách, dùng chung cho SEO, AEO và GEO
+- [ ] Đo tỷ lệ được chọn trong hộp trả lời theo nhóm câu hỏi
+- [ ] Đo hiện diện trên TikTok, YouTube với bộ từ khóa riêng
+- [ ] Kiểm tra độ đầy đủ dữ liệu của mã chủ lực
+- [ ] Đo tỷ trọng kệ hàng trên sàn, tách tự nhiên và quảng cáo
+- [ ] Thử nghiệm tắt quảng cáo trên sàn theo nhóm sản phẩm
+
+**Truyền thông, uy tín và dữ liệu khách**
+
+- [ ] Chốt một chỉ số chính cho mỗi chiến dịch thương hiệu trước khi mua truyền thông
+- [ ] Chấm tin PR theo thông điệp, không dùng giá trị quảng cáo tương đương
+- [ ] Đếm mã chủ lực có dưới 5 đánh giá
+- [ ] Tính chi phí mỗi mẫu quảng cáo thắng theo cách sản xuất
+- [ ] Đo tỷ lệ đơn nhận diện được khách và tỷ lệ được phép dùng
+- [ ] Giữ một nhóm khách không nhận ưu đãi để đo phần tăng thêm
+- [ ] Lập kế hoạch chi theo ngày và ngưỡng cảnh báo
 
 ## Scorecard 28 chủ đề
 
