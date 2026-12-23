@@ -1,0 +1,98 @@
+# Danh mục nguồn
+
+Mã `[n]` trong các file tham chiếu trỏ về danh sách này. Truy cập lần cuối tháng 12/2026. Khung phân tích gốc: Umbrex (https://umbrex.com), được MDA biên soạn lại và mở rộng.
+
+- [1] Cục Thống kê: GDP quý III và 9 tháng năm 2026. https://www.nso.gov.vn/?p=62725
+- [2] Cục Thống kê: Họp báo số liệu kinh tế - xã hội quý II và 6 tháng năm 2026. https://www.nso.gov.vn/?p=61711
+- [3] VietnamPlus: Nền kinh tế cần bứt phá với tốc độ 11,7% trong nửa cuối năm. https://www.vietnamplus.vn/cuc-thong-ke-nen-kinh-te-can-but-pha-voi-toc-do-117-trong-nua-cuoi-nam-post1124052.vnp
+- [4] Diễn đàn Doanh nghiệp: Áp lực giữ ổn định lãi suất vay, dự báo tăng trưởng tín dụng đạt 15%. https://diendandoanhnghiep.vn/ap-luc-giu-on-dinh-lai-suat-vay-du-bao-tang-truong-tin-dung-dat-15-10180727.html
+- [7] VCCI: Tỷ giá trung tâm tiếp tục phá kỷ lục. https://vcci.com.vn/news/ty-gia-trung-tam-tiep-tuc-pha-ky-luc
+- [8] Người Quan Sát: Tỷ giá trung tâm lên mức cao chưa từng thấy. https://nguoiquansat.vn/ty-gia-trung-tam-len-muc-cao-chua-tung-thay-333885.html
+- [9] Thời báo Tài chính Việt Nam: Kỳ vọng tỷ giá USD năm 2026. https://thoibaotaichinhvietnam.vn/vpbanks-ky-vong-ty-gia-usd-nam-2026-chi-bien-dong-1-nang-do-dong-von-ngoai-189997.html
+- [10] CafeF: Phát hành trái phiếu doanh nghiệp bật tăng 69%. https://cafef.vn/phat-hanh-trai-phieu-doanh-nghiep-bat-tang-69-188261209152145238.chn
+- [11] Báo Đầu tư: Phát hành trái phiếu doanh nghiệp tăng mạnh, áp lực đáo hạn cuối năm vẫn lớn. https://baodautu.vn/phat-hanh-trai-phieu-doanh-nghiep-tang-manh-ap-luc-dao-han-cuoi-nam-van-lon-d757223.html
+- [12] Báo Pháp luật Việt Nam: Huy động vốn qua trái phiếu vượt 500 nghìn tỷ đồng. https://doanhnhan.baophapluat.vn/huy-dong-von-qua-trai-phieu-vuot-500-nghin-ty-dong-diem-sang-tu-hoat-dong-mua-lai-truoc-han.html
+- [13] VnEconomy: Phát hành trái phiếu doanh nghiệp 11 tháng năm 2025. https://vneconomy.vn/nhom-tnr-holding-lai-cap-tap-phat-hanh-trai-phieu-huy-dong-7200-ty.htm
+- [14] VnBusiness: Nhu cầu vốn tăng cao đẩy lãi suất trái phiếu lên tới 12,5%. https://vnbusiness.vn/nhu-cau-von-tang-cao-day-lai-suat-trai-phieu-len-toi-125.html
+- [15] VCCI: Doanh nghiệp bất động sản kéo tăng mặt bằng lợi nhuận toàn thị trường. https://vcci.com.vn/news/doanh-nghiep-bat-dong-san-keo-tang-mat-bang-loi-nhuan-toan-thi-truong
+- [16] Vietbao: Triển vọng lợi nhuận quý IV/2026 của doanh nghiệp niêm yết. https://vietbao.vn/trien-vong-loi-nhuan-quy-iv2026-cua-doanh-nghiep-niem-yet-615348.html
+- [18] Thời báo Tài chính Việt Nam: Lợi nhuận doanh nghiệp phân hóa trước chặng nước rút. https://thoibaotaichinhvietnam.vn/loi-nhuan-doanh-nghiep-phan-hoa-truoc-chang-nuoc-rut-204595-204595.html
+- [19] Báo Đầu tư: Vốn đăng ký bổ sung vào nền kinh tế tăng mạnh trong 11 tháng. https://baodautu.vn/von-dang-ky-bo-sung-vao-nen-kinh-te-tang-manh-trong-11-thang-d752136.html
+- [20] Thị trường Tài chính Tiền tệ: 11 tháng năm 2026, hơn 261,5 nghìn doanh nghiệp thành lập mới và quay trở lại. https://thitruongtaichinhtiente.vn/11-thang-nam-2026-hon-261-5-nghin-doanh-nghiep-thanh-lap-moi-va-quay-tro-lai-hoat-dong-87514.html
+- [21] Tạp chí Công Thương: Sau 9 tháng, Hòa Phát đạt 23.746 tỷ đồng lợi nhuận sau thuế. https://tapchicongthuong.vn/sau-9-thang--hoa-phat-dat-23-746-ty-dong-loi-nhuan-sau-thue--vuot-8--ke-hoach-nam-561927.htm
+- [22] VCCI: Lợi nhuận 9 tháng tăng gấp đôi, Hòa Phát vượt kế hoạch cả năm. https://vcci.com.vn/tin-tuc/loi-nhuan-9-thang-tang-gap-doi-hoa-phat-vuot-ke-hoach-ca-nam
+- [23] Báo Pháp luật Việt Nam: Tập đoàn Hòa Phát lãi 23.746 tỷ đồng sau 9 tháng. https://doanhnhan.baophapluat.vn/tap-doan-hoa-phat-hpg-lai-23-746-ty-dong-sau-9-thang-vuot-8-ke-hoach-ca-nam.html
+- [24] VnEconomy: FPT báo lãi 8.770 tỷ, thắng thầu 16 dự án lớn. https://vneconomy.vn/fpt-bao-lai-8770-ty-thang-thau-16-du-an-lon.htm
+- [25] Vietbao: Quý 3 "nở hoa" của các doanh nghiệp VN30. https://vietbao.vn/quy-3-no-hoa-cua-cac-doanh-nghiep-vn30-616228.html
+- [26] VietTimes: Vinamilk, tổng doanh thu hợp nhất quý 3 tiến sát mốc 17 nghìn tỷ đồng. https://viettimes.vn/vinamilk-tong-doanh-thu-hop-nhat-quy-3-tien-sat-cot-moc-17-nghin-ty-dong-post191088.html
+- [27] Mekong ASEAN: Lợi nhuận 9 tháng của Vinhomes tăng 390%. https://mekongasean.vn/loi-nhuan-9-thang-cua-vinhomes-tang-390-vuot-xa-ke-hoach-nam-61343.html
+- [28] Doanh Nhân Plus: Hiệu quả sử dụng vốn lưu động của doanh nghiệp Việt còn thấp. https://doanhnhanplus.vn/hieu-qua-su-dung-von-luu-dong-cua-doanh-nghiep-viet-con-thap-396530.html
+- [29] VnBusiness: PwC, Việt Nam có cơ hội giải phóng tiền mặt lên tới hơn 11 tỷ USD. https://vnbusiness.vn/pwc-viet-nam-co-co-hoi-giai-phong-tien-mat-len-toi-hon-11-ty-usd.html
+- [30] PwC Việt Nam: Quản trị rủi ro nguồn vốn và vốn lưu động trong bối cảnh kinh tế mới (6/2026). https://www.pwc.com/vn/vn/publications/2026/navigating-shock-waves-treasury-working-capital.pdf
+- [31] VnEconomy: Trái phiếu doanh nghiệp được xếp hạng tín nhiệm chiếm 1,6% tổng giá trị phát hành. https://vneconomy.vn/trai-phieu-doanh-nghiep-duoc-xep-hang-tin-nhiem-chiem-16-tong-gia-tri-phat-hanh.htm
+- [32] VietnamFinance: Xếp hạng tín nhiệm, từ yêu cầu pháp lý đến ngôn ngữ chung của thị trường vốn. https://vietnamfinance.vn/xep-hang-tin-nhiem-tu-yeu-cau-phap-ly-den-ngon-ngu-chung-cua-thi-truong-von-d148957.html
+- [33] Thời báo Tài chính Việt Nam: Thị trường trái phiếu doanh nghiệp cải thiện trong năm 2025. https://thoibaotaichinhvietnam.vn/thi-truong-trai-phieu-doanh-nghiep-cai-thien-ca-ve-quy-mo-va-chat-luong-trong-nam-2025-190745.html
+- [34] VCCI: Tín dụng tăng nhanh kéo theo rủi ro hệ thống, cần chia lửa cho thị trường trái phiếu doanh nghiệp. https://vcci.com.vn/tin-tuc/tin-dung-tang-nhanh-keo-theo-rui-ro-he-thong-can-chia-lua-cho-thi-truong-tpdn
+- [35] CFO.com: The cost of financial management, số liệu APQC. https://www.cfo.com/news/the-cost-of-financial-management-metric-of-the-month/736658/
+- [36] CFO.com: Finance function cost, số liệu APQC. https://www.cfo.com/news/metric-of-the-month-finance-function-cost/659493/
+- [37] CFO.com: Finance FTEs per $1B in revenue, số liệu APQC. https://www.cfo.com/news/metric-of-the-month-finance-ftes-per-1b-in-revenue/658277/
+- [39] Nhân Dân: Việt Nam đối mặt với khoảng 552.000 cuộc tấn công mạng trong năm 2025. https://nhandan.vn/viet-nam-phai-doi-mat-voi-khoang-552000-cuoc-tan-cong-mang-trong-nam-2025-post936719.html
+- [40] VnEconomy: Hơn 50% cơ quan, doanh nghiệp Việt chịu thiệt hại do tấn công mạng năm 2025. https://vneconomy.vn/hon-50-co-quan-doanh-nghiep-viet-chiu-thiet-hai-do-tan-cong-mang-nam-2025.htm
+- [41] Sài Gòn Giải Phóng: Thiệt hại do lừa đảo trực tuyến năm 2025 ước tính trên 6.000 tỷ đồng. https://www.sggp.org.vn/nam-2025-thiet-hai-do-lua-dao-truc-tuyen-o-viet-nam-uoc-tinh-tren-6000-ty-dong-post832336.html
+- [42] VCCI: Khi tội phạm công nghệ cao săn đuổi các tổ chức kinh tế. https://vcci.com.vn/tin-tuc/khi-toi-pham-cong-nghe-cao-san-duoi-cac-to-chuc-kinh-te
+- [43] VnEconomy: Luật An ninh mạng sửa đổi có hiệu lực từ 1/7/2026. https://vneconomy.vn/techconnect/quy-mo-thiet-hai-do-toi-pham-mang-gay-ra-tuong-duong-nen-kinh-te-lon-thu-ba-the-gioi.htm
+- [44] Đại biểu Nhân dân: Thị trường chứng khoán Việt Nam được nâng hạng từ 21/9. https://daibieunhandan.vn/thi-truong-chung-khoan-viet-nam-duoc-nang-hang-tu-21-9-10431056.html
+- [45] Cafeland: Thị trường chứng khoán Việt được nâng hạng lên mới nổi thứ cấp từ tháng 9/2026. https://cafeland.vn/tin-tuc/thi-truong-chung-khoan-viet-duoc-nang-hang-len-moi-noi-thu-cap-tu-thang-92026-150367.html
+- [46] Báo Pháp luật Việt Nam: FTSE Russell nâng hạng thị trường, thêm 27 cổ phiếu Việt Nam vào rổ All-Cap. https://doanhnhan.baophapluat.vn/ftse-russell-nang-hang-thi-truong-them-27-co-phieu-viet-nam-vao-ro-all-cap.html
+- [47] VnBusiness: Kiểm toán không thể xác nhận khoản tồn kho hơn 950 tỷ đồng của Hóa chất Đức Giang. https://vnbusiness.vn/kiem-toan-khong-the-xac-nhan-khoan-ton-kho-hon-950-ty-dong-cua-hoa-chat-duc-giang.html
+- [48] CafeF: Lợi nhuận nhiều doanh nghiệp bốc hơi sau kiểm toán. https://cafef.vn/loi-nhuan-nhieu-doanh-nghiep-boc-hoi-sau-kiem-toan-188260909070028369.chn
+- [49] Thời báo Tài chính Việt Nam: Chênh lệch lợi nhuận lớn sau mùa soát xét bán niên. https://thoibaotaichinhvietnam.vn/chenh-lech-loi-nhuan-lon-sau-mua-soat-xet-ban-nien-202543-202543.html
+- [50] Gartner: CFOs must take a more disciplined approach to finance AI investment (24/9/2026). https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-says-cfos-must-take-a-more-disciplined-approach
+- [51] Gartner: 45% of CFOs say their AI investments lean toward productivity (20/7/2026). https://www.gartner.com/en/newsroom/press-releases/2026-07-20-gartner-survey-shows-45-percent-of-cfos-say-their-ai-investments-lean-towwards-productivity-while-20-percent-say-these-investments-lean-towards-decision-quality
+- [52] CFO.com: CFO optimism around AI rises as adoption levels off, khảo sát Gartner 2025. https://www.cfo.com/news/cfo-optimism-around-ai-rises-as-adoption-levels-off-gartner-/805868/
+- [53] CFO Dive: AI could unlock 10 margin points of growth for CFOs by 2029, dự báo Gartner. https://www.cfodive.com/news/ai-unlock-10-margin-points-growth-cfos-2029-gartner/818877/
+- [54] Tạp chí Kinh tế - Tài chính: Doanh nghiệp lập báo cáo bền vững riêng tăng gần gấp đôi. https://tapchikinhtetaichinh.vn/tags/thuc-hanh-esg-tai-viet-nam-122451.tag
+- [55] Tạp chí Kinh tế - Tài chính: Công bố thông tin ESG của doanh nghiệp niêm yết Việt Nam, thực trạng và khuyến nghị. https://nghiencuu.tapchikinhtetaichinh.vn/cong-bo-thong-tin-esg-cua-doanh-nghiep-niem-yet-viet-nam-thuc-trang-va-khuyen-nghi-171029.html
+- [56] Diễn đàn Doanh nghiệp: Dòng vốn đang thận trọng và chọn lọc hơn, báo cáo M&A Việt Nam 2026 của KPMG. https://diendandoanhnghiep.vn/dong-von-dang-than-trong-va-chon-loc-hon-10188335.html
+- [57] CafeF: Dòng vốn đổi ngôi trên thị trường M&A. https://cafef.vn/dong-von-doi-ngoi-tren-thi-truong-ma-188261203064719018.chn
+- [58] Báo Đầu tư: Dòng vốn M&A vào Việt Nam, cuộc chơi đã đổi trục. https://baodautu.vn/dong-von-ma-vao-viet-nam-cuoc-choi-da-doi-truc-d752799.html
+- [59] VCCI: Xu hướng nào sẽ định hình các hoạt động M&A trong năm 2026. https://vcci.com.vn/news/xu-huong-nao-se-dinh-hinh-cac-hoat-dong-ma-trong-nam-2026
+- [60] CFA Institute: 2027 Level I Topic Outlines. https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf
+- [61] CFA Institute: CFA Program curriculum. https://www.cfainstitute.org/programs/cfa-program/curriculum
+- [62] IFRS Foundation: IFRS 18 Presentation and Disclosure in Financial Statements, project summary. https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf
+- [63] KPMG: IFRS 18 Presentation and disclosure in the financial statements. https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/services/audit/ca-ifrs-18-presentation-and-disclosure-in-the-financial-statements-en.pdf.coredownload.inline.pdf
+- [64] Kế toán Lê Ánh: Thông tư 99/2025/TT-BTC về chế độ kế toán doanh nghiệp. https://ketoanleanh.edu.vn/kinh-nghiem-ke-toan/thong-tu-99-2025-tt-btc.html
+- [65] Russell Bedford KTC: Áp dụng IFRS tại Trung tâm Tài chính quốc tế theo Thông tư 118/2026/TT-BTC. https://ktcvietnam.com/vi/goc-nhin-va-su-kien/kinh-doanh-tai-viet-nam/ap-dung-ifrs-tai-vifc-doanh-nghiep-can-chuan-bi-gi-tu-thong-tu-118-2026-tt-btc/
+- [66] Nhà Đầu Tư: Áp dụng IFRS, hiểu đúng về mốc 2025. https://nhadautu.vn/ap-dung-ifrs-hieu-dung-ve-deadline-2025-d87964.html
+- [67] Ketoan.vn: Nghị định 320/2025/NĐ-CP hướng dẫn Luật Thuế thu nhập doanh nghiệp. https://www.ketoan.vn/vbpl/nghi-dinh-320-2025-nd-cp/
+- [68] Báo Chính phủ: Chính phủ ban hành Nghị định về thuế tối thiểu toàn cầu. https://baochinhphu.vn/chinh-phu-ban-hanh-nghi-dinh-ve-thue-toi-thieu-toan-cau-102250830105805776.htm
+- [69] Thư viện Pháp luật: Luật Bảo vệ dữ liệu cá nhân 2025, số 91/2025/QH15. https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx
+- [70] YP Law Firm: Nghị định 356/2025/NĐ-CP. https://yplawfirm.vn/van-ban/nghi-dinh-356-2025-nd-cp/
+- [71] The IIA: Global Internal Audit Standards. https://www.theiia.org/en/standards/documents/
+- [72] CFA Institute: GIPS Standards for Firms 2020. https://www.gipsstandards.org/wp-content/uploads/2021/03/2020_gips_standards_firms.pdf
+- [73] Altman: Corporate distress prediction models, chương sách. https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/9780631225638/altman.pdf
+- [74] McGraw Hill: Brealey, Myers, Allen, Edmans, Principles of Corporate Finance, ấn bản 15. https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html
+- [75] Wiley: Koller, Goedhart, Wessels, Valuation, ấn bản 8. https://www.wiley.com/en-us/valuation-measuring-and-managing-the-value-of-companies-8th-edition-p-9781394279418
+- [76] Pearson: Berk, DeMarzo, Corporate Finance. https://www.pearson.com/en-gb/subject-catalog/p/corporate-finance-global-edition/P200000009910?view=educator
+- [77] McGraw Hill: Bodie, Kane, Marcus, Investments, ấn bản 13. https://www.mheducation.com/highered/product/investments-bodie.html
+- [78] Pearson: Hull, Options, Futures, and Other Derivatives, ấn bản 11. https://www.pearson.com/en-us/subject-catalog/p/options-futures-and-other-derivatives/P200000005938/9780136939917
+- [79] Soleadea: CFA curriculum changes 2027. https://soleadea.org/cfa-exam/curriculum-changes-2027
+- [80] IFRS Foundation: IFRS 16 Leases. https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/
+- [81] IFRS Foundation: IFRS 9 Financial Instruments. https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/
+- [82] IFRS Foundation: IFRS Sustainability Standards Navigator, IFRS S1 và S2. https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/
+- [83] NIST: The NIST Cybersecurity Framework (CSF) 2.0. https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+- [84] COSO: Internal Control - Integrated Framework. https://www.coso.org/guidance-on-ic
+- [85] Cổng Thông tin điện tử Chính phủ: Nghị định 05/2019/NĐ-CP về kiểm toán nội bộ, hệ thống văn bản. https://vanban.chinhphu.vn
+- [86] Tạp chí Kinh tế - Tài chính: Lãi suất tháng 11 giảm nhiệt, cuối năm khó giảm sâu. https://tapchikinhtetaichinh.vn/lai-suat-thang-11-giam-nhiet-cuoi-nam-kho-giam-sau-171263.html
+- [87] Đời sống và Pháp luật: Lãi suất tiết kiệm tháng 12/2026. https://doisongphapluat.com.vn/ngan-hang-nao-tra-lai-suat-tiet-kiem-cao-nhat-thang-12-2026-a740857.html
+- [88] Znews: Ngân hàng chịu sức ép lãi suất cuối năm. https://znews.vn/ngan-hang-chiu-suc-ep-lai-suat-cuoi-nam-post1704354.html
+- [89] KPMG Việt Nam: Nghị định mới về xác định giá giao dịch liên kết, 2026. https://kpmg.com/vn/vi/insights/2026/07/vietnam-issues-new-transfer-pricing-decree-2026.html
+- [90] VCCI: Nhiều doanh nghiệp được áp dụng mức thuế thu nhập doanh nghiệp 10% trong 25 năm. https://vcci.com.vn/news/nhieu-doanh-nghiep-duoc-ap-dung-muc-thue-tndn-10-trong-25-nam
+- [91] Crowe Việt Nam: Bộ Tài chính triển khai xây dựng 42 chuẩn mực VFRS. https://www.crowe.com/vn/vi-vn/news/ministry-of-finance-officially-launches-development-of-42-vfrs
+- [92] Thị trường Tài chính Tiền tệ: CPI 11 tháng năm 2026 tăng 4,44%. https://thitruongtaichinhtiente.vn/11-thang-nam-2026-cpi-tang-4-44-lam-phat-co-ban-tang-4-19-87488.html
+- [93] Thị trường Tài chính Tiền tệ: Phát hành trái phiếu Chính phủ năm 2026. https://thitruongtaichinhtiente.vn/kho-bac-nha-nuoc-sap-hoan-thanh-ke-hoach-phat-hanh-trai-phieu-chinh-phu-nam-2026-87878.html
+- [94] Tin nhanh Chứng khoán: Huy động vốn cổ phần tăng tốc mạnh. https://www.tinnhanhchungkhoan.vn/huy-dong-von-co-phan-tang-toc-manh-post392406.html
+- [95] Stockbiz: Huy động vốn 2026-2027, bài toán hấp thụ. https://stockbiz.vn/tin-tuc/huy-dong-von-2026---2027-bai-toan-hap-thu/40753325
+- [96] ACFE: Occupational Fraud 2026, A Report to the Nations. https://www.acfe.com/en-us/-/media/files/acfe/pdfs/rttn/2026/2026-report-to-the-nations.pdf
+- [97] Báo Đầu tư: Giá cả được kiểm soát tốt, áp lực lạm phát đã giảm. https://baodautu.vn/gia-ca-duoc-kiem-soat-tot-ap-luc-lam-phat-da-giam-d753302.html
+- [98] Cục Thống kê: Sản xuất công nghiệp chín tháng năm 2026. https://www.nso.gov.vn/?p=62589
