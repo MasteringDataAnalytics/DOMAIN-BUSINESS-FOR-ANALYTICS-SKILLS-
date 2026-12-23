@@ -1,0 +1,66 @@
+# Danh mục nguồn
+
+Mã `[n]` trong các file tham chiếu trỏ về danh sách này. Truy cập lần cuối tháng 12/2026. Khung phân tích gốc: Umbrex (https://umbrex.com), được MDA biên soạn lại và mở rộng cho ngành dược Việt Nam.
+
+- [1] VnEconomy: Hướng mốc 10 tỷ USD vào 2026, ngành dược tăng tốc thu hút đầu tư và mở rộng sản xuất. https://vneconomy.vn/huong-moc-10-ty-usd-vao-2026-nganh-duoc-tang-toc-thu-hut-dau-tu-va-mo-rong-san-xuat.htm
+- [2] Chứng khoán Rồng Việt (VDSC): Báo cáo ngành Dược 2025. https://www1.vdsc.com.vn/data/api/app/file-storage/467c81d9-e99b-4c88-b8b4-08dd33a26e02/VDSC_2025_Pharma%20Sector_VIE.pdf?downloadFrom=ManagementReport-9714
+- [3] Stockbiz: Cuộc chiến mới của ngành dược. https://stockbiz.vn/tin-tuc/cuoc-chien-moi-cua-nganh-duoc/40361759
+- [6] Thư viện Pháp luật: Quyết định 1165/QĐ-TTg năm 2023 về Chiến lược quốc gia phát triển ngành Dược đến 2030, tầm nhìn 2045. https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Quyet-dinh-1165-QD-TTg-2023-Chien-luoc-quoc-gia-phat-trien-nganh-Duoc-den-2030-tam-nhin-2045-581801.aspx
+- [7] Cục Hải quan: Nhập khẩu hàng hóa theo kỳ, kỳ 2 tháng 12/2025 (số sơ bộ). https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/1/7/2025-t12k2-1n(vn-sb).pdf
+- [8] Vinanet: Kim ngạch nhập khẩu dược phẩm năm 2025 trị giá gần 4,3 tỷ USD. https://vinanet.vn/thuong-mai-cha/kim-ngach-nhap-khau-duoc-pham-nam-2025-tri-gia-gan-43-ty-usd-805364.html
+- [9] Bộ Y tế: Dự thảo tờ trình về thông tư danh mục thuốc sản xuất trong nước trên dây chuyền đạt tiêu chuẩn châu Âu (4/2026). https://moh.gov.vn/resource/CustomsCMS/BO_YTE/2026/5/4/1.%20D%20%20th%20o%20t%20%20tr%CC%81nh%20BT%2029.4.26.pdf
+- [10] Nông nghiệp và Môi trường: Bảo đảm nguồn cung thuốc, tăng tốc chuyển đổi số ngành dược. https://nongnghiepmoitruong.vn/bao-dam-nguon-cung-thuoc-tang-toc-chuyen-doi-so-nganh-duoc-d817004.html
+- [11] VietTimes: Hàng nghìn hồ sơ đăng ký lưu hành thuốc bị tồn đọng đã được giải quyết. https://viettimes.vn/hang-nghin-ho-so-dang-ky-luu-hanh-thuoc-bi-ton-dong-da-duoc-giai-quyet-post201982.html
+- [12] Vietstock: Ngành dược tiếp đà tăng trưởng trong quý 3/2026. https://vietstock.vn/2026/11/nganh-duoc-tiep-da-tang-truong-trong-quy-3-737-1517910.htm
+- [13] Việt Báo: Thế trận giằng co giữa Long Châu, Pharmacity, An Khang trên thị trường dược phẩm. https://vietbao.vn/the-tran-giang-co-giua-long-chau-pharmacity-an-khang-tren-thi-truong-duoc-pham-605356.html
+- [14] CafeF: An Khang ghi nhận lãi tháng thứ 4 liên tiếp sau tái cấu trúc. https://cafef.vn/an-khang-mang-tien-ve-cho-me-ghi-nhan-lai-thang-thu-4-lien-tiep-sau-tai-cau-truc-1882607281431432.chn
+- [15] Stockbiz: Pharmacity trở lại đường đua nhưng cuộc chơi giờ đã khác. https://stockbiz.vn/tin-tuc/pharmacity-tro-lai-duong-dua-nhung-cuoc-choi-gio-da-khac/40904024
+- [16] Thanh Niên: Chậm triển khai liên thông đơn thuốc quốc gia. https://thanhnien.vn/cham-trien-khai-lien-thong-don-thuoc-quoc-gia-185250409182421209.htm
+- [17] Báo Thanh Hóa: Bảo hiểm y tế hoàn thành sớm mục tiêu 5 năm với tỷ lệ bao phủ 95,2% dân số. https://baothanhhoa.vn/bao-hiem-y-te-hoan-thanh-som-muc-tieu-5-nam-voi-ty-le-bao-phu-95-2-dan-so-277563.htm
+- [19] MekongAsean: Mở rộng quyền lợi bảo hiểm y tế trước áp lực gia tăng chi phí điều trị. https://mekongasean.vn/mo-rong-quyen-loi-bao-hiem-y-te-truoc-ap-luc-gia-tang-chi-phi-dieu-tri-61756.html
+- [20] Nhân Dân: Bộ Y tế đề xuất tăng thời hạn phiếu chuyển khám chữa bệnh bảo hiểm y tế lên 20 ngày. https://nhandan.vn/bo-y-te-de-xuat-tang-thoi-han-phieu-chuyen-kham-chua-benh-bao-hiem-y-te-len-20-ngay-post994340.html
+- [22] Dân trí: Thuốc mới đắt đỏ, thách thức với người bệnh và quỹ bảo hiểm y tế. https://dantri.com.vn/suc-khoe/thuoc-moi-dat-do-thach-thuc-voi-nguoi-benh-va-quy-bao-hiem-y-te-20261112161546892.htm
+- [23] Báo Đầu tư: Khám chữa bệnh bảo hiểm y tế, nhiều thay đổi quan trọng từ năm 2025. https://baodautu.vn/kham-chua-benh-bao-hiem-y-te-nhieu-thay-doi-quan-trong-tu-nam-2025-d245482.html
+- [25] Báo Đầu tư: Phòng ngừa biến chứng bệnh mạn tính nhờ tầm soát công nghệ cao (26/4/2026). https://baodautu.vn/tin-moi-y-te-ngay-264-phong-ngua-bien-chung-benh-man-tinh-nho-tam-soat-cong-nghe-cao-chuyen-sau-d577113.html
+- [27] Nhân Dân: Tăng cường truyền thông chăm sóc sức khỏe tại cộng đồng. https://nhandan.vn/tang-cuong-truyen-thong-cham-soc-suc-khoe-tai-cong-dong-post979239.html
+- [29] Sở Y tế Hà Tĩnh: Đề xuất bảo hiểm y tế trả tiền sàng lọc tăng huyết áp, đái tháo đường. https://soyte.hatinh.gov.vn/tin-tuc-su-kien/de-xuat-bhyt-tra-tien-sang-loc-tang-huyet-ap-dai-thao-duong.html
+- [33] Dược Hậu Giang: Báo cáo Hội đồng quản trị năm 2024 và kế hoạch 2025. https://dhgpharma.com.vn/sites/default/files/2025-04/7.%20BC001%20Bao%20cao%20HDQT%20nam%202024%20-%20KH%202025_0.pdf
+- [36] CafeF: Dược Hậu Giang báo lãi quý III thấp nhất trong hơn 15 năm. https://cafef.vn/duoc-hau-giang-dhg-bao-lai-quy-iii-thap-nhat-trong-hon-15-nam-188261028102416168.chn
+- [38] VnEconomy: Kênh bệnh viện hồi phục, Imexpharm duy trì tăng trưởng lợi nhuận sau 9 tháng. https://vneconomy.vn/kenh-etc-hoi-phuc-imexpharm-duy-tri-tang-truong-loi-nhuan-sau-9-thang.htm
+- [43] Kinhdoanhnet: Traphaco dùng phụ gia thực phẩm sản xuất 1.347 lô thuốc. https://kinhdoanhnet.vn/traphaco-dung-phu-gia-thuc-pham-san-xuat-1347-lo-thuoc-a81299.html
+- [44] VietnamFinance: Đằng sau bức tranh lợi nhuận trái chiều của doanh nghiệp ngành dược. https://vietnamfinance.vn/dang-sau-buc-tranh-loi-nhuan-trai-chieu-cua-dn-nganh-duoc-d153121.html
+- [46] Việt Báo: Chuỗi Long Châu không ngừng mở rộng mạng lưới. https://vietbao.vn/chuoi-long-chau-khong-ngung-mo-rong-mang-luoi-nang-tam-dich-vu-cham-soc-suc-khoe-den-gan-nguoi-dan-614024.html
+- [54] VnFinance: Imexpharm lãi 250 tỷ đồng sau 9 tháng, hoàn thành 65% kế hoạch năm. https://vnfinance.vn/imexpharm-lai-250-ty-dong-sau-9-thang-hoan-thanh-65-ke-hoach-nam-74021.html
+- [58] Bộ Y tế: Luật số 44/2024/QH15 sửa đổi, bổ sung một số điều của Luật Dược. https://moh.gov.vn/en/tuyen-truyen-huong-dan-thuc-hien-phap-luat-noi-chung/-/asset_publisher/tDscDpO1RiBD/content/luat-so-44-2024-qh15-sua-oi-bo-sung-mot-so-ieu-cua-luat-duocj
+- [59] LuatVietnam: Điểm mới Luật Dược sửa đổi 2024. https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-duoc-sua-doi-2024-883-100212-article.html
+- [60] Báo Hải Phòng: Những điểm mới của Luật Dược sửa đổi, bổ sung 2024. https://baohaiphong.vn/nhung-diem-moi-cua-luat-duoc-sua-doi-bo-sung-2024-514665.html
+- [61] Bigboss Law: Luật Dược sửa đổi, hành trang cho ngành dược Việt Nam thời kỳ mới. https://bigbosslaw.com/luat-duoc-sua-doi-hanh-trang-cho-nganh-duoc-viet-nam-thoi-ky-moi/
+- [63] LuatVietnam: Dự thảo Nghị định sửa đổi, bổ sung Nghị định 163/2025/NĐ-CP hướng dẫn Luật Dược. https://luatvietnam.vn/y-te/du-thao-nghi-dinh-sua-doi-bo-sung-nghi-dinh-163-2025-nd-cp-ve-luat-duoc-453137-d10.html
+- [65] Bộ Y tế: Thông tư 32/2026/TT-BYT ngày 29/7/2026 quy định đăng ký lưu hành thuốc, nguyên liệu làm thuốc. https://benhvienungbuou.vn/wp-content/uploads/2026/08/Thong-tu-32.2026.TT-BYT-ngay-29.07.2026-quy-dinh-viec-dang-ky-luu-hanh-thuoc-nguyen-lieu-lam-thuoc-do-Bo-truong-Bo-Y-te-ban-hanh.pdf
+- [66] LuatVietnam: Thông tư 32/2026/TT-BYT quy định đăng ký lưu hành thuốc và nguyên liệu làm thuốc. https://luatvietnam.vn/y-te/thong-tu-32-2026-tt-byt-quy-dinh-dang-ky-luu-hanh-thuoc-va-nguyen-lieu-lam-thuoc-442224-d1.html
+- [70] Cổng thông tin Chính phủ: Thông tư của Bộ Y tế (tháng 11/2026) về danh mục thuốc có ít nhất 3 hãng trong nước sản xuất trên dây chuyền tiêu chuẩn châu Âu. https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf
+- [71] Cục Quản lý Dược: Dự thảo thông tư lần 2 về danh mục thuốc sản xuất trong nước đạt tiêu chuẩn châu Âu. https://dav.gov.vn/images/upload_file/2026/2du-thao-thong-tu-lan-2_1777451974.pdf
+- [73] CafeF: Bắt buộc kê đơn thuốc điện tử. https://cafef.vn/bat-buoc-ke-don-thuoc-dien-tu-188250710063909342.chn
+- [75] Thư viện Pháp luật: Luật Dược sửa đổi 2024 số 44/2024/QH15. https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Luat-Duoc-sua-doi-2024-so-44-2024-QH15-583839.aspx
+- [76] VietnamPlus: Chiến lược quốc gia phát triển ngành Dược Việt Nam đến năm 2030. https://www.vietnamplus.vn/chien-luoc-quoc-gia-phat-trien-nganh-duoc-viet-nam-den-nam-2030-post901199.vnp
+- [78] Medcomm: Tăng cường kê đơn thuốc điện tử, liên thông đơn thuốc và bán thuốc theo đơn. https://medcomm.vn/news/tin-tuc/tang-cuong-ke-don-thuoc-dien-tu-lien-thong-don-thuoc-va-ban-thuoc-theo-don
+- [79] Nhân Dân (chuyên đề): Bệnh án điện tử, đơn thuốc điện tử, chìa khóa mở cánh cửa bệnh viện thông minh. https://special.nhandan.vn/benh-an-dien-tu-don-thuoc-dien-tu-chia-khoa-mo-canh-cua-benh-vien-thong-minh/index.html
+- [80] Thanh Niên: Người bệnh trong nước sớm tiếp cận nhiều thuốc mới trị ung thư, bệnh tim mạch. https://thanhnien.vn/nguoi-benh-trong-nuoc-som-tiep-can-nhieu-thuoc-moi-tri-ung-thu-benh-tim-mach-185240702170431121.htm
+- [82] Trung tâm Quốc gia về Thông tin thuốc và Theo dõi phản ứng có hại của thuốc: Tổng kết báo cáo năm 2025. https://magazine.canhgiacduoc.org.vn/Magazine/Details/335
+- [83] Trung tâm Quốc gia về Thông tin thuốc và Theo dõi phản ứng có hại của thuốc: Tổng kết báo cáo năm 2024. https://magazine.canhgiacduoc.org.vn/Magazine/Details/316
+- [84] Viện Kiểm nghiệm thuốc Trung ương: Thông báo mời báo giá dịch vụ thử nghiệm lâm sàng. https://nidqc.gov.vn/thong-bao-moi-bao-gia-dich-vu-thu-nghiem-lam-sang
+- [86] Cổng Pháp luật Quốc gia: Thông tư 32/2026/TT-BYT. https://phapluat.gov.vn/legal-documents/b3c8a3e0-9945-11f1-9dcb-2dbe29d2ab4a
+- [87] LuatVietnam: Thông tư 50/2025/TT-BYT quy định thử thuốc trên lâm sàng, hiệu lực từ 27/02/2026. https://luatvietnam.vn/y-te/thong-tu-50-2025-tt-byt-quy-dinh-thu-thuoc-tren-lam-sang-hieu-luc-tu-27-02-2026-422988-d1.html
+- [88] Biotechnology Innovation Organization, Informa và QLS: Clinical Development Success Rates 2011-2020. https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf
+- [89] Drug Discovery Trends: Deloitte report showed pharma returns rising to 7%. https://www.drugdiscoverytrends.com/deloitte-report-showed-pharma-returns-rising-to-7-glp-1s-did-most-of-the-work/
+- [90] Deloitte: Measuring the return from pharmaceutical innovation. https://www.deloitte.com/uk/en/Industries/life-sciences-health-care/research/measuring-return-from-pharmaceutical-innovation.html
+- [92] Nông nghiệp và Môi trường: Traphaco thu nghìn tỷ trước khi bị Thanh tra Chính phủ chỉ loạt sai phạm. https://nongnghiepmoitruong.vn/ong-lon-duoc-pham-traphaco-thu-nghin-ty-truoc-khi-bi-thanh-tra-chinh-phu-chi-loat-sai-pham-d845209.html
+- [93] Dữ liệu Pháp luật: Thông tư 12/2025/TT-BYT quy định đăng ký lưu hành thuốc, nguyên liệu làm thuốc. https://dulieuphapluat.vn/van-ban/y-te-van-ban/thong-tu-122025tt-byt-quy-dinh-viec-dang-ky-luu-hanh-thuoc-nguyen-lieu-lam-thuoc-do-bo-truong-bo-y-te-ban-hanh-1205159.html
+- [94] Đầu tư Tài chính (Sài Gòn Giải Phóng): Tự chủ chiến lược về kinh tế trong bối cảnh tái cấu trúc toàn cầu. https://dttc.sggp.org.vn/tu-chu-chien-luoc-ve-kinh-te-trong-boi-canh-tai-cau-truc-toan-cau-post133474.html
+- [95] VnBusiness: Thị trường dược phẩm, cơ hội vàng nhưng ngổn ngang thách thức. https://vnbusiness.vn/thi-truong-duoc-pham-co-hoi-vang-nhung-ngon-ngang-thach-thuc.html
+- [97] Người Quan Sát: Cơ cấu lại sản phẩm để tối ưu chi phí, Dược Hậu Giang báo lãi 500 tỷ đồng. https://nguoiquansat.vn/co-cau-lai-san-pham-de-toi-uu-chi-phi-duoc-hau-giang-dhg-bao-lai-500-ty-dong-232929.html
+- [98] Trung tâm Quốc gia về Thông tin thuốc và Theo dõi phản ứng có hại của thuốc: Xuất bản Bản tin Cảnh giác Dược số 3/2025. http://canhgiacduoc.org.vn/GioiThieuChung/TrangTinHoatDong/5732/xuat-ban-ban-tin-so-03-2025.htm
+- [100] Vietstock: Imexpharm sắp tổ chức đại hội bất thường kiện toàn nhân sự sau đổi chủ. https://vietstock.vn/2026/05/imexpharm-sap-to-chuc-dai-hoi-bat-thuong-kien-toan-nhan-su-sau-doi-chu-737-1445616.htm
+- [101] VietTimes: Thế trận giằng co giữa Long Châu, Pharmacity, An Khang trên thị trường dược phẩm. https://viettimes.vn/the-tran-giang-co-giua-long-chau-pharmacity-an-khang-tren-thi-truong-duoc-pham-post205148.html
+- [103] Báo Hà Tĩnh: Nhập khẩu dược phẩm năm 2025 đạt gần 4,3 tỷ USD. https://baohatinh.vn/tv/nhap-khau-duoc-pham-nam-2025-dat-gan-43-ty-usd-30180.html
+- [104] Thư viện Pháp luật: Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân. https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-13-2023-ND-CP-bao-ve-du-lieu-ca-nhan-465185.aspx
