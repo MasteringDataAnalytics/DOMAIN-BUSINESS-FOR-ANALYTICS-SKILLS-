@@ -1,0 +1,60 @@
+# Nguồn
+
+Số thứ tự ở đây khớp với ký hiệu [n] trong các tệp tham chiếu của skill (khác số in ở chân trang PDF, vì PDF đánh số lại).
+
+- [U] Umbrex. https://umbrex.com
+- [1] Bộ Công Thương: Cục Thương mại điện tử và Kinh tế số tổng kết công tác năm 2025 (quy mô khoảng 31 tỷ USD, tăng 25,5%). https://moit.gov.vn/tin-tuc/cuc-thuong-mai-dien-tu-va-kinh-te-so-tong-ket-cong-tac-nam-2025-va-trien-khai-nhiem-vu-nam-2026.html
+- [2] Liên đoàn Thương mại và Công nghiệp Việt Nam: Năm 2026 thương mại điện tử Việt Nam tăng 21%, cán mốc hơn 37 tỷ USD. https://vcci.com.vn/news/nam-2026-thuong-mai-dien-tu-viet-nam-tang-21-can-moc-hon-37-ty-usd
+- [3] Thời báo Tài chính Việt Nam: Quy mô bán lẻ thương mại điện tử ước đạt 31 tỷ USD năm 2025. https://thoibaotaichinhvietnam.vn/quy-mo-ban-le-linh-vuc-thuong-mai-dien-tu-uoc-dat-31-ty-usd-trong-nam-2025-191725.html
+- [4] Liên đoàn Thương mại và Công nghiệp Việt Nam: Thương mại điện tử Việt Nam chạm mốc 32 tỷ USD năm 2026 theo e-Conomy SEA 2026. https://vcci.com.vn/tin-tuc/thuong-mai-dien-tu-viet-nam-cham-moc-32-ty-usd-nam-2026
+- [5] Vietnam+: Zalo có 81,3 triệu người dùng hàng tháng. https://www.vietnamplus.vn/zalo-co-813-trieu-nguoi-dung-hang-thang-post1127226.vnp
+- [6] Znews: Gần 80 triệu người dùng Zalo mỗi tháng trong năm 2025. https://znews.vn/gan-80-trieu-nguoi-dung-zalo-moi-thang-trong-nam-2025-post1623499.html
+- [7] VnEconomy: Thương mại điện tử dẫn đầu danh sách điểm nóng phát sinh tranh chấp (báo cáo thường niên 2025 của Ủy ban Cạnh tranh Quốc gia). https://vneconomy.vn/thuong-mai-dien-tu-dan-dau-danh-sach-diem-nong-phat-sinh-tranh-chap.htm
+- [8] Tạp chí Công Thương: Bảo vệ quyền lợi người tiêu dùng, nâng cao hiệu quả thực thi pháp luật. https://tapchicongthuong.vn/magazine/emagazine--bao-ve-quyen-loi-nguoi-tieu-dung--nang-cao-hieu-qua-thuc-thi-phap-luat--kien-tao-moi-truong-kinh-doanh-ben-vung-413449.htm
+- [9] Thời báo Tài chính Việt Nam: Mở rộng cơ chế bảo vệ người tiêu dùng trên môi trường số. https://thoibaotaichinhvietnam.vn/mo-rong-co-che-bao-ve-nguoi-tieu-dung-tren-moi-truong-so-202941-202941.html
+- [10] Diễn đàn Doanh nghiệp: Dữ liệu và ứng dụng AI trong quản trị trải nghiệm khách hàng (Báo cáo Trải nghiệm Khách hàng Việt Nam 2025). https://diendandoanhnghiep.vn/du-lieu-va-ung-dung-ai-trong-quan-tri-trai-nghiem-khach-hang-10167861.html
+- [11] Liên đoàn Thương mại và Công nghiệp Việt Nam: Doanh nghiệp Việt số hóa mạnh, trải nghiệm khách hàng vẫn chưa theo kịp (Vietnam CX Report 2027). https://vcci.com.vn/tin-tuc/doanh-nghiep-viet-so-hoa-manh-trai-nghiem-khach-hang-van-chua-theo-kip
+- [12] VnBusiness: Chatbot không giữ được khách, doanh nghiệp mất cả đơn hàng. https://vnbusiness.vn/chatbot-khong-giu-duoc-khach-doanh-nghiep-mat-ca-don-hang.html
+- [13] Tạp chí Công Thương: Trung tâm Chăm sóc khách hàng Tổng công ty Điện lực miền Bắc tăng tốc phục vụ mùa cao điểm nắng nóng. https://tapchicongthuong.vn/trung-tam-cham-soc-khach-hang-evnnpc--tang-toc-phuc-vu-mua-cao-diem-nang-nong-519514.htm
+- [14] Vietnam+: Nghịch lý doanh nghiệp thời AI, mọi chỉ số xanh khách hàng vẫn không hài lòng. https://www.vietnamplus.vn/nghich-ly-doanh-nghiep-thoi-ai-moi-chi-so-xanh-khach-hang-van-khong-hai-long-post1128060.vnp
+- [15] Liên đoàn Thương mại và Công nghiệp Việt Nam: LPBank ứng dụng AI vào trung tâm dịch vụ khách hàng. https://vcci.com.vn/tin-tuc/lpbank-ung-dung-ai-vao-trung-tam-dich-vu-khach-hang-trai-nghiem-the-he-so
+- [16] Hiệp hội Ngân hàng Việt Nam: Trí tuệ nhân tạo đẩy nhanh chuyển đổi số ngành ngân hàng. https://vnba.org.vn/vi/tri-tue-nhan-tao--ai--day-nhanh-chuyen-doi-so-nganh-ngan-hang-15271.htm
+- [17] JobsGO: Mức lương nhóm nghề Dịch vụ khách hàng năm 2026. https://jobsgo.vn/luong-nganh-dich-vu-khach-hang.html
+- [18] CareerViet: Việc làm nhân viên chăm sóc khách hàng (cập nhật tháng 10/2026). https://careerviet.vn/viec-lam/nhan-vien-cham-soc-khach-hang-k-vi.html
+- [19] LuatVietnam: Chính thức tăng lương tối thiểu vùng từ 01/01/2026 theo Nghị định 293/2025/NĐ-CP. https://luatvietnam.vn/tin-van-ban-moi/chinh-thuc-tang-luong-toi-thieu-vung-cao-nhat-350000-dong-tu-01-01-2026-186-105235-article.html
+- [20] Báo Pháp luật Việt Nam: Dự thảo Luật Bưu chính sửa đổi, doanh thu bưu chính vượt 87.000 tỷ đồng. https://doanhnhan.baophapluat.vn/du-thao-luat-buu-chinh-sua-doi-doanh-thu-buu-chinh-vuot-87-000-ty-dong-luat-can-theo-kip-thi-truong.html
+- [21] Luật Minh Khuê: Yêu cầu bắt buộc đối với nội dung tạo bởi AI từ 01/3/2026 (Luật Trí tuệ nhân tạo số 134/2025/QH15). https://luatminhkhue.vn/yeu-cau-bat-buoc-doi-voi-noi-dung-tao-boi-ai-tu-1-3-2026.aspx
+- [22] Tạp chí Luật sư Việt Nam: Nghị định 142/2026/NĐ-CP, thông báo và gắn nhãn nội dung do AI tạo ra. https://lsvn.vn/thong-bao-va-gan-nhan-nhan-biet-noi-dung-do-ai-tao-ra-the-nao-a172678.html
+- [23] Báo Thanh tra: Người tiêu dùng phản ánh, khiếu nại trên sàn thương mại điện tử thế nào (Luật Thương mại điện tử 2025). https://thanhtra.com.vn/kinh-doanh-A08BE54D6/nguoi-tieu-dung-phan-anh-khieu-nai-tren-san-thuong-mai-dien-tu-the-nao-8916ceda6.html
+- [24] Tạp chí Công Thương: Luật Thương mại điện tử, từ nghĩa vụ tuân thủ đến lợi thế cạnh tranh (Nghị định 248/2026/NĐ-CP). https://tapchicongthuong.vn/magazine/luat-thuong-mai-dien-tu--tu-nghia-vu-tuan-thu-den-loi-the-canh-tranh-540882.htm
+- [25] PwC Việt Nam: Quy định mới về bảo vệ dữ liệu cá nhân (Nghị định 356/2025/NĐ-CP). https://www.pwc.com/vn/vn/publications/legal-news-brief/20260128-new-rules-personal-data-protection.html
+- [26] Thư viện Pháp luật: Nguyên tắc khi sử dụng thông tin của người tiêu dùng từ 01/7/2024 (Luật 19/2023/QH15). https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/nguyen-tac-khi-su-dung-thong-tin-cua-nguoi-tieu-dung-tu-01-07-2024-8094.html
+- [27] Bộ Công Thương: Những điểm mới của Nghị định số 55/2024/NĐ-CP. https://moit.gov.vn/tin-tuc/bao-chi-voi-nguoi-dan/nhung-diem-moi-cua-nghi-dinh-so-55-2024-nd-cp-quy-dinh-chi-tiet-mot-so-dieu-cua-luat-bao-ve-quyen-loi-nguoi-tieu-dung-20.html
+- [28] Thư viện Pháp luật: Nghị định 356/2025/NĐ-CP hướng dẫn Luật Bảo vệ dữ liệu cá nhân. https://thuvienphapluat.vn/van-ban/Quyen-dan-su/Nghi-dinh-356-2025-ND-CP-huong-dan-Luat-Bao-ve-du-lieu-ca-nhan-687428.aspx
+- [29] Báo Pháp luật Việt Nam: Thế Giới Di Động vượt kế hoạch lợi nhuận năm sau 9 tháng. https://doanhnhan.baophapluat.vn/the-gioi-di-dong-mwg-vuot-ke-hoach-loi-nhuan-nam-sau-9-thang-doanh-thu-10-thang-dat-hon-167-200-ty-dong.html
+- [30] TheLEADER: Long Châu đóng góp 69% doanh thu FPT Retail. https://theleader.vn/long-chau-dong-gop-69-doanh-thu-fpt-retail-d48350.html
+- [31] Salesforce: 12 Customer Service KPIs Every Service Team Should Measure. https://www.salesforce.com/service/what-is-customer-service/kpi/
+- [32] Salesforce: State of Service, ấn bản thứ 7. https://www.salesforce.com/blog/state-of-service/
+- [33] Salesforce Help: Agent Analytics, cách phân loại kết quả phiên từ 16/7/2026. https://help.salesforce.com/s/articleView?id=005305353&type=1
+- [34] Salesforce: Agentforce Observability, How Do You Know if Your AI Agent Is Doing a Good Job. https://www.salesforce.com/blog/agentforce-observability/
+- [35] Salesforce Help: Handle Time và Active Time của Agent Work trong Omni-Channel. https://help.salesforce.com/s/articleView?id=000382097&type=1
+- [36] SQM Group: What Is a Good First Call Resolution Rate. https://www.sqmgroup.com/resources/library/blog/what-good-first-call-resolution-rate
+- [37] Consortium for Service Innovation: KCS v6 Practices Guide. https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide
+- [38] ICMI: Contact Center Metrics and KPIs. https://www.icmi.com/files/StudentResourcePage/CCF/CCMetricsKPIs.pdf
+- [39] Call Centre Helper: The Difference Between Occupancy and Utilisation. https://www.callcentrehelper.com/difference-occupancy-utilisation-132518.htm
+- [40] MeasuringU: 10 Things to Know About the Customer Effort Score. https://measuringu.com/customer-effort-score/
+- [41] Bain & Company: Net Promoter 3.0. https://www.bain.com/insights/net-promoter-3-0/
+- [42] Gartner: Customers Are Three Times More Likely to Use Third-Party GenAI Than Company-Provided Chatbots for Customer Service. https://www.gartner.com/en/newsroom/press-releases/2026-07-08-gartner-survey-finds-customers-are-three-times-more-likely-to-use-third-party-genai-than-company-provided-chatbots-for-customer-service
+- [43] Business Wire: Gartner Survey Finds 85% of Service and Support Leaders Are Expanding Human Agent Responsibilities. https://www.businesswire.com/news/home/20260428850485/en/Gartner-Survey-Finds-85-of-Service-and-Support-Leaders-are-Expanding-Human-Agent-Responsibilities-Despite-Expectations-of-Mass-AI-Layoffs
+- [44] Yahoo Finance: COPC Inc. Announces COPC Customer Experience Standard Release 8.0. https://finance.yahoo.com/news/copc-inc-announces-copc-customer-145200358.html
+- [45] Call Centre Tools: What Is Erlang A. https://www.callcentretools.com/what-is-erlang-a-18.htm
+- [46] Thị trường Tài chính Tiền tệ: Người tiêu dùng châu Á đón nhận AI nhưng vẫn đề cao tương tác con người (khảo sát Genesys và Twimbit). https://thitruongtaichinhtiente.vn/nguoi-tieu-dung-chau-a-don-nhan-ai-nhung-van-de-cao-tuong-tac-con-nguoi-75445.html
+- [47] Nhà Đầu tư: EVN đưa tổng đài chăm sóc khách hàng 1558 vào hoạt động từ ngày 15/8/2026. https://nhadautu.vn/evn-chinh-thuc-dua-tong-dai-cham-soc-khach-hang-1558-vao-hoat-dong-tu-ngay-15-8-2026-d107007.html
+- [48] Salesforce: What Is First Call Resolution. https://www.salesforce.com/service/contact-center/first-call-resolution/
+- [49] Call Centre Helper: How to Calculate Forecast Accuracy. https://www.callcentrehelper.com/calculate-forecast-accuracy-113808.htm
+- [50] Gartner: Organizations Need to Move From a Reactive to a Proactive Customer Service Model (khảo sát hơn 6.000 khách hàng, 2020). https://www.gartner.com/en/newsroom/press-releases/2020-10-19-gartner-says-organizations-need-to-move-from-a-reacti
+- [51] Retail Customer Experience: Flawed Proactive Customer Service Does More Harm Than Good (khảo sát Gartner hơn 4.800 khách hàng). https://www.retailcustomerexperience.com/news/flawed-proactive-customer-service-does-more-harm-than-good/
+- [52] Salesforce: Customer Service Statistics (State of Service, ấn bản thứ 6). https://www.salesforce.com/news/stories/customer-service-statistics-2024/
+- [53] VietNamNet: 48% người tiêu dùng Việt xem đánh giá trên mạng trước khi mua hàng (DoubleVerify Global Insights 2025). https://vietnamnet.vn/48-nguoi-tieu-dung-viet-xem-danh-gia-tren-mang-truoc-khi-mua-hang-2473882.html
+- [54] Bộ Công Thương: Cơ chế bảo vệ quyền lợi người tiêu dùng dễ bị tổn thương trong Luật Bảo vệ quyền lợi người tiêu dùng sửa đổi. https://moit.gov.vn/tin-tuc/bao-chi-voi-nguoi-dan/co-che-bao-ve-quyen-loi-nguoi-tieu-dung-de-bi-ton-thuong-trong-luat-bao-ve-quyen-loi-nguoi-tieu-dung-sua-doi-the-hien-ch.html
+- [55] Umbrex: Customer Service & Support Analyses (danh mục phân tích dịch vụ và hỗ trợ khách hàng). https://umbrex.com/resources/company-analysis/customer-service-support/forecast-accuracy-for-contact-volume/
