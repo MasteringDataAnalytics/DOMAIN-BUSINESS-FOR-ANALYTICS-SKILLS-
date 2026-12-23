@@ -1,0 +1,69 @@
+# Nguồn tham chiếu
+
+Khung PT 01-27 ghi công "Umbrex" (https://umbrex.com); PT 28-37 do MDA biên soạn. Nguồn 33, 34, 36, 37, 42 là nguồn thứ cấp: đối chiếu tài liệu gốc trước khi dùng làm mục tiêu.
+
+- [1] Tạp chí Công Thương: Tối ưu hóa chi phí logistics, tạo động lực thúc đẩy xuất khẩu. https://tapchicongthuong.vn/toi-uu-hoa-chi-phi-logistics--tao-dong-luc-thuc-day-xuat-khau-552033.htm
+- [2] Liên đoàn Thương mại và Công nghiệp Việt Nam: Giảm chi phí logistics để tăng sức cạnh tranh xuất khẩu. https://www.vcci.com.vn/tin-tuc/giam-chi-phi-logistics-de-tang-suc-canh-tranh-xuat-khau
+- [3] Nông nghiệp và Môi trường: Điểm nghẽn logistics, bài 1: Chi phí tăng chưa từng có. https://nongnghiepmoitruong.vn/diem-nghen-logistics-bai-1-chi-phi-tang-chua-tung-co-d820041.html
+- [4] VietnamPlus: Giảm chi phí logistics, biến lợi thế biển thành lợi thế cạnh tranh. https://www.vietnamplus.vn/giam-chi-phi-logistics-bien-loi-the-bien-thanh-loi-the-canh-tranh-post1136271.amp
+- [5] Liên đoàn Thương mại và Công nghiệp Việt Nam: Xây dựng chuỗi logistics số đồng bộ để nâng sức cạnh tranh. https://vcci.com.vn/en/news/xay-dung-chuoi-logistics-so-dong-bo-de-nang-suc-canh-tranh
+- [6] FreightWaves: 2026 State of Logistics report, volatility is the new normal. https://www.freightwaves.com/news/2026-state-of-logistics-report-volatility-new-normal
+- [7] Trung tâm WTO và Hội nhập: Xuất nhập khẩu vượt 1,1 nghìn tỷ USD sau 11 tháng. https://trungtamwto.vn/tin-tuc/34176-xuat-nhap-khau-vuot-11-nghin-ty-usd-sau-11-thang
+- [8] VnEconomy: Xuất nhập khẩu năm 2025 cán đích kỷ lục hơn 930 tỷ USD. https://vneconomy.vn/xuat-nhap-khau-nam-2025-can-dich-ky-luc-hon-930-ty-usd.htm
+- [9] Thương hiệu và Công luận: Năm 2025 xuất nhập khẩu bứt phá, Hoa Kỳ tiếp tục là thị trường xuất khẩu lớn nhất. https://thuonghieucongluan.com.vn/nam-2025-xuat-nhap-khau-but-pha-hoa-ky-tiep-tuc-la-thi-truong-xuat-khau-lon-nhat-a298845.html
+- [10] VnEconomy: Xuất nhập khẩu Việt Nam lập cột mốc lịch sử 900 tỷ USD. https://vneconomy.vn/xuat-nhap-khau-viet-nam-lap-cot-moc-lich-su-900-ty-usd.htm
+- [11] Thị trường Tài chính Tiền tệ: Năm 2025 xuất nhập khẩu vượt mốc 930 tỷ USD, xuất siêu hơn 20 tỷ USD. https://thitruongtaichinhtiente.vn/nam-2025-xuat-nhap-khau-vuot-moc-930-ty-usd-xuat-sieu-hon-20-ty-usd-76025.html
+- [12] VietnamPlus: Ngành cảng biển Việt Nam trước cơ hội tăng trưởng và thách thức mới. https://www.vietnamplus.vn/nganh-cang-bien-viet-nam-truoc-co-hoi-tang-truong-va-thach-trhuc-moi-post1099669.vnp
+- [13] Tiền Phong: Hai cảng biển Việt Nam vượt qua nhiều ông lớn thế giới. https://tienphong.vn/hai-cang-bien-viet-nam-vuot-qua-nhieu-ong-lon-the-gioi-post1850810.tpo
+- [14] Liên đoàn Thương mại và Công nghiệp Việt Nam: Việt Nam có 3 cảng biển lọt top 100 cảng lưu thông nhiều hàng hóa nhất thế giới. https://www.vcci.com.vn/tin-tuc/viet-nam-co-3-cang-bien-lot-top-100-cang-luu-thong-nhieu-hang-hoa-nhat-the-gioi
+- [15] Báo Đầu tư: Tổng công ty Hàng hải Việt Nam cán mốc lợi nhuận 3.079 tỷ đồng trong năm 2025. https://baodautu.vn/tong-cong-ty-hang-hai-viet-nam-can-moc-loi-nhuan-3079-ty-dong-trong-nam-2025-d501671.html
+- [16] Nông nghiệp và Môi trường: Xung đột Trung Đông, doanh nghiệp vận tải không kịp xoay xở. https://nongnghiepmoitruong.vn/xung-dot-trung-dong-doanh-nghiep-van-tai-khong-kip-xoay-xo-d800545.html
+- [17] VnEconomy: Chi phí logistics tăng trở lại, thách thức mới với doanh nghiệp xuất khẩu. https://vneconomy.vn/chi-phi-logistics-tang-tro-lai-thach-thuc-moi-voi-doanh-nghiep-xuat-khau.htm
+- [18] Bộ Công Thương: Cục Thương mại điện tử và Kinh tế số tổng kết công tác năm 2025 và triển khai nhiệm vụ năm 2026. https://moit.gov.vn/tin-tuc/cuc-thuong-mai-dien-tu-va-kinh-te-so-tong-ket-cong-tac-nam-2025-va-trien-khai-nhiem-vu-nam-2026.html
+- [20] Bộ Nội vụ: Thông báo tình hình tai nạn lao động năm 2025. https://moha.gov.vn//Upload/437eff64-dd13-4cb1-9782-6af6552c89faThong%20bao%20TNLD%20nam%202025.pdf
+- [21] VnEconomy: Tai nạn lao động gây thiệt hại hơn 14.000 tỷ đồng trong năm 2025. https://vneconomy.vn/tai-nan-lao-dong-gay-thiet-hai-hon-14000-ty-dong-trong-nam-2025.htm
+- [22] Đại Đoàn Kết: Tai nạn lao động, thực trạng và giải pháp. https://daidoanket.vn/tai-nan-lao-dong-thuc-trang-va-giai-phap.html
+- [23] Nhân Dân: Phòng ngừa tai nạn lao động. https://nhandan.vn/phong-ngua-tai-nan-lao-dong-post998477.html
+- [24] Công ty Chứng khoán FPT qua Vietstock: Báo cáo cập nhật Gemadept, kết quả kinh doanh năm 2025. https://finance.vietstock.vn/downloadedoc/19723
+- [25] Diễn đàn Doanh nghiệp: Tái cấu trúc để mở rộng không gian tăng trưởng, Viettel Post đạt lợi nhuận kỷ lục năm 2025. https://diendandoanhnghiep.vn/tai-cau-truc-de-mo-rong-khong-gian-tang-truong-viettel-post-dat-loi-nhuan-ky-luc-nam-2025-10177719.html
+- [26] VietTimes: Vì sao doanh nghiệp cảng biển thắng lớn trong năm 2025. https://viettimes.vn/vi-sao-doanh-nghiep-cang-bien-thang-lon-trong-nam-2025-post194674.html
+- [27] Liên đoàn Thương mại và Công nghiệp Việt Nam: Sản xuất công nghiệp 11 tháng tăng 13%. https://www.vcci.com.vn/news/san-xuat-cong-nghiep-11-thang-tang-13
+- [28] Hiệp hội Quản trị Chuỗi cung ứng (ASCM): SCOR Digital Standard, phần giới thiệu. https://www.ascm.org/globalassets/ascm_website_assets/docs/intro-and-front-matter-scor-digital-standard2.pdf
+- [29] Hiệp hội Quản trị Chuỗi cung ứng (ASCM): SCOR Digital Standard, chỉ số RL.1.1 Perfect Customer Order Fulfillment. https://scor.ascm.org/performance/reliability/RL.1.1
+- [30] Hyndman và Koehler: Another look at measures of forecast accuracy. https://robjhyndman.com/papers/mase.pdf
+- [31] Hyndman và Athanasopoulos: Forecasting, Principles and Practice, ấn bản 3. https://otexts.com/fpp3/index.html
+- [32] Simchi-Levi và cộng sự: Identifying risks and mitigating disruptions in the automotive supply chain. http://pdfs.semanticscholar.org/4318/e42dbd16217cdefbf6d1bd647defe0ef1de4.pdf
+- [33] Cornerstone: Supply chain maturity, is more always better (mô hình 5 giai đoạn của Gartner). https://www.cornerstone.com.au/thebrief/article-supply-chain-maturity-is-more-always-better/
+- [34] iFactory: Cpk vs Ppk (ngưỡng theo sổ tay phê duyệt chi tiết sản xuất của AIAG). https://ifactoryapp.com/article/cpk-vs-ppk
+- [35] Idealogic: OEE, Overall Equipment Effectiveness (ISO 22400-2 và mục tiêu của Nakajima). https://idealogic.io/blog/oee-overall-equipment-effectiveness
+- [36] Extensiv: 3PL fulfillment KPIs, formulas and benchmarks (dẫn khảo sát DC Measures của WERC). https://www.extensiv.com/blog/3pl-fulfillment-kpis-formulas-benchmarks
+- [37] Traqo: GLEC Framework (khung tính phát thải logistics, tích hợp ISO 14083). https://traqo.ai/glossary/glec-framework
+- [38] DLA Piper: EU Council approves Omnibus I Directive. https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/eu-council-approves-omnibus-i-directive
+- [39] Morrison Foerster: EU Sustainability Omnibus I, detailed overview. https://www.mofo.com/resources/insights/251222-eu-sustainability-omnibus-i-detailed-omnibus
+- [40] Ủy ban châu Âu: Delay until December 2026 and other developments in the implementation of the EUDR. https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation
+- [41] LuatVietnam: Nghị định 119/2025/NĐ-CP sửa đổi Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải khí nhà kính. https://luatvietnam.vn/tai-nguyen/nghi-dinh-119-2025-nd-cp-sua-doi-nghi-dinh-06-2022-ve-giam-phat-thai-khi-nha-kinh-402540-d1.html
+- [42] Logstead: TRIR and DART rates explained. https://logstead.app/blog/trir-dart-rates-explained-small-employers
+- [43] Cục Thống kê Lao động Hoa Kỳ (BLS): Employer-Reported Workplace Injuries and Illnesses, 2025. https://www.bls.gov/news.release/osh.nr0.htm
+- [44] Thư viện ESCP: Chopra, Supply Chain Management: Strategy, Planning, and Operation, ấn bản 8. https://libraries.escp.eu/Default/doc/SYRACUSE/306747/supply-chain-management-strategy-planning-and-operation-sunil-chopra?_lg=en-US
+- [45] Nông nghiệp và Môi trường: Điểm nghẽn logistics, bài 2: Chi phí bào mòn lợi nhuận doanh nghiệp. https://nongnghiepmoitruong.vn/diem-nghen-logistics-bai-2-chi-phi-bao-mon-loi-nhuan-doanh-nghiep-d820181.html
+- [46] Supply Chain Council: Supply Chain Operations Reference Model, phiên bản 11.0. https://docs.huihoo.com/scm/supply-chain-operations-reference-model-r11.0.pdf
+- [48] Trung tâm WTO và Hội nhập: Tổng hợp diễn biến các vụ điều tra theo Mục 301 của Hoa Kỳ đối với Việt Nam. https://trungtamwto.vn/thi-truong-duc/32958-tong-hop-dien-bien-cac-vu-dieu-tra-theo-muc-301-cua-hoa-ky-doi-voi-viet-nam
+- [49] Bộ Công Thương: Chủ động nhiều giải pháp sau Kết luận sơ bộ điều tra theo Mục 301 của Hoa Kỳ. https://moit.gov.vn/tin-tuc/hoa-ky-ban-hanh-ket-luan-so-bo-trong-vu-viec-dieu-tra-theo-muc-301-ve-du-thua-cong-suat.html
+- [50] Nhân Dân: Khi 4 tỷ bưu gửi làm thay đổi ngành bưu chính. https://nhandan.vn/khi-4-ty-buu-gui-lam-thay-doi-nganh-buu-chinh-post988981.html
+- [51] Báo Đầu tư: Sẽ luật hóa dịch vụ thu hộ tiền hàng (số doanh nghiệp bưu chính theo Bộ Khoa học và Công nghệ). https://baodautu.vn/se-luat-hoa-dich-vu-thu-ho-tien-hang-d670897.html
+- [52] Ủy ban châu Âu: The EUDR Regulation takes effect from 30 December 2026. https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026
+- [53] Trung tâm WTO và Hội nhập: Tỷ lệ tận dụng C/O ưu đãi theo các FTA của Việt Nam năm 2025. https://trungtamwto.vn/chuyen-de/33570-ty-le-tan-dung-co-uu-dai-theo-cac-ftas-cua-viet-nam-nam-2025
+- [54] Liên đoàn Thương mại và Công nghiệp Việt Nam: Xuất khẩu dùng C/O ưu đãi đạt 95,06 tỷ USD. https://vcci.com.vn/tin-tuc/xuat-khau-dung-c-o-uu-dai-dat-95-06-ty-usd
+- [55] Thư viện Pháp luật: Nghị định 37/2026/NĐ-CP hướng dẫn Luật Chất lượng sản phẩm, hàng hóa. https://thuvienphapluat.vn/van-ban/Thuong-mai/Nghi-dinh-37-2026-ND-CP-bien-phap-to-chuc-Luat-Chat-luong-san-pham-hang-hoa-691138.aspx
+- [56] LuatVietnam: Luật Chất lượng sản phẩm, hàng hóa sửa đổi 2025, số 78/2025/QH15. https://luatvietnam.vn/thuong-mai/luat-chat-luong-san-pham-hang-hoa-sua-doi-2025-so-78-2025-qh15-405699-d1.html
+- [57] Bộ Công Thương: EPR Việt Nam, hoàn thiện khung pháp lý với Nghị định 110/2026/NĐ-CP. https://moit.gov.vn/phat-trien-ben-vung/epr-viet-nam-hoan-thien-khung-phap-ly-voi-nghi-dinh-110-2026-nd-cp.html
+- [58] VnEconomy: Tỷ lệ tái chế bắt buộc cụ thể với các sản phẩm, bao bì. https://vneconomy.vn/ty-le-tai-che-bat-buoc-cu-the-voi-cac-san-pham-bao-bi.htm
+- [59] Chen, Drezner, Ryan và Simchi-Levi: Quantifying the Bullwhip Effect in a Simple Supply Chain. https://econpapers.repec.org/RePEc:inm:ormnsc:v:46:y:2000:i:3:p:436-443
+- [60] Lee, Padmanabhan và Whang: Information Distortion in a Supply Chain, The Bullwhip Effect. https://www.gsb.stanford.edu/faculty-research/publications/information-distortion-supply-chain-bullwhip-effect
+- [61] GHG Protocol: Scope 3 Frequently Asked Questions. https://ghgprotocol.org/scope-3-frequently-asked-questions
+- [62] Thời báo Tài chính Việt Nam: Siết trách nhiệm tái chế, xử lý chất thải của doanh nghiệp. https://thoibaotaichinhvietnam.vn/siet-trach-nhiem-tai-che-xu-ly-chat-thai-cua-doanh-nghiep-197775.html
+- [63] GS1: What is the GS1 Traceability Standard. https://support.gs1.org/support/solutions/articles/43000734535-what-is-the-gs1-traceability-standard-
+- [64] Viện Tiếp thị Thực phẩm Hoa Kỳ (FMI): New Industry Study Explores Root Causes of Global Out-Of-Stock Dilemma, 2002. https://fmi.org/newsroom/news-archive/view/2002/10/14/new-industry-study-explores-root-causes-of-global-out-of-stock-dilemma
+- [65] Thời báo Tài chính Việt Nam: Ngành Hải quan, chuyển từ người gác cửa sang kiến tạo môi trường thương mại thuận lợi. https://thoibaotaichinhvietnam.vn/chuyen-tu-nguoi-gac-cua-sang-kien-tao-moi-truong-thuong-mai-thuan-loi-203082.html
+- [66] Giao Hàng Nhanh: DEM, DET là gì, cách phân biệt và cách tính. https://ghn.vn/blogs/thong-tin-giao-hang/dem-det-la-gi
+- [67] BNews: Chính sách thuế quan mới của Hoa Kỳ, thúc đẩy đàm phán và minh bạch chuỗi cung ứng ngành dệt may. https://bnews.vn/chinh-sach-thue-quan-moi-cua-hoa-ky-thuc-day-dam-phan-va-minh-bach-chuoi-cung-ung-nganh-det-may/430920.html
