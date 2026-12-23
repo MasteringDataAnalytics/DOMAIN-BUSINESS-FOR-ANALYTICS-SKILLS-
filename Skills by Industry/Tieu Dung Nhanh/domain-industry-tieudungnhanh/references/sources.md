@@ -1,0 +1,91 @@
+# Nguồn
+
+Mã [n] trong các file tham chiếu. [U] là khung phân tích Umbrex. Truy cập tháng 12/2026.
+
+- [U] Umbrex. https://umbrex.com
+- [1] Nhà Đầu Tư: 63% người Việt thắt chặt chi tiêu trong năm 2025 (NielsenIQ). https://nhadautu.vn/63-nguoi-viet-that-chat-chi-tieu-trong-nam-2025-d105171.html
+- [2] Người Quan Sát: Hơn 60% người Việt thắt lưng buộc bụng, chỉ chờ săn sale (NielsenIQ). https://nguoiquansat.vn/hon-60-nguoi-viet-that-lung-buoc-bung-chi-cho-san-sale-293811.html
+- [3] Thương Gia: Nghịch lý ngành tiêu dùng nhanh, doanh thu tăng nhờ giá, lượng hàng giảm (Bain và NielsenIQ). https://thuonggiaonline.vn/nghich-ly-nganh-tieu-dung-nhanh-doanh-thu-tang-nho-gia-dat-do-luong-hang-tieu-thu-giam-chan-tai-cho-post574143.html
+- [4] Việt Báo: Giá đầu vào giảm nhiều hàng quán vẫn tăng giá. https://vietbao.vn/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-618777.html
+- [5] Marketing AI: Xu hướng hàng tiêu dùng nhanh 2025 (Worldpanel). https://marketingai.vn/xu-huong-fmcg-2025-khuyen-mai-tiem-an-hieu-ung-tang-truong-ao-lan-song-trading-down-gia-tang-194250311121730173.htm
+- [6] Liên đoàn Thương mại và Công nghiệp Việt Nam: Báo cáo Triển vọng hàng tiêu dùng nhanh Việt Nam 2025 (Worldpanel). https://api.vcci.com.vn/storage/filesvcci/67fa0f1af260d.pdf
+- [7] CleverAds: Thị trường hàng tiêu dùng nhanh Việt Nam 2026. https://cleverads.vn/blog/thi-truong-fmcg-viet-nam-2026/
+- [8] Thương Gia: Bức tranh kinh tế 11 tháng năm 2026 qua các con số. https://thuonggiaonline.vn/buc-tranh-kinh-te-11-thang-nam-2026-qua-cac-con-so-post574805.html
+- [9] Doanh nghiệp và Tiếp thị: 11 tháng, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tăng 13,9%. https://doanhnghieptiepthi.vn/11-thang-tong-muc-ban-le-hang-hoa-va-doanh-thu-dich-vu-tang-139-161261204072510185.htm
+- [10] Công an Nhân dân: Chỉ số giá tiêu dùng tháng 11/2026 giảm 1,41%. https://cand.vn/cpi-giam-141-do-gia-xang-dau-giam-nhieu-dot-post829405.html
+- [12] Doanh nghiệp Kinh tế Xanh: Kinh tế Việt Nam 2027, đâu là dư địa cho một chu kỳ tăng trưởng mới. https://doanhnghiepkinhtexanh.vn/kinh-te-viet-nam-2027-dau-la-du-dia-cho-mot-chu-ky-tang-truong-moi-a57842.html
+- [13] BBW: Việt Nam dự báo tăng trưởng 8,6% năm 2027 (World Bank). https://bbw.vn/viet-nam-du-bao-tang-truong-86-nam-2027-nhung-cac-bo-dem-dang-mong-dan-62126.html
+- [14] Tin nhanh Chứng khoán: Tăng trưởng hai con số và áp lực huy động vốn. https://www.tinnhanhchungkhoan.vn/tang-truong-hai-con-so-va-ap-luc-huy-dong-von-post401422.html
+- [15] Brands Vietnam: NIQ công bố báo cáo hành vi mua sắm mùa Tết 2025 của người tiêu dùng Việt. https://www.brandsvietnam.com/congdong/topic/niq-hanh-vi-mua-sam-mua-tet-2025-cua-nguoi-viet
+- [16] Znews: Tiêu thụ bia góp hơn một nửa doanh thu ngành đồ uống Việt Nam (Liên đoàn Thương mại và Công nghiệp Việt Nam và Hiệp hội Bia - Rượu - Nước giải khát Việt Nam). https://znews.vn/tieu-thu-bia-gop-hon-mot-nua-doanh-thu-nganh-do-uong-viet-nam-post1704037.html
+- [17] Znews: Thủ phủ sản xuất hơn 1,1 tỷ lít bia mỗi năm ở Việt Nam. https://znews.vn/thu-phu-san-xuat-hon-1-1-ty-lit-bia-moi-nam-o-viet-nam-post1703784.html
+- [18] Tạp chí Đồ uống Việt Nam: Giai đoạn 2020 đến nay, ngành đồ uống Việt Nam bản lĩnh trong biến động. https://douongvietnam.vn/giai-doan-2020-den-nay-nganh-do-uong-viet-nam-ban-linh-trong-bien-dong.htm
+- [19] Thế giới Tiếp thị: Người Việt tiêu thụ 8,23 tỷ suất mì ăn liền, đứng thứ 4 thế giới (Hiệp hội Mì ăn liền Thế giới). https://thegioitiepthi.danviet.vn/nguoi-viet-tieu-thu-823-ty-suat-mi-an-lien-dung-thu-4-the-gioi-d1456094.html
+- [20] Znews: Người Việt ăn hơn 8,2 tỷ gói mì trong một năm. https://znews.vn/nguoi-viet-an-hon-8-2-ty-goi-mi-trong-mot-nam-post1680210.html
+- [21] VnExpress: Lợi nhuận ngành bia tăng mạnh. https://vnexpress.net/loi-nhuan-nganh-bia-tang-manh-4960739.html
+- [22] Báo Công Thương: Cửa hàng nông thôn tạo động lực để WinCommerce vừa mở rộng vừa có lãi. https://congthuong.vn/cua-hang-nong-thon-tao-dong-luc-de-wincommerce-vua-mo-rong-vua-co-lai-478484.html
+- [23] Doanh nghiệp Hội nhập: Masan quý III, mảng tiêu dùng bán lẻ tăng trưởng hai chữ số. https://doanhnghiephoinhap.vn/masan-quy-iii-mang-tieu-dung-ban-le-tang-truong-hai-chu-so-msr-dong-gop-hon-2100-ty-dong-loi-nhuan-152275.html
+- [24] Chuyển động Thị trường: WinCommerce lãi 670 tỷ đồng sau 9 tháng. https://chuyendongthitruong.vn/wincommerce-lai-670-ty-dong-sau-9-thang-mo-rong-quy-mo-cung-loi-nhuan-347213.html
+- [25] CafeF: Đại gia Việt có gần 8.600 cửa hàng, mỗi ngày thu về gần 600 tỷ đồng. https://cafef.vn/dai-gia-viet-co-gan-8600-cua-hang-moi-ngay-thu-ve-gan-600-ty-dong-188261215152217127.chn
+- [26] Genk: Bách Hóa Xanh có lãi từ cửa hàng mới nhưng mỗi cửa hàng đang bán ít đi. https://genk.vn/bach-hoa-xanh-co-lai-tu-cua-hang-moi-nhung-moi-cua-hang-dang-ban-it-di-165261214150120403.chn
+- [27] CafeF: Một đại gia Việt vừa mở thêm 2.000 siêu thị từ đầu năm. https://cafef.vn/mot-dai-gia-viet-vua-mo-them-2000-sieu-thi-tu-dau-nam-moi-ngay-thu-hon-170-ty-188261129223453137.chn
+- [28] Index.vn: Người Việt đổ gần 292.000 tỷ đồng mua sắm ở Shopee, TikTok Shop (Metric). https://index.vn/tin-tuc/nguoi-viet-do-gan-292-000-ty-dong-mua-sam-o-shopee-tik-tok-shop
+- [29] VnExpress: TikTok Shop áp sát ngôi vương thị phần của Shopee (Metric). https://vnexpress.net/tiktok-shop-ap-sat-ngoi-vuong-thi-phan-cua-shopee-5142534.html
+- [30] Báo Pháp luật: Thương mại điện tử Việt Nam chạm mốc 32 tỷ USD năm 2026 (Metric). https://doanhnhan.baophapluat.vn/thuong-mai-dien-tu-viet-nam-cham-moc-32-ty-usd-nam-2026-mo-rong-du-dia-tang-truong-len-144-ty-usd-nho-ai-va-thi-truong-minh-bach.html
+- [31] Brands Vietnam: TikTok Shop thu hẹp khoảng cách giá trị giao dịch quý III với Shopee (YouNet ECI). https://www.brandsvietnam.com/congdong/topic/tiktok-shop-thu-hep-khoang-cach-gmv-quy-iii-voi-shopee-chi-con-4-3-nghin-ty-vnd
+- [32] Việt Báo: Thị trường thương mại điện tử đổi nhịp, từ cuộc đua chốt đơn đến cuộc chơi tuân thủ (Metric). https://vietbao.vn/thi-truong-thuong-mai-dien-tu-doi-nhip-tu-cuoc-dua-chot-don-den-cuoc-choi-tuan-thu-602824.html
+- [33] Thế giới Tiếp thị: Người Việt mua gì với 1.600 tỷ đồng mỗi ngày trên các sàn thương mại điện tử (YouNet ECI). https://thegioitiepthi.danviet.vn/nguoi-viet-mua-gi-voi-1600-ty-dong-moi-ngay-tren-cac-san-tmdt-d1452722.html
+- [34] Brands Vietnam: Báo cáo ngành Mẹ và Bé 2026, tiền chi cho bé tăng chuyển lên sàn (số liệu Metric). https://www.brandsvietnam.com/congdong/topic/bao-cao-nganh-me-be-2026-tien-chi-cho-be-tang-chuyen-len-san
+- [35] Nhịp sống Kinh doanh: Bức tranh ngành sữa sau 9 tháng năm 2026. https://nhipsongkinhdoanh.vn/buc-tranh-nganh-sua-sau-9-thang-2026--loi-nhuan-tang--cuoc-dua-thi-phan-van-tiep-dien-34906.htm
+- [36] Tạp chí Công Thương: Vinamilk tăng trưởng ấn tượng, khẳng định vị thế thương hiệu Việt. https://tapchicongthuong.vn/vinamilk-tang-truong-an-tuong--khang-dinh-vi-the-thuong-hieu-viet-564862.htm
+- [37] Đầu tư Tài chính: Lợi nhuận 9 tháng tăng 30,6%, Vinamilk tạm ứng cổ tức. https://dttc.sggp.org.vn/loi-nhuan-9-thang-tang-306-vinamilk-tam-ung-co-tuc-15-post139689.html
+- [38] Doanh nghiệp Kinh tế Xanh: Sabeco lãi 3.761 tỷ đồng sau 9 tháng. https://doanhnghiepkinhtexanh.vn/sabeco-lai-3761-ty-dong-sau-9-thang-tam-ung-co-tuc-tien-mat-ty-le-30-a55273.html
+- [39] Marketing Trips: Sabeco chi gần 2.000 tỷ đồng để quảng cáo với mục tiêu giữ thị phần. https://marketingtrips.com/brand/sabeco-chi-gan-2-000-ty-de-quang-cao-voi-muc-tieu-giu-thi-phan/
+- [40] Nhịp sống Kinh doanh: Masan lãi hơn 10.300 tỷ đồng sau 9 tháng, vượt kế hoạch năm. https://nhipsongkinhdoanh.vn/masan-lai-hon-10-300-ty-dong-sau-9-thang--vuot-ke-hoach-nam-34319.htm
+- [41] VietTimes: Lãi 9 tháng của Masan gấp 1,5 lần năm 2025. https://viettimes.vn/lai-9-thang-cua-masan-gap-15-lan-nam-2025-post207336.html
+- [42] Người Quan Sát: Kinh doanh khởi sắc, Masan tiếp tục mở rộng hệ sinh thái tiêu dùng. https://nguoiquansat.vn/kinh-doanh-khoi-sac-masan-msn-tiep-tuc-mo-rong-he-sinh-thai-tieu-dung-323716.html
+- [43] Market Times: Vinamilk kinh doanh khởi sắc (Yuanta, số liệu Mộc Châu Milk). https://markettimes.vn/vinamilk-kinh-doanh-khoi-sac-co-phieu-vnm-duoc-ky-vong-cham-73-000-dong-134095.html
+- [44] Báo Đầu tư: Từ năm 2027 áp thuế tiêu thụ đặc biệt với nước giải khát có đường. https://baodautu.vn/tu-nam-2027-ap-thue-tieu-thu-dac-biet-voi-nuoc-giai-khat-co-duong-tang-thue-voi-ruou-bia-thuoc-la-d303823.html
+- [45] Thời báo Tài chính Việt Nam: Áp thuế tiêu thụ đặc biệt với nước giải khát có đường từ năm 2027. https://thoibaotaichinhvietnam.vn/ap-thue-tieu-thu-dac-biet-voi-nuoc-giai-khat-co-duong-tu-nam-2027-178303.html
+- [46] Kinh tế Môi trường: Tăng thuế suất thuế tiêu thụ đặc biệt đến 90% đối với rượu, bia. https://kinhtemoitruong.vn/tang-thue-suat-thue-ttdb-den-90-doi-voi-ruou-bia-va-ap-them-muc-thue-tuyet-doi-cho-thuoc-la-xi-ga-100620.html
+- [47] Văn phòng Luật sư Đà Nẵng: Bảng thuế tiêu thụ đặc biệt rượu, bia, lộ trình 6 mức từ 2026 đến 2031. https://vanphongluatsudanang.com/bang-thue-ttdb-ruou-bia-lo-trinh-6-muc-tu-nam-2026-den-nam-2031-va-nhung-luu-y-ma-nguoi-dan-can-biet/
+- [48] Người Quan Sát: Nghị định 168 tăng mạnh mức phạt nồng độ cồn, Sabeco lách đường nào. https://nguoiquansat.vn/nghi-dinh-168-tang-manh-muc-phat-nong-do-con-sabeco-lach-duong-nao-de-giai-bai-toan-tieu-thu-bia-189308.html
+- [49] Luật Môi trường: Nghị định 05/2025/NĐ-CP sửa đổi Điều 81 Nghị định 08/2022/NĐ-CP. https://www.luatmoitruong.vn/nghi-dinh-05-2025-nd-cp/dieu-1.-sua-doi-bo-sung-mot-so-dieu-cua-nghi-dinh-so-08-2022-nd-cp/37.-sua-doi-bo-sung-dieu-81-nhu-sau
+- [50] Cổng Pháp luật Quốc gia: Nghị định 05/2025/NĐ-CP. https://phapluat.gov.vn/legal-documents/176645
+- [51] MISA meInvoice: Xóa bỏ thuế khoán hộ kinh doanh. https://www.meinvoice.vn/tin-tuc/33465/xoa-bo-thue-khoan-ho-kinh-doanh/
+- [52] iGlobal: Bỏ thuế khoán 2026, hộ kinh doanh kê khai theo doanh thu thực tế. https://iglobal.com.vn/bo-thue-khoan-2026-ho-kinh-doanh-ke-khai-theo-doanh-thu-thuc-te/
+- [53] Cheese Reporter: Global Dairy Trade price index falls 3,0% (15/12/2026). https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/
+- [54] Tạp chí Kinh tế Tài chính: Bộ Công Thương gia hạn áp dụng chống bán phá giá, chống trợ cấp với đường mía Thái Lan. https://tapchikinhtetaichinh.vn/bo-cong-thuong-gia-han-ap-dung-chong-ban-pha-gia-chong-tro-cap-voi-duong-mia-thai-lan-158083.html
+- [55] Vietstock: Gia hạn áp thuế chống bán phá giá với đường Thái Lan đến năm 2031. https://vietstock.vn/2026/06/gia-han-ap-thue-chong-ban-pha-gia-voi-duong-thai-lan-den-nam-2031-768-1450559.htm
+- [56] Nông nghiệp và Môi trường: Gia hạn biện pháp phòng vệ thương mại với đường nhập khẩu. https://nongnghiepmoitruong.vn/gia-han-bien-phap-phong-ve-thuong-mai-voi-duong-nhap-khau-d814656.html
+- [57] Vietnam.vn: Tối ưu hóa chi phí logistics thúc đẩy xuất khẩu. https://www.vietnam.vn/en/toi-uu-hoa-chi-phi-logistics-thuc-day-xuat-khau
+- [58] Brands Vietnam: Vietnam Brand Footprint 2025, các thương hiệu hàng tiêu dùng nhanh được chọn mua nhiều nhất (Worldpanel). https://www.brandsvietnam.com/congdong/topic/bao-cao-brand-footprint-viet-nam-2025
+- [59] Báo Đầu tư: Thương hiệu sữa tỷ đô dẫn đầu danh sách được chọn mua nhiều nhất 13 năm liên tục. https://baodautu.vn/thuong-hieu-sua-ty-do-dan-dau-danh-sach-duoc-chon-mua-nhieu-nhat-voi-13-nam-lien-tuc-d308035.html
+- [60] Sài Gòn Giải Phóng: Acecook Việt Nam và Hảo Hảo giữ vững vị trí top thương hiệu được chọn mua nhiều nhất. https://www.sggp.org.vn/acecook-viet-nam-va-hao-hao-giu-vung-vi-tri-top-nhung-thuong-hieu-fmcg-duoc-chon-mua-nhieu-nhat-post808555.html
+- [61] Worldpanel by Numerator: Brand Footprint 2026, The Shopper’s Edit. https://worldpanelbynumerator.com/insights/brand-footprint-2026-the-shoppers-edit
+- [62] Promotion Optimization Institute: TPMx at an inflection point. https://poinstitute.com/tpmx-at-an-inflection-point-from-spend-control-to-strategic-growth-engine/
+- [63] McKinsey: How analytics can drive growth in consumer packaged goods trade promotions. https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Marketing%20and%20Sales/Our%20Insights/How%20analytics%20can%20drive%20growth%20in%20consumer%20packaged%20goods%20trade%20promotions/How-analytics-can-drive-growth-in-consumer-packaged-goods-trade-promotions.pdf
+- [64] Nielsen: Nielsen launches game-changing trade promotion analysis and visualization (2015). https://www.nielsen.com/us/en/press-releases/2015/nielsen-launches-game-changing-trade-promotion-analysis-and-visualization/
+- [65] MetricUno: Out-of-stock statistics (tổng hợp nghiên cứu của Hiệp hội Nhà sản xuất Hàng tạp phẩm Mỹ 2002). https://www.metricuno.com/out-of-stock-statistics
+- [66] NielsenIQ: Deliver supply chain excellence. https://nielseniq.com/global/en/industries/retail/deliver-supply-chain-excellence/
+- [67] Lyzr: AI in inventory management (dẫn nghiên cứu IHL Group 2025). https://lyzr.ai/blog/ai-in-inventory-management
+- [68] NielsenIQ: The CPG (hàng tiêu dùng đóng gói) innovator’s guide to vitality (2023). https://nielseniq.com/global/en/insights/analysis/2023/the-cpg-innovators-guide-to-vitality/
+- [69] VnEconomy: Những điểm mới trong Luật Bảo vệ dữ liệu cá nhân từ 1/1/2026. https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+- [70] Ngân hàng Nhà nước Việt Nam: Triển khai thi hành Luật Bảo vệ dữ liệu cá nhân. https://sbv.gov.vn/en/w/tri%E1%BB%83n-khai-thi-h%C3%A0nh-lu%E1%BA%ADt-b%E1%BA%A3o-v%E1%BB%87-d%E1%BB%AF-li%E1%BB%87u-c%C3%A1-nh%C3%A2n-1
+- [71] VietNamNet: Hai vụ sữa giả lớn nhất năm 2025. https://vietnamnet.vn/hai-vu-sua-gia-lon-nhat-nam-2025-2476841.html
+- [72] Tạp chí Công Thương: Phá đường dây sản xuất sữa bột giả quy mô lớn, doanh thu gần 500 tỷ đồng. https://tapchicongthuong.vn/pha-duong-day-san-xuat-sua-bot-gia-quy-mo-lon--doanh-thu-gan-500-ty-dong-139340.htm
+- [73] EY Việt Nam: Yêu cầu ghi nhãn cập nhật theo Nghị định 37/2026/NĐ-CP. https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/yeu-cau-ghi-nhan-cap-nhat-theo-nghi-dinh-37-2026-nd-cp
+- [74] Luật Việt An: Kinh doanh thực phẩm, tuân thủ quy định ghi nhãn mới theo Nghị định 37/2026/NĐ-CP. https://luatvietan.vn/kinh-doanh-thuc-pham-tuan-thu-quy-dinh-ghi-nhan-moi-theo-nghi-dinh-37-2026-nd-cp.html
+- [75] Tạp chí Tòa án: Sáng kiến kênh phân phối giúp ngành hàng chủ lực của Masan Consumer tăng trưởng. https://tapchitoaan.vn/sang-kien-kenh-phan-phoi-giup-nganh-hang-chu-luc-cua-masan-consumer-%C2%A0tang-truong15591.html
+- [76] Thương hiệu và Công luận: Masan Consumer đưa 570.000 điểm bán lên nền tảng số. https://thuonghieucongluan.com.vn/masan-consumer-dua-570-000-diem-ban-len-nen-tang-so-a342644.html
+- [77] Tiền Phong: Phủ 98% hộ gia đình Việt, Masan Consumer đón đầu chu kỳ tiêu dùng mới. https://tienphong.vn/phu-98-ho-gia-dinh-viet-masan-consumer-don-dau-chu-ky-tieu-dung-moi-post1873274.tpo
+- [78] Nhân Dân: Masan đặt mục tiêu doanh thu gần 100.000 tỷ đồng. https://nhandan.vn/masan-dat-muc-tieu-doanh-thu-gan-100000-ty-dong-post958091.html
+- [79] Đại Đoàn Kết: Masan Consumer duy trì tăng trưởng hai chữ số, Retail Supreme phát huy hiệu quả. https://daidoanket.vn/masan-consumer-duy-tri-tang-truong-hai-chu-so-retail-supreme-phat-huy-hieu-qua.html
+- [80] Vietnam.vn: Sắp tăng thuế, thị trường bia Tết sẽ ra sao. https://www.vietnam.vn/sap-tang-thue-thi-truong-bia-tet-se-ra-sao
+- [81] Global Dairy Trade: Whole milk powder product results. https://www.globaldairytrade.info/en/product-results/whole-milk-powder
+- [82] Doanh nghiệp Kinh tế Xanh: Bức tranh ngành sữa sau 9 tháng năm 2026. https://doanhnghiepkinhtexanh.vn/buc-tranh-nganh-sua-sau-9-thang-2026-loi-nhuan-tang-cuoc-dua-thi-phan-van-tiep-dien-a55679.html
+- [83] Thương Gia: Chỉ số giá tiêu dùng tháng 11/2026. https://thuonggiaonline.vn/cpi-thang-112026-giam-nho-gia-xang-dau-giam-post574797.html
+- [84] Brands Vietnam: Metric, báo cáo thương mại điện tử Việt Nam quý I/2026 dưới góc nhìn các sàn. https://www.brandsvietnam.com/congdong/topic/bao-cao-thuong-mai-dien-tu-viet-nam-quy-1-nam-2026-duoi-goc-nhin-cac-san-1
+- [85] Báo Pháp luật: Vinamilk lãi ròng quý III tăng 17%, hoàn thành gần 88% kế hoạch lợi nhuận năm. https://doanhnhan.baophapluat.vn/sua-viet-nam-vinamilk-lai-rong-quy-iii-tang-17-hoan-thanh-gan-88-ke-hoach-loi-nhuan-nam.html
+- [86] Việt Báo: Thương mại điện tử đổi nhịp, người tiêu dùng chi nhiều hơn cho mỗi đơn hàng (Metric). https://vietbao.vn/thuong-mai-dien-tu-doi-nhip-nguoi-tieu-dung-chi-nhieu-hon-cho-moi-don-hang-613864.html
+- [87] Báo Pháp luật: Thương mại điện tử Việt Nam đạt 442.000 tỷ đồng sau 9 tháng (Metric). https://doanhnhan.baophapluat.vn/thuong-mai-dien-tu-viet-nam-dat-442-000-ty-dong-sau-9-thang-cuoc-dua-dang-chuyen-sang-hang-gia-tri-cao.html
