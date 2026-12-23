@@ -389,6 +389,82 @@ def an_toan(khoi):
     o['ghi_chu'] = 'Hệ số 1.000.000 giờ. Khoảng tin cậy chồng nhau thì chưa kết luận khối nào nguy hiểm hơn.'
     return o
 
+# ---------- Phân tích bổ sung PT 44-47 ----------
+@lenh('xep_ca', '44', 'Số người cần theo ca từ khối lượng công việc, so với lịch đang xếp. nang_suat = đơn vị mỗi giờ công; vang_pct gồm mọi loại vắng dự kiến',
+      {'ca': {'Sáng': {'khoi_luong': 9600, 'dang_xep': 60}, 'Chiều': {'khoi_luong': 14400, 'dang_xep': 60}, 'Đêm': {'khoi_luong': 4000, 'dang_xep': 51}}, 'nang_suat': 25, 'gio_huu_ich': 7, 'vang_pct': 5})
+def xep_ca(ca, nang_suat, gio_huu_ich, vang_pct=0):
+    duong(nang_suat=nang_suat, gio_huu_ich=gio_huu_ich)
+    if not 0 <= vang_pct < 100:
+        raise ValueError('vang_pct phải từ 0 tới dưới 100')
+    o, can_t, thieu, thua, mat_t, xep_t = {}, 0, 0, 0, 0, 0
+    for k, v in ca.items():
+        can = math.ceil(v['khoi_luong'] / nang_suat / gio_huu_ich - 1e-9)
+        xep = math.ceil(can / (1 - vang_pct / 100) - 1e-9)
+        mat = round(v['dang_xep'] * (1 - vang_pct / 100))
+        o[k] = {'can_co_mat': can, 'can_xep': xep, 'dang_xep': v['dang_xep'], 'du_kien_co_mat': mat, 'chenh': mat - can, 'do_phu_pct': pct(mat, can) if can else None}
+        can_t += can; mat_t += mat; xep_t += xep
+        thieu += max(0, can - mat); thua += max(0, mat - can)
+    return {'ca': o, 'tong_can_co_mat': can_t, 'tong_can_xep': xep_t, 'tong_dang_xep': sum(v['dang_xep'] for v in ca.values()), 'tong_du_kien_co_mat': mat_t,
+            'luot_thieu': thieu, 'luot_thua': thua, 'muc_khop_pct': r((1 - (thieu + thua) / can_t) * 100, 1), 'doc': 'Tổng đủ mà vẫn có ca thiếu nghĩa là chia ca chưa đúng, chưa phải thiếu người.' if thieu and mat_t >= can_t else None}
+
+@lenh('sai_so_du_bao', '44', 'Sai số dự báo khối lượng: WAPE và độ chệch. Độ chệch dương là dự báo cao hơn thực tế',
+      {'thuc_te': [9600, 14400, 4000], 'du_bao': [10500, 12600, 4200]})
+def sai_so_du_bao(thuc_te, du_bao):
+    if len(thuc_te) != len(du_bao):
+        raise ValueError('hai dãy phải cùng độ dài')
+    t = sum(thuc_te)
+    return {'wape_pct': pct(sum(abs(a - b) for a, b in zip(thuc_te, du_bao)), t), 'do_chech_pct': pct(sum(du_bao) - t, t)}
+
+LTT_VUNG = {2026: {'I': 5.31, 'II': 4.73, 'III': 4.14, 'IV': 3.70}, 2027: {'I': 5.70, 'II': 5.08, 'III': 4.45, 'IV': 4.04}}
+BAC_THUE = [(10, .05), (30, .10), (60, .20), (100, .30), (float('inf'), .35)]
+def thue_tncn(x):
+    t, lo = 0., 0
+    for hi, s in BAC_THUE:
+        if x <= lo:
+            break
+        t += (min(x, hi) - lo) * s
+        lo = hi
+    return t
+
+@lenh('gop_thuc_nhan', '45', 'Lương gộp sang thực nhận, đơn vị triệu đồng một tháng, cá nhân cư trú. mien_thue là tiền làm thêm, làm đêm trong giới hạn luật. luong_dong_bh bỏ trống thì lấy bằng thu nhập trừ mien_thue',
+      {'nguoi': {'NV1': {'thu_nhap': 30, 'phu_thuoc': 1}, 'NV2': {'thu_nhap': 60}, 'NV3': {'thu_nhap': 14, 'mien_thue': 3, 'luong_dong_bh': 9}}, 'nam': 2026, 'vung': 'I'})
+def gop_thuc_nhan(nguoi, nam=2026, vung='I', tran_bhxh=50.6):
+    if nam not in LTT_VUNG:
+        raise ValueError('chỉ có tham số năm 2026 và 2027')
+    tn, o = 20 * LTT_VUNG[nam][vung], {}
+    for k, v in nguoi.items():
+        g, m = v['thu_nhap'], v.get('mien_thue', 0)
+        c = v.get('luong_dong_bh', g - m)
+        if not 0 <= m <= g:
+            raise ValueError(f'{k}: mien_thue phải nằm trong thu nhập')
+        a, b = min(c, tran_bhxh), min(c, tn)
+        bh = a * .095 + b * .01
+        tt = max(0., g - m - bh - 15.5 - 6.2 * v.get('phu_thuoc', 0))
+        th = thue_tncn(tt)
+        o[k] = {'bao_hiem_nld': r(bh, 3), 'thu_nhap_tinh_thue': r(tt, 3), 'thue': r(th, 3), 'thuc_nhan': r(g - bh - th, 3), 'ty_le_thuc_nhan_pct': pct(g - bh - th, g),
+                'bao_hiem_dn_dong': r(a * .205 + b * .01, 3), 'chi_phi_doanh_nghiep': r(g + a * .205 + b * .01, 3)}
+    return {'nguoi': o, 'tham_so': {'tran_bhxh_bhyt': tran_bhxh, 'tran_bhtn': r(tn, 1), 'giam_tru': [15.5, 6.2]}, 'ghi_chu': 'Dùng để kiểm mẫu, chưa gồm khoản miễn thuế, giảm trừ khác và kinh phí công đoàn. Tham số chốt 12/2026.'}
+
+@lenh('cau_noi_luong', '45', 'Cầu nối quỹ lương giữa hai kỳ và phần chưa giải thích được',
+      {'ky_truoc': 28.2, 'ky_nay': 29.3, 'giai_thich': {'Thêm người': 0.35, 'Làm thêm giờ': 0.42, 'Tăng lương': 0.25, 'Nghỉ không lương': -0.10}, 'nguong_pct': 0.5})
+def cau_noi_luong(ky_truoc, ky_nay, giai_thich, nguong_pct=0.5):
+    c = ky_nay - ky_truoc - sum(giai_thich.values())
+    return {'thay_doi': r(float(ky_nay - ky_truoc), 3), 'da_giai_thich': r(float(sum(giai_thich.values())), 3), 'chua_giai_thich': r(float(c), 3), 'chua_giai_thich_pct': pct(abs(c), ky_nay, 2), 'vuot_nguong': abs(c) / ky_nay * 100 > nguong_pct}
+
+@lenh('phuc_loi', '46', 'So chi phí với giá trị cảm nhận của từng phúc lợi và trần được trừ thuế. Khoản = [chi phí, số người đủ điều kiện, số người dùng, điểm giá trị]',
+      {'khoan': {'Bảo hiểm sức khỏe': [6.0, 2000, 1420, 36], 'Hỗ trợ đi lại': [4.2, 2000, 1500, 28], 'Du lịch': [3.6, 2000, 1240, 12], 'Khám sức khỏe': [1.56, 2000, 1860, 9], 'Thẻ phòng tập': [1.2, 2000, 180, 3], 'Học phí cho con': [1.0, 800, 520, 12]}, 'quy_luong_nam': 343})
+def phuc_loi(khoan, quy_luong_nam=None):
+    tc, tg = sum(v[0] for v in khoan.values()), sum(v[3] for v in khoan.values())
+    o = {}
+    for k, (c, dk, dung, g) in khoan.items():
+        ty_le_hop_le(dung, dk, k)
+        o[k] = {'su_dung_pct': pct(dung, dk), 'ty_trong_chi_phi_pct': pct(c, tc), 'ty_trong_gia_tri_pct': pct(g, tg), 'gia_tri_tren_chi_phi': r((g / tg) / (c / tc)), 'chi_phi_mot_nguoi_dung': r(c / dung, 5) if dung else None}
+    k = {'tong_chi_phi': r(float(tc), 3), 'khoan': dict(sorted(o.items(), key=lambda x: x[1]['gia_tri_tren_chi_phi']))}
+    if quy_luong_nam:
+        k['tran_mot_thang_luong'] = r(quy_luong_nam / 12, 2)
+        k['phan_vuot_tran'] = r(max(0., tc - quy_luong_nam / 12), 2)
+    return k
+
 def chay(ten, dl):
     return LENH[ten][0](**dl)
 
@@ -427,6 +503,12 @@ def test():
     v = V['roi_ai']; e('PT40 ROI', v['ty_suat_hoan_von_pct'], -52.4); e('PT40 chính xác', v['chinh_xac_pct'], 92.0)
     v = V['an_toan']; e('PT41 chung', v['Toàn công ty']['tan_suat'], 2.81); e('PT41 nghiêm trọng', v['Toàn công ty']['muc_nghiem_trong'], 43.5); e('PT41 Kho vận', v['Kho vận']['tan_suat'], 6.87); e('PT41 Sản xuất', v['Sản xuất']['tan_suat'], 3.63); e('PT41 Kinh doanh', v['Kinh doanh']['tan_suat'], .99)
     a, b = poisson_ktc(3); e('Poisson 3 dưới', a, .6187, 1e-3); e('Poisson 3 trên', b, 8.7673, 1e-3); e('Poisson 0 trên', poisson_ktc(0)[1], 3.6889, 1e-3)
+    v = V['xep_ca']; e('PT44 cần có mặt', v['tong_can_co_mat'], 161); e('PT44 cần xếp', v['tong_can_xep'], 171); e('PT44 chiều', v['ca']['Chiều']['chenh'], -26); e('PT44 đêm', v['ca']['Đêm']['chenh'], 25); e('PT44 khớp', v['muc_khop_pct'], 67.1)
+    v = V['sai_so_du_bao']; e('PT44 WAPE', v['wape_pct'], 10.4); e('PT44 chệch', v['do_chech_pct'], -2.5)
+    for a, b in ((4.5, .225), (14.5, .95), (34.5, 3.4), (120, .5 + 2 + 6 + 12 + 7)): e(f'PT45 thuế {a}', thue_tncn(a), b, 1e-9)
+    v = V['gop_thuc_nhan']['nguoi']; e('PT45 30 triệu', v['NV1']['thuc_nhan'], 26.593, .001); e('PT45 60 triệu', v['NV2']['thuc_nhan'], 50.274, .001); e('PT45 bảo hiểm có trần', v['NV2']['bao_hiem_nld'], 5.407, .001); e('PT45 không thuế', v['NV3']['thue'], 0)
+    v = V['cau_noi_luong']; e('PT45 chưa giải thích', v['chua_giai_thich'], .18, 1e-9); e('PT45 tỷ lệ', v['chua_giai_thich_pct'], .61)
+    v = V['phuc_loi']; e('PT46 tổng', v['tong_chi_phi'], 17.56); e('PT46 phòng tập', v['khoan']['Thẻ phòng tập']['gia_tri_tren_chi_phi'], .44); e('PT46 học phí', v['khoan']['Học phí cho con']['gia_tri_tren_chi_phi'], 2.11); e('PT46 trần', v['tran_mot_thang_luong'], 28.58)
     for t, a, b, ok in K:
         print('ĐẠT ' if ok else 'HỎNG', t, a, b)
     n = sum(not k[3] for k in K)

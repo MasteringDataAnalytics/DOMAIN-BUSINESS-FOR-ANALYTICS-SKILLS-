@@ -2,7 +2,7 @@
 
 Mở file này khi câu hỏi là một hiện tượng ("sao nghỉ việc tăng") hoặc khi audit cả phòng Nhân sự. Mỗi mục có phép thử tách nguyên nhân: làm phép thử trước, vì cùng một triệu chứng có thể cần hai cách xử lý ngược nhau.
 
-Mục lục: 1 Tuyển nhiều mà không tăng người · 2 Nghỉ việc tăng · 3 Người giỏi rời đi · 4 Người mới nghỉ sớm · 5 Tuyển chậm · 6 Ứng viên từ chối · 7 Chi phí nhân sự tăng · 8 Làm thêm nhiều · 9 Vắng mặt cao · 10 Khối xếp loại cao mà kết quả kém · 11 Chênh lệch nam nữ · 12 Lương sai, khiếu nại · 13 Gắn kết thấp · 14 Hai báo cáo ra hai số · 15 Đào tạo nhiều mà vẫn thiếu kỹ năng · 16 Tai nạn · 17 Công cụ AI, hệ thống mới không ai dùng · Audit cả phòng · Câu hỏi phỏng vấn
+Mục lục: 1 Tuyển nhiều mà không tăng người · 2 Nghỉ việc tăng · 3 Người giỏi rời đi · 4 Người mới nghỉ sớm · 5 Tuyển chậm · 6 Ứng viên từ chối · 7 Chi phí nhân sự tăng · 8 Làm thêm nhiều · 9 Vắng mặt cao · 10 Khối xếp loại cao mà kết quả kém · 11 Chênh lệch nam nữ · 12 Lương sai, khiếu nại · 13 Gắn kết thấp · 14 Hai báo cáo ra hai số · 15 Đào tạo nhiều mà vẫn thiếu kỹ năng · 16 Tai nạn · 17 Công cụ AI, hệ thống mới không ai dùng · 18 Phúc lợi · 19 Sau tái cơ cấu · Audit cả phòng · Câu hỏi phỏng vấn
 
 ## 1. Tuyển nhiều mà headcount không tăng
 
@@ -53,6 +53,7 @@ Mục lục: 1 Tuyển nhiều mà không tăng người · 2 Nghỉ việc tăn
 |---|---|---|
 | Đã loại lời mời đang chờ khỏi mẫu số chưa? | Chưa loại thì tỷ lệ thấp giả | PT 09 |
 | Khối bị từ chối nhiều có compa-ratio thấp không? | Thấp: vấn đề lương | PT 25 |
+| Ứng viên có được báo kết quả đúng hẹn không? | Im lặng lâu làm mất ứng viên trước cả khi có lời mời | PT 47 |
 | Compa-ratio cao mà vẫn bị từ chối? | Xem số ngày từ vòng cuối tới lời mời: nghi vấn là tốc độ | PT 07 |
 
 ## 7. Chi phí nhân sự tăng nhanh hơn doanh thu
@@ -73,6 +74,7 @@ Mục lục: 1 Tuyển nhiều mà không tăng người · 2 Nghỉ việc tăn
 | Ngành của công ty thuộc trần 200 hay 300 giờ? Có kiểm tra trần ngày và trần 40 giờ mỗi tháng không? | Xác định trần trước khi đếm người vượt | PT 29 |
 | Xem phân phối theo người, không chỉ bình quân | Bình quân dưới trần vẫn có người vượt | PT 29 |
 | Bao nhiêu giờ là bù vắng đột xuất? | Phần nhỏ: giảm vắng mặt không đủ, xem vị trí trống và kế hoạch sản xuất | PT 28, 36 |
+| So số người cần với số người đang xếp theo từng ca (lệnh `xep_ca`) | Tổng đủ mà có ca thiếu: chuyển người giữa các ca, chưa tuyển thêm | PT 44 |
 | Giờ dồn vào vài người hay trải đều? | Dồn vào vài người: chia lại ca trước khi tuyển thêm | PT 29 |
 
 ## 9. Vắng mặt cao
@@ -97,7 +99,7 @@ Mục lục: 1 Tuyển nhiều mà không tăng người · 2 Nghỉ việc tăn
 
 ## 12. Lương sai, khiếu nại nhiều
 
-Phân loại lỗi theo nơi phát sinh, không theo người tính lương (PT 27). Phần lớn lỗi thường nằm trước phòng tính lương: dữ liệu công, thay đổi nhân sự nhập trễ. Đối chiếu chủ đề khiếu nại (PT 43) với loại yêu cầu gửi Nhân sự (PT 34) và nhóm vượt trần làm thêm (PT 29). Ít khiếu nại chưa chắc là tốt: kiểm tra người lao động có tin kênh tiếp nhận không.
+Phân loại lỗi theo nơi phát sinh, không theo người tính lương (PT 27). Phần lớn lỗi thường nằm trước phòng tính lương: dữ liệu công, thay đổi nhân sự nhập trễ. Đối chiếu chủ đề khiếu nại (PT 43) với loại yêu cầu gửi Nhân sự (PT 34) và nhóm vượt trần làm thêm (PT 29). Ít khiếu nại chưa chắc là tốt: kiểm tra người lao động có tin kênh tiếp nhận không. Quỹ lương đổi mà không ai giải thích được, trả lương trễ, hoặc nghi sai bảo hiểm, thuế ở phần thực nhận thì dùng cầu nối quỹ lương và kiểm mẫu ở PT 45.
 
 ## 13. Điểm gắn kết thấp
 
@@ -119,15 +121,23 @@ Chia cho giờ làm việc, không chia cho số người (PT 41). Số vụ nh�
 
 Đo hành vi thật, không đo lượt đăng nhập (PT 39). Tìm nhóm áp dụng thấp và hỏi thuộc loại nào: không biết, không muốn, không làm được, hay bị quy trình cũ kéo lại. Đếm số thay đổi rơi vào cùng nhóm trong quý. Với AI, tính lợi ích ròng sau khi trừ thời gian kiểm tra và chấm độ chính xác trên ít nhất 200 mẫu (PT 40).
 
+## 18. Chi nhiều phúc lợi mà nhân viên vẫn không hài lòng
+
+So tỷ trọng chi phí với tỷ trọng giá trị cảm nhận của từng khoản (PT 46, lệnh `phuc_loi`). Tách ba khả năng: khoản đang chi không phải thứ họ cần, họ không biết mình có, hoặc vấn đề thật nằm ở lương so với dải (PT 25). Khả năng thứ hai sửa rẻ nhất bằng bảng tổng đãi ngộ cá nhân.
+
+## 19. Nghỉ việc tăng sau tái cơ cấu, đổi quản lý
+
+So tỷ lệ tự nghỉ 6 tháng sau sự kiện với nhóm không có sự kiện (PT 47). Đội đổi quản lý thường đang có vấn đề sẵn, nên so thêm với mức nghỉ của chính đội đó trước khi đổi. Xem kèm số thay đổi rơi vào cùng nhóm trong quý (PT 39).
+
 ## Audit cả phòng Nhân sự
 
-Không cần làm đủ 43 phân tích. Thứ tự gợi ý cho một đợt 6-8 tuần:
+Không cần làm đủ 47 phân tích. Thứ tự gợi ý cho một đợt 6-8 tuần:
 
 | Giai đoạn | Mục đích | Phân tích |
 |---|---|---|
 | 1. Kiểm tra nền (tuần 1-2) | Headcount, nghỉ việc, lương có cùng định nghĩa và khớp nguồn không | 01, 37, 38, 42 |
 | 2. Rủi ro phải xử lý ngay (tuần 2) | Vượt trần làm thêm, hợp đồng quá hạn, an toàn, bảo hiểm | 29, 41, 42, 43 |
-| 3. Kinh tế nhân sự (tuần 2-3) | Tiền đi đâu, có sinh ra kết quả không | 26, 11, 20 |
+| 3. Kinh tế nhân sự (tuần 2-3) | Tiền đi đâu, có sinh ra kết quả không | 26, 11, 20, 45 |
 | 4. Tìm khâu yếu của vòng đời nhân viên (tuần 3-5) | Tuyển, hội nhập, giữ, thưởng, phát triển | 06, 09, 10, 18, 19, 25, 14, 30 |
 | 5. Đào sâu 1-2 khâu yếu nhất (tuần 5-7) | Nguyên nhân và cách sửa | Theo các mục triệu chứng ở trên |
 | 6. Tổng hợp (tuần 7-8) | Ưu tiên, nhu cầu nhân lực năm tới | 35, 36 |

@@ -1,6 +1,6 @@
-# Bảng tra 43 phân tích nhân sự
+# Bảng tra 47 phân tích nhân sự
 
-Tìm theo câu hỏi kinh doanh, rồi mở `references/pt/PTnn.md`. Khi câu hỏi là một triệu chứng ("tuyển mãi mà không tăng người"), xem `chan-doan.md` trước. Cột "Lệnh" là lệnh trong `scripts/hr_metrics.py`.
+Tìm theo câu hỏi kinh doanh, rồi mở `references/pt/PTnn.md`. Khi câu hỏi là một triệu chứng ("tuyển mãi mà không tăng người"), xem `chan-doan.md` trước. Cột "Lệnh" là lệnh trong `scripts/hr_metrics.py`. Dấu * là phân tích bổ sung, không có trong ebook.
 
 Mục lục: 11 nhóm A-K · Theo vai trò người dùng · Theo vòng đời nhân viên · Theo mức trưởng thành dữ liệu
 
@@ -65,6 +65,8 @@ Mục lục: 11 nhóm A-K · Theo vai trò người dùng · Theo vòng đời n
 | [25](pt/PT25.md) | Đãi ngộ và khen thưởng (*Compensation and Rewards*) | Mức lương có cạnh tranh, nhất quán và thưởng đúng người không? | Hệ số so với điểm giữa dải | Lương thực tế / Điểm giữa dải lương | Cột | compa, tang_luong |
 | [26](pt/PT26.md) | Chi phí nhân sự và năng suất (*Workforce Cost and Productivity*) | Chi phí nhân sự tăng vì thêm người hay vì mỗi người đắt hơn, và có sinh ra đủ doanh thu không? | Chi phí nhân sự trên doanh thu | Chi phí nhân sự / Doanh thu | Thác nước | chi_phi_nhan_su |
 | [27](pt/PT27.md) | Độ chính xác bảng lương và quản lý phúc lợi (*Payroll Accuracy and Benefits*) | Bao nhiêu phiếu lương bị sai, sai từ khâu nào, và phúc lợi có được dùng không? | Tỷ lệ lỗi lương | Phiếu lương phải sửa / Tổng phiếu lương | Pareto |  |
+| [45](pt/PT45.md) * | Vận hành kỳ lương và từ lương gộp tới thực nhận (*Payroll Operations and Gross-to-Net*) | Kỳ lương có trả đúng hạn, đúng luật và giải thích được vì sao quỹ lương đổi không? | Phần quỹ lương chưa giải thích | Thay đổi quỹ lương − Tổng nguyên nhân đã xác định | Thác nước | cau_noi_luong, gop_thuc_nhan |
+| [46](pt/PT46.md) * | Hiệu quả gói phúc lợi và tổng đãi ngộ (*Benefits Effectiveness and Total Rewards*) | Tiền phúc lợi có đi vào thứ nhân viên coi trọng không? | Giá trị trên chi phí | Tỷ trọng điểm giá trị / Tỷ trọng chi phí | Hai điểm nối | phuc_loi |
 
 ## Nhóm H. Thời gian, vắng mặt và ca làm
 
@@ -72,6 +74,7 @@ Mục lục: 11 nhóm A-K · Theo vai trò người dùng · Theo vòng đời n
 |---|---|---|---|---|---|---|
 | [28](pt/PT28.md) | Vắng mặt (*Absence*) | Mức vắng mặt là bao nhiêu, ở đâu bất thường, và tốn bao nhiêu? | Tỷ lệ vắng mặt | Ngày vắng, không gồm phép năm / Ngày công kế hoạch | Thanh chồng | vang_mat |
 | [29](pt/PT29.md) | Giờ công, làm thêm và ca làm (*Time, Overtime and Scheduling*) | Giờ làm thêm đến từ đâu, có vượt trần luật không, và nên tăng ca hay tuyển thêm? | Tỷ lệ người vượt trần làm thêm | Người vượt trần năm / Headcount khối | Cột | lam_them |
+| [44](pt/PT44.md) * | Dự báo nhu cầu và xếp ca (*Labor Demand Forecasting and Scheduling*) | Mỗi ca cần bao nhiêu người, thiếu người thật hay chia ca sai? | Mức khớp ca | 1 − (Lượt thiếu + Lượt thừa) / Số người cần có mặt | Cột nhóm | xep_ca, sai_so_du_bao |
 
 ## Nhóm I. Tiếng nói và trải nghiệm nhân viên
 
@@ -82,6 +85,7 @@ Mục lục: 11 nhóm A-K · Theo vai trò người dùng · Theo vòng đời n
 | [32](pt/PT32.md) | Văn hóa tổ chức (*Organizational Culture*) | Điều công ty tuyên bố có khớp với điều nhân viên thấy mỗi ngày không? | Khoảng cách nhận thức | Điểm lãnh đạo tự đánh giá − Điểm nhân viên đánh giá | Hai điểm nối |  |
 | [33](pt/PT33.md) | Truyền thông với các bên liên quan (*Stakeholder Communication*) | Thông tin nhân sự có tới đúng người, đúng lúc và được hiểu đúng không? | Độ tới | Người đã đọc hoặc xác nhận / Người cần nhận | Thanh ngang có đường tham chiếu |  |
 | [34](pt/PT34.md) | Dịch vụ nhân sự (*HR Service Delivery*) | Phòng Nhân sự giải quyết yêu cầu của nhân viên nhanh và đúng tới mức nào? | Tỷ lệ đúng hạn | Yêu cầu xử lý đúng cam kết / Tổng yêu cầu | Thanh chồng |  |
+| [47](pt/PT47.md) * | Hành trình nhân viên và trải nghiệm ứng viên (*Employee Journeys and Candidate Experience*) | Trải nghiệm kém nhất và mất người nhiều nhất ở thời điểm nào? | Điểm trải nghiệm theo thời điểm | Trung bình điểm của người vừa đi qua thời điểm đó | Đường | so_ty_le |
 
 ## Nhóm J. Chiến lược, hoạch định và nền tảng dữ liệu
 
@@ -109,9 +113,9 @@ Cùng một bộ dữ liệu, mỗi người hỏi một câu khác. Dùng bản
 | Người dùng | Điều họ cần biết | Xem trước |
 |---|---|---|
 | Ban điều hành | Có đủ người đúng năng lực cho chiến lược không, rủi ro lớn nhất ở đâu? | 01, 17, 18, 26, 35, 36 |
-| Giám đốc tài chính | Chi phí nhân sự tăng vì đâu, có sinh ra kết quả không? | 08, 11, 20, 26, 27, 29 |
-| Giám đốc nhân sự | Vòng đời nhân viên đang yếu ở khâu nào, bộ máy nhân sự có hiệu quả không? | 14, 19, 25, 30, 34, 38 |
-| Trưởng khối, quản lý trực tiếp | Đội của tôi thiếu ai, ai cần phát triển, nhóm nào có rủi ro nghỉ? | 02, 07, 10, 12, 15, 28 |
+| Giám đốc tài chính | Chi phí nhân sự tăng vì đâu, có sinh ra kết quả không? | 08, 11, 20, 26, 27, 29, 45 |
+| Giám đốc nhân sự | Vòng đời nhân viên đang yếu ở khâu nào, bộ máy nhân sự có hiệu quả không? | 14, 19, 25, 30, 34, 38, 46, 47 |
+| Trưởng khối, quản lý trực tiếp | Đội của tôi thiếu ai, ai cần phát triển, nhóm nào có rủi ro nghỉ? | 02, 07, 10, 12, 15, 28, 44 |
 | Nhân viên | Cơ hội, thu nhập và tiếng nói của tôi có được đối xử công bằng không? | 03, 04, 23, 24, 31, 33 |
 | Pháp chế, an toàn, công đoàn | Công ty có làm đúng luật, an toàn và giữ quan hệ lao động ổn định không? | 29, 41, 42, 43 |
 | Đội dữ liệu và công nghệ | Dữ liệu có sạch, hệ thống có nối với nhau, AI có được kiểm soát không? | 37, 38, 39, 40 |
@@ -121,14 +125,14 @@ Cùng một bộ dữ liệu, mỗi người hỏi một câu khác. Dùng bản
 | Hạng mục | Câu hỏi chính | Phân tích |
 |---|---|---|
 | Hoạch định và tổ chức | Cần bao nhiêu người, bộ máy sắp xếp ra sao? | 01, 02, 05, 35, 36 |
-| Thu hút và tuyển dụng | Tuyển có nhanh, đúng người, hợp chi phí không? | 06, 07, 08, 09, 11 |
+| Thu hút và tuyển dụng | Tuyển có nhanh, đúng người, hợp chi phí không? | 06, 07, 08, 09, 11, 47 |
 | Hội nhập | Người mới có ở lại và làm được việc không? | 10 |
 | Học tập và kỹ năng | Thiếu kỹ năng gì, đào tạo có đúng chỗ không? | 12, 13 |
 | Hiệu suất và nhân tài | Ai làm tốt, ai sẽ kế nhiệm? | 14, 15, 16, 17 |
 | Dịch chuyển và thăng tiến | Nhân viên có đường đi bên trong công ty không? | 03, 04 |
-| Đãi ngộ, lương và phúc lợi | Trả lương có đúng và có hiệu quả không? | 25, 26, 27 |
-| Thời gian và ca làm | Vắng mặt và làm thêm giờ ở mức nào? | 28, 29 |
-| Trải nghiệm và văn hóa | Nhân viên cảm thấy thế nào, có được lắng nghe không? | 30, 31, 32, 33, 34 |
+| Đãi ngộ, lương và phúc lợi | Trả lương có đúng và có hiệu quả không? | 25, 26, 27, 45, 46 |
+| Thời gian và ca làm | Vắng mặt và làm thêm giờ ở mức nào? | 28, 29, 44 |
+| Trải nghiệm và văn hóa | Nhân viên cảm thấy thế nào, có được lắng nghe không? | 30, 31, 32, 33, 34, 47 |
 | Đa dạng và công bằng | Cơ hội và thu nhập có ngang nhau không? | 23, 24 |
 | Giữ chân và rời đi | Ai nghỉ, vì sao, tốn bao nhiêu? | 18, 19, 20, 21, 22 |
 | An toàn, tuân thủ, quan hệ lao động | Có an toàn và đúng luật với người lao động không? | 41, 42, 43 |
@@ -141,8 +145,8 @@ Hỏi "nên bắt đầu từ đâu" thì xác định mức trước, vì làm 
 | Cấp độ | Đặc điểm | Ưu tiên |
 |---|---|---|
 | 1. Nền tảng | Hồ sơ trên bảng tính; headcount lệch giữa các nguồn; mỗi bộ phận một định nghĩa nghỉ việc | 01, 06, 18, 26, 27, 29, 41, 42 |
-| 2. Chuẩn hóa | Một mã nhân viên nối hồ sơ, lương, chấm công, tuyển dụng; định nghĩa thống nhất; bản chốt hằng tháng | Thêm 07, 09, 10, 14, 19, 25, 28, 30, 37, 43 |
-| 3. Dự báo và tối ưu | Mô hình rủi ro nghỉ việc, kịch bản nhân lực, phân tích có đối chứng, AI có kiểm soát | Thêm 12, 17, 20, 24, 36, 38, 40 |
+| 2. Chuẩn hóa | Một mã nhân viên nối hồ sơ, lương, chấm công, tuyển dụng; định nghĩa thống nhất; bản chốt hằng tháng | Thêm 07, 09, 10, 14, 19, 25, 28, 30, 37, 43, 45, 46 |
+| 3. Dự báo và tối ưu | Mô hình rủi ro nghỉ việc, kịch bản nhân lực, phân tích có đối chứng, AI có kiểm soát | Thêm 12, 17, 20, 24, 36, 38, 40, 44, 47 |
 
 **Kế hoạch 90 ngày cho người mới vào mảng nhân sự**
 
@@ -150,4 +154,4 @@ Hỏi "nên bắt đầu từ đâu" thì xác định mức trước, vì làm 
 2. Ngày 31-60, thống nhất định nghĩa cho 8 đến 10 chỉ số cốt lõi (thường là PT 01, 06, 07, 18, 25, 26) với Nhân sự, Tài chính và các khối.
 3. Ngày 61-90, trả lời một câu hỏi thật, ví dụ một khối tuyển nhiều mà headcount không tăng.
 
-Ba chủ đề chưa có phân tích riêng: lao động nước ngoài, thuế thu nhập cá nhân, làm việc từ xa. Gặp các chủ đề này thì nói rõ là ngoài phạm vi, rồi dùng cùng cấu trúc của một file PT để tự dựng khung.
+Ba chủ đề chưa có phân tích riêng: lao động nước ngoài, quyết toán thuế thu nhập cá nhân, làm việc từ xa. PT 45 chỉ kiểm mẫu thuế theo tháng, không thay cho quyết toán. Gặp các chủ đề này thì nói rõ là ngoài phạm vi, rồi dùng cùng cấu trúc của một file PT để tự dựng khung.

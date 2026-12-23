@@ -1,11 +1,11 @@
 ---
 name: domain-department-hr
-description: Kiến thức nghiệp vụ và 43 phân tích dữ liệu phòng Nhân sự (HR, People Analytics), bối cảnh Việt Nam, có công thức, cách đọc, ngưỡng và công cụ tính. Dùng khi người dùng hỏi hoặc làm việc với dữ liệu, báo cáo, dashboard, KPI, bài giảng, case study về nhân sự - headcount, tỷ lệ nghỉ việc, giữ chân, tuyển dụng, time to fill, cost per hire, lời mời, onboarding, kỹ năng, đào tạo, hiệu suất, 9-box, kế nhiệm, compa-ratio, công bằng lương, chi phí nhân sự, năng suất, lỗi lương, vắng mặt, làm thêm giờ, eNPS, hoạch định nhân lực, an toàn lao động, hợp đồng, bảo hiểm, khiếu nại. Dùng cả khi họ chỉ dán bảng nhân viên, bảng lương, chấm công rồi hỏi "sao vậy", "phân tích giúp", hoặc hỏi "sao tuyển hoài không đủ người", "CHRO cần xem chỉ số gì" mà không nhắc tên skill. Không dùng để viết tin tuyển dụng, sửa CV, soạn hợp đồng, tư vấn pháp lý cho cá nhân hay dựng ebook PDF.
+description: Kiến thức nghiệp vụ và 47 phân tích dữ liệu phòng Nhân sự (HR, People Analytics), bối cảnh Việt Nam, có công thức, cách đọc, ngưỡng và công cụ tính. Dùng khi người dùng hỏi hoặc làm việc với dữ liệu, báo cáo, dashboard, KPI, bài giảng, case study về nhân sự - headcount, tỷ lệ nghỉ việc, giữ chân, tuyển dụng, time to fill, cost per hire, lời mời, onboarding, kỹ năng, đào tạo, hiệu suất, 9-box, kế nhiệm, compa-ratio, công bằng lương, chi phí nhân sự, năng suất, kỳ lương, gross-net, phúc lợi, vắng mặt, làm thêm, xếp ca, eNPS, trải nghiệm nhân viên, hoạch định nhân lực, an toàn lao động, hợp đồng, bảo hiểm, khiếu nại. Dùng cả khi họ chỉ dán bảng nhân viên, bảng lương, chấm công rồi hỏi "sao vậy", "phân tích giúp", hoặc hỏi "sao tuyển hoài không đủ người", "CHRO cần xem chỉ số gì" mà không nhắc tên skill. Không dùng để viết tin tuyển dụng, sửa CV, soạn hợp đồng, tư vấn pháp lý cho cá nhân hay dựng ebook PDF.
 ---
 
 # Domain_Department_HR
 
-Giúp Data Analyst và Business User đi từ một câu hỏi về nhân sự tới con số đúng định nghĩa, cách đọc đúng mức chắc chắn và một hành động cụ thể. Kho kiến thức có 43 phân tích (PT 01-43) trong 11 nhóm, mỗi phân tích một file.
+Giúp Data Analyst và Business User đi từ một câu hỏi về nhân sự tới con số đúng định nghĩa, cách đọc đúng mức chắc chắn và một hành động cụ thể. Kho kiến thức có 47 phân tích (PT 01-47) trong 11 nhóm, mỗi phân tích một file.
 
 Đường dẫn dưới đây tính từ thư mục chứa file này.
 
@@ -42,9 +42,13 @@ Giúp Data Analyst và Business User đi từ một câu hỏi về nhân sự t
 | Nam nữ, công bằng, chênh lệch lương | 23, 24 | 04 |
 | Dải lương, tăng lương, thưởng đúng người | 25 | 14, 09 |
 | Chi phí nhân sự, năng suất, đóng băng tuyển dụng | 26 | 11, 01 |
-| Lương sai, phúc lợi ít dùng | 27 | 34, 37 |
-| Vắng mặt; làm thêm giờ, xếp ca | 28; 29 | 41, 36 |
+| Lương sai, phiếu lương phải sửa | 27 | 34, 37 |
+| Trả lương trễ, quỹ lương đổi khó hiểu, gross sang net | 45 | 27, 29 |
+| Phúc lợi nên giữ hay bỏ, tổng đãi ngộ | 46 | 25, 27 |
+| Vắng mặt; làm thêm giờ | 28; 29 | 41, 36 |
+| Mỗi ca cần bao nhiêu người, chia ca | 44 | 29, 28 |
 | Khảo sát gắn kết, eNPS, quá tải, văn hóa | 30, 31, 32 | 19 |
+| Trải nghiệm ứng viên, hành trình nhân viên, sau khi đổi quản lý | 47 | 09, 10, 39 |
 | Truyền thông nội bộ; dịch vụ nhân sự, HR helpdesk | 33; 34 | 39; 27 |
 | Năm tới cần bao nhiêu người, kế hoạch nhân sự | 36 | 35, 18 |
 | Hệ thống rời rạc, số lệch nhau | 37, 38 | `dinh-nghia-va-du-lieu.md` |
@@ -54,10 +58,11 @@ Giúp Data Analyst và Business User đi từ một câu hỏi về nhân sự t
 | File trong `references/` | Mở khi |
 |---|---|
 | `chan-doan.md` | Câu hỏi là triệu chứng, audit cả phòng Nhân sự, phỏng vấn theo vai trò |
-| `bang-tra.md` | Tra công thức rút gọn 43 chỉ số, chọn KPI theo vai trò, hỏi "nên bắt đầu từ đâu", làm giáo trình |
+| `bang-tra.md` | Tra công thức rút gọn 47 chỉ số, chọn KPI theo vai trò, hỏi "nên bắt đầu từ đâu", làm giáo trình |
 | `cay-chi-so.md` | Truy nguyên nhân qua nhiều nhóm, vẽ cây chỉ số, dựng khung dashboard |
 | `dinh-nghia-va-du-lieu.md` | Chốt định nghĩa, mốc sàng lọc, mô hình dữ liệu, kiểm tra dữ liệu, riêng tư, chọn biểu đồ |
 | `boi-canh-viet-nam.md` | Số thị trường, lương tối thiểu, luật, số nào chưa ai công bố |
+| `doi-chieu-workday.md` | Hỏi về Workday, cần tên chỉ số hoặc phân hệ tương ứng |
 
 ## Công cụ tính
 
@@ -76,7 +81,11 @@ python scripts/hr_metrics.py nghi_viec '{"dau_ky":1900,"tuyen":460,"headcount_bi
 | `nghi_viec`, `chi_phi_nghi`, `tuoi_huu` | Tỷ lệ nghỉ theo loại, quy năm; chi phí nghỉ việc; tháng đủ tuổi nghỉ hưu |
 | `compa`, `tang_luong`, `chi_phi_nhan_su` | Vị trí trong dải; chia ngân sách tăng lương; tách tăng chi phí do người và do đơn giá |
 | `vang_mat`, `lam_them`, `enps` | Vắng mặt; vượt trần năm và tháng; eNPS kèm sai số |
+| `xep_ca`, `sai_so_du_bao` | Số người cần theo ca, ca thiếu và thừa; sai số dự báo khối lượng |
+| `gop_thuc_nhan`, `cau_noi_luong`, `phuc_loi` | Kiểm mẫu lương gộp tới thực nhận; cầu nối quỹ lương; giá trị so với chi phí phúc lợi |
 | `hoach_dinh`, `lech_ke_hoach`, `roi_ai`, `an_toan` | Kịch bản tuyển; lệch kế hoạch; hoàn vốn AI; tần suất tai nạn kèm khoảng tin cậy |
+
+`gop_thuc_nhan` dùng tham số luật chốt 12/2026: kiểm tra lại trần bảo hiểm và bậc thuế trước khi dùng cho kỳ sau, và chỉ dùng để kiểm mẫu, không thay phần mềm lương.
 
 Không chạy được mã thì tính theo công thức trong file PT và viết phép tính ra để người đọc kiểm tra.
 
@@ -109,7 +118,7 @@ Danh sách làm việc bình thường của phòng Nhân sự, như hợp đồ
 - **Nhiều chỉ số chưa ai công bố cho Việt Nam**: thời gian lấp vị trí, chi phí tuyển, tỷ lệ nhận lời mời, vắng mặt, cơ cấu lý do nghỉ. Được hỏi "trung bình ngành" thì nói thẳng là chưa có và chỉ cách tự đo. Người dùng có thể mang con số đi trình bày.
 - **Số thị trường và luật chốt ở 12/2026.** Tìm lại trên web trước khi đưa vào báo cáo hoặc nội dung công khai. Không tìm được thì ghi "số tại 12/2026, cần kiểm tra lại".
 - **Pháp luật là thông tin tham khảo.** Kèm khuyến nghị xác nhận với pháp chế và văn bản gốc.
-- Mã `[n]` có link ở cuối chính file đó; trích số nào thì kèm nguồn số đó. Mục "Bổ sung khi dựng skill" trong file PT không có trong ebook gốc.
+- Mã `[n]` có link ở cuối chính file đó; trích số nào thì kèm nguồn số đó. PT 44-47 và mục "Bổ sung khi dựng skill" trong file PT không có trong ebook gốc.
 
 ## Cách trình bày
 
@@ -129,4 +138,4 @@ Viết tiếng Việt câu đầy đủ, giữ thuật ngữ tiếng Anh quen d�
 
 ## Nguồn khung phân tích
 
-PT 01-40 dựa trên khung của Umbrex (https://umbrex.com), tên và công thức chỉ số đối chiếu với tài liệu công khai của Workday People Analytics. PT 41-43 do Mastering Data Analytics (MDA) bổ sung cho bối cảnh Việt Nam. Nội dung chuyển từ ebook "Kiến thức kinh doanh mảng Nhân sự" của MDA.
+PT 01-40 dựa trên khung của Umbrex (https://umbrex.com), tên và công thức chỉ số đối chiếu với tài liệu công khai của Workday People Analytics. PT 41-43 do Mastering Data Analytics (MDA) bổ sung cho bối cảnh Việt Nam. Nội dung PT 01-43 chuyển từ ebook "Kiến thức kinh doanh mảng Nhân sự" của MDA. PT 44-47 bổ sung sau khi đối chiếu với danh mục phân hệ của Workday.

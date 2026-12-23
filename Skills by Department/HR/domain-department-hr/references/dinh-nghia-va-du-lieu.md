@@ -26,6 +26,8 @@ Mặc định chỉ để làm tiếp được khi chưa có câu trả lời. L
 | Thời gian lấp vị trí, thời gian xử lý hồ sơ, thời gian tới ngày vào làm | Ba cặp mốc ngày khác nhau; nguồn bên ngoài thường tính từ lúc ứng viên nộp hồ sơ | 07 |
 | Tỷ lệ lấp nội bộ và tỷ lệ ứng viên nội bộ được chọn | Một bên chia cho vị trí đã lấp, một bên chia cho ứng viên nội bộ | 03 |
 | Chênh lệch thu nhập thô và chênh lệch có kiểm soát | Hai thước đo khác nhau, không trừ trực tiếp cho nhau | 24 |
+| Lỗi lương và chi trả ngoài kỳ | Chi trả ngoài kỳ có thể hợp lệ, như thanh toán cho người nghỉ việc | 27, 45 |
+| Tỷ lệ dùng phúc lợi và giá trị của phúc lợi | Dùng nhiều chưa chắc được coi trọng, dùng ít chưa chắc vô ích | 27, 46 |
 | Headcount và FTE | Năng suất và chi phí dùng FTE; phải nhất quán giữa hai kỳ | 01, 26 |
 | Chi phí nhân sự và tổng chi phí lực lượng lao động | Khoản lao động bên ngoài thường nằm ở mua ngoài | 11, 26 |
 | Vắng mặt và nghỉ phép | Phép năm không tính vào tỷ lệ vắng | 28 |
@@ -71,7 +73,7 @@ Tên phần mềm chỉ là ví dụ phổ biến, không phải khuyến nghị
 
 ## 5. Mô hình dữ liệu gợi ý
 
-Phần này do người dựng skill suy ra từ yêu cầu dữ liệu của 43 phân tích, không có sẵn trong ebook. Điều chỉnh theo hệ thống thật.
+Phần này do người dựng skill suy ra từ yêu cầu dữ liệu của các phân tích, không có sẵn trong ebook. Điều chỉnh theo hệ thống thật.
 
 | Bảng | Độ chi tiết | Dùng cho |
 |---|---|---|
@@ -80,6 +82,8 @@ Phần này do người dựng skill suy ra từ yêu cầu dữ liệu của 43
 | Fact_TuyenDung | Một dòng mỗi cặp ứng viên và yêu cầu tuyển, có ngày vào từng vòng | 06, 07, 08, 09 |
 | Fact_Luong | Nhân viên, tháng, khoản mục | 24, 25, 26, 27 |
 | Fact_ChamCong | Nhân viên, ngày: giờ kế hoạch, giờ làm, làm thêm, loại vắng | 28, 29, 41 |
+| Fact_NhuCauCa | Ca, ngày, bộ phận: khối lượng dự báo, khối lượng thực tế, số người đã xếp | 44 |
+| Dim_ThamSoLuong | Tham số có ngày bắt đầu, ngày kết thúc: trần bảo hiểm, bậc thuế, giảm trừ, lương tối thiểu | 45 |
 | Fact_DanhGia, Fact_KhaoSat, Fact_HocTap, Fact_YeuCau, Fact_TaiNan | Theo sự kiện hoặc kỳ | 13, 14, 30, 34, 41, 43 |
 | Dim_NhanVien (lưu lịch sử thay đổi), Dim_ToChuc, Dim_Ngay, Dim_ChucDanh, Dim_LyDoNghi | | Cắt lát |
 

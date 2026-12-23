@@ -71,6 +71,12 @@ Thông tin tham khảo để đặt quy tắc kiểm tra dữ liệu, không ph�
 | Làm thêm | Không quá 40 giờ/tháng và 200 giờ/năm, một số ngành và trường hợp tới 300 giờ/năm; tiền làm thêm ít nhất 150%, 200%, 300% tùy loại ngày. Trần ngày và nghĩa vụ thông báo xem PT 29 | 29 | [39] |
 | Bảo hiểm bắt buộc 2026 | Doanh nghiệp 21,5%, người lao động 10,5% trên lương làm căn cứ đóng | 42 | [58] |
 | Bảo hiểm thất nghiệp | Từ 2026 mở rộng tới hợp đồng từ đủ một tháng | 11, 42 | [40] |
+| Thuế thu nhập cá nhân từ 2026 | 5 bậc: 5, 10, 20, 30, 35%, mốc 10, 30, 60, 100 triệu đồng thu nhập tính thuế mỗi tháng; giảm trừ 15,5 triệu và 6,2 triệu mỗi người phụ thuộc | 45 | [63] |
+| Tiền làm thêm, làm đêm | Miễn thuế trong giới hạn giờ của luật; phần vượt tính thuế | 29, 45 | [64] |
+| Trần lương đóng bảo hiểm | Xã hội và y tế 50,6 triệu đồng/tháng từ 1/7/2026; thất nghiệp 20 lần lương tối thiểu vùng (106,2 triệu ở vùng I năm 2026) | 45 | [65][66] |
+| Trả lương chậm | Chỉ khi bất khả kháng, không quá 30 ngày; từ 15 ngày phải trả lãi; mức phạt theo Nghị định 283/2026/NĐ-CP từ 10/9/2026 | 45 | [67][68] |
+| Ca đêm, chuyển ca | Làm đêm 22-6 giờ, trả thêm ít nhất 30%; nghỉ ít nhất 12 giờ trước khi chuyển ca | 44 | [71][70][69] |
+| Phúc lợi được trừ thuế | Phần phúc lợi trực tiếp vượt một tháng lương bình quân không được trừ | 46 | [72][73] |
 | Tuổi nghỉ hưu | 2026: nam 61 tuổi 6 tháng, nữ 57 tuổi. 2027: nam 61 tuổi 9 tháng, nữ 57 tuổi 4 tháng (điều kiện bình thường) | 21 | [38] |
 | Kỷ luật lao động | Thời hiệu 6 tháng, 12 tháng với vi phạm về tài chính, tài sản, bí mật kinh doanh | 43 | [61] |
 | Đối thoại tại nơi làm việc | Định kỳ ít nhất một năm một lần | 43 | [62] |
@@ -100,6 +106,7 @@ Thông tin tham khảo để đặt quy tắc kiểm tra dữ liệu, không ph�
 | Cơ cấu lý do nghỉ việc | Tỷ lệ tự nghỉ theo khảo sát lương |
 | Tần suất tai nạn trên giờ làm theo ngành | Số vụ, số người bị nạn cả nước |
 | Khiếu nại trên 1.000 nhân viên, tỷ lệ kỷ luật | Số cuộc ngừng việc tập thể |
+| Mức khớp ca, thời gian chạy lương, chi trả ngoài kỳ, tỷ lệ dùng từng phúc lợi | Dữ liệu nội bộ; mức phổ biến của phúc lợi theo khảo sát (PT 46) |
 | Tỷ trọng lao động bên ngoài, số nhân sự phụ trách trên 100 nhân viên | Dữ liệu nội bộ |
 
 ## 9. Nguồn mâu thuẫn cần nêu cả hai
@@ -158,3 +165,14 @@ Thông tin tham khảo để đặt quy tắc kiểm tra dữ liệu, không ph�
 - [60] Đại biểu Nhân dân: Đồng hành với người lao động trong giai đoạn phát triển mới: https://daibieunhandan.vn/dong-hanh-voi-nguoi-lao-dong-trong-giai-doan-phat-trien-moi-10448364.html
 - [61] Thư viện Pháp luật: Sau bao lâu thì không được xử lý kỷ luật lao động: https://thuvienphapluat.vn/lao-dong-tien-luong/sau-bao-lau-thi-khong-duoc-xu-ly-ky-luat-lao-dong-5919.html
 - [62] Thư viện Pháp luật: Tổ chức đối thoại định kỳ tại nơi làm việc: https://thuvienphapluat.vn/phap-luat-doanh-nghiep/cong-viec-phap-ly/to-chuc-doi-thoai-dinh-ky-tai-noi-lam-viec-2025-334.html
+- [63] NewCA: Biểu thuế thu nhập cá nhân lũy tiến 5 bậc 2026: https://newca.vn/bieu-thue-tncn-luy-tien-5-bac/
+- [64] Terra Plat: Tiền làm thêm giờ có tính thuế thu nhập cá nhân không, quy định 2026: https://terra-plat.vn/vi/hoi-dap/tien-lam-them-gio-co-tinh-thue-tncn
+- [65] Thư viện Pháp luật: Điều chỉnh mức lương tối đa đóng bảo hiểm xã hội từ 01/7/2026: https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/dieu-chinh-muc-luong-toi-da-dong-bhxh-tu-0172026-21886.html
+- [66] Sabay: Mức lương tối thiểu, tối đa để đóng bảo hiểm 2026: https://sabay.vn/muc-luong-toi-thieu-de-dong-bhxh-2026/
+- [67] Thư viện Pháp luật: Quy định trả lương cho người lao động năm 2026: https://thuvienphapluat.vn/lao-dong-tien-luong/quy-dinh-tra-luong-cho-nguoi-lao-dong-nam-2026-58984.html
+- [68] Thư viện Pháp luật: Từ 10/9/2026, trả lương không đúng hạn bị phạt tới 100 triệu đồng: https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/tu-ngay-1092026-cong-ty-tra-luong-khong-dung-han-se-bi-phat-den-100-trieu-dong-dung-khong-228576.html
+- [69] Thư viện Pháp luật: Thời gian nghỉ chuyển ca của người lao động là bao lâu: https://thuvienphapluat.vn/lao-dong-tien-luong/thoi-gian-nghi-chuyen-ca-cua-nguoi-lao-dong-la-bao-lau-4516.html
+- [70] CareerLink: Lao động nữ làm ca đêm, khi nào được từ chối: https://www.careerlink.vn/cam-nang-viec-lam/luat-lao-dong/lao-dong-nu-lam-ca-dem
+- [71] Hoatieu: Quy định thời gian làm việc ban đêm 2026: https://hoatieu.vn/phap-luat/quy-dinh-thoi-gian-lam-viec-ban-dem-207522
+- [72] Báo Chính phủ: Chi phúc lợi cho người lao động có tính vào chi phí được trừ: https://baochinhphu.vn/chi-phuc-loi-cho-nguoi-lao-dong-co-tinh-vao-chi-phi-duoc-tru-102260611153816615.htm
+- [73] Thư viện Pháp luật: Cách xác định 01 tháng lương bình quân thực tế: https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/chi-phi-to-chuc-tat-nien-cuoi-nam-2025-duoc-tinh-vao-chi-phi-duoc-tru-thue-tndn-18861.html

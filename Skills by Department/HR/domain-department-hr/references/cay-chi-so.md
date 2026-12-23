@@ -99,40 +99,41 @@ Gốc của cây là **chênh lệch kết quả giữa các nhóm nhân viên**
 
 **Ví dụ truy vết (minh họa).** Tại Công ty Minh Họa, thu nhập bình quân của nữ thấp hơn nam 12,9%. Đi xuống nhánh thu nhập, sau khi kiểm soát cấp bậc, nghề, địa điểm và thâm niên, còn 4,1% chưa giải thích được; phần còn lại gắn với cơ cấu, vì nữ chỉ chiếm 30% quản lý và 20% lãnh đạo. Sang nhánh cơ hội, nữ được tuyển nhiều (45,9%) và nghỉ gần như nam, nhưng tỷ số thăng chức nữ trên nam chỉ là 0,78. Kết luận: mắt xích cần sửa trước là thăng chức, vì nó tạo ra khác biệt cơ cấu rồi kéo theo khác biệt thu nhập.
 
-## Nhóm G. Đãi ngộ và chi phí nhân sự (PT 25-27)
+## Nhóm G. Đãi ngộ và chi phí nhân sự (PT 25-27, 45, 46)
 
 ```
 Chi phí nhân sự trên doanh thu (PT 26)
   = Chi phí nhân sự / Doanh thu
     Chi phí nhân sự = Headcount bình quân x Chi phí mỗi người (PT 25, 27)
     Doanh thu = Số lao động quy đổi x Doanh thu mỗi người
-Bao quanh: vị trí trong dải lương (PT 25) · độ chính xác bảng lương (PT 27)
+Bao quanh: vị trí trong dải lương (PT 25) · độ chính xác bảng lương (PT 27) · vận hành kỳ lương (PT 45) · giá trị của phúc lợi (PT 46)
 ```
 
 Gốc của cây là **chi phí nhân sự trên doanh thu** (PT 26). Tử số là chi phí nhân sự, bằng **headcount bình quân nhân chi phí mỗi người**; chi phí mỗi người lại phụ thuộc mức lương so với thị trường (PT 25) và độ chính xác của bảng lương (PT 27). Mẫu số là doanh thu, bằng **số lao động quy đổi nhân doanh thu mỗi người**. Tỷ lệ gốc tăng lên khi chi phí mỗi người tăng nhanh hơn doanh thu mỗi người, hoặc khi thêm người mà doanh thu không theo kịp.
 
 **Ví dụ truy vết (minh họa).** Chi phí nhân sự trên doanh thu của Công ty Minh Họa tăng từ 13,5% lên 14,0%. Đi xuống cây, chi phí nhân sự tăng 42 tỷ đồng, từ 378 lên 420 tỷ, trong khi doanh thu tăng 7,1%. Tách 42 tỷ đồng thành hai phần: 20,4 tỷ do headcount bình quân tăng từ 1.850 lên 1.950 người, và 21,6 tỷ do chi phí mỗi người tăng từ 204,3 lên 215,4 triệu đồng. Kết luận: hai nguyên nhân gần ngang nhau, nên chỉ đóng băng tuyển dụng thì mới xử lý được một nửa.
 
-## Nhóm H. Thời gian, vắng mặt và ca làm (PT 28-29)
+## Nhóm H. Thời gian, vắng mặt và ca làm (PT 28-29, 44)
 
 ```
 Chi phí làm thêm (PT 29)
   = Giờ làm thêm x Đơn giá giờ làm thêm
     Giờ làm thêm = Bù vắng đột xuất (PT 28) + Do thiếu người, đơn hàng (PT 29)
-Bao quanh: trần giờ làm thêm theo luật · độ phủ ca
+Bao quanh: trần giờ làm thêm theo luật · độ phủ ca · chia người giữa các ca theo nhu cầu (PT 44)
 ```
 
 Gốc của cây là **chi phí làm thêm** trong một năm (PT 29). Chỉ số này bằng **số giờ làm thêm nhân đơn giá giờ làm thêm**. Số giờ làm thêm đến từ hai nguồn: phần phải bù cho vắng đột xuất (PT 28) và phần do thiếu người hoặc đơn hàng tăng (PT 29). Hai yếu tố bao quanh là trần giờ làm thêm theo luật và độ phủ ca: chúng không nằm trong phép nhân nhưng đặt ra giới hạn mà công ty không được vượt.
 
 **Ví dụ truy vết (minh họa).** Công ty Minh Họa chi khoảng 16,2 tỷ đồng cho 215.550 giờ làm thêm, đơn giá bình quân 75.000 đồng một giờ. Đi xuống cây, Sản xuất chiếm 175.500 giờ. Vắng đột xuất ở khối này là 9.600 ngày, tức 76.800 giờ; khoảng 40% được bù bằng làm thêm, tức 30.720 giờ, bằng 17,5% giờ làm thêm của khối. Kết luận: giảm vắng mặt chỉ xử lý được chưa tới một phần năm; phần lớn giờ làm thêm đến từ thiếu người và kế hoạch sản xuất.
 
-## Nhóm I. Tiếng nói và trải nghiệm nhân viên (PT 30-34)
+## Nhóm I. Tiếng nói và trải nghiệm nhân viên (PT 30-34, 47)
 
 ```
 Điểm gắn kết (PT 30), cộng hưởng của ba nhóm yếu tố, không phải phép tính số học
     Công việc, phát triển: khối lượng việc (PT 31), cơ hội phát triển (nhóm C, D)
     Quản lý, văn hóa (PT 32)
     Thông tin, dịch vụ: truyền thông (PT 33), dịch vụ nhân sự (PT 34)
+Bao quanh: trải nghiệm tại từng thời điểm của hành trình (PT 47)
 ```
 
 Gốc của cây là **điểm gắn kết** (PT 30). Điểm này không phải một phép tính số học mà là kết quả của ba nhóm yếu tố cộng hưởng: **công việc và phát triển**, gồm khối lượng việc (PT 31) và cơ hội phát triển (nhóm C, D); **quản lý và văn hóa** (PT 32); **thông tin và dịch vụ**, gồm truyền thông (PT 33) và dịch vụ nhân sự (PT 34). Cây giúp đi từ một điểm số chung xuống yếu tố cụ thể có thể hành động.
