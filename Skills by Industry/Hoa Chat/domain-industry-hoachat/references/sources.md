@@ -1,0 +1,62 @@
+# Danh mục nguồn
+
+Truy cập tháng 12/2026. Nguồn [U] là khung phân tích gốc.
+
+- [U] Umbrex. https://umbrex.com
+- [1] Báo Công Thương: Phát triển công nghiệp hóa chất gắn với nâng cao năng lực tự chủ (Cục Hóa chất, 20/12/2026). https://congthuong.vn/phat-trien-cong-nghiep-hoa-chat-gan-voi-nang-cao-nang-luc-tu-chu-485971.html
+- [2] Báo Công Thương: Định hình các ngành công nghiệp nền tảng, tự chủ nguyên liệu sản xuất. https://congthuong.vn/dinh-hinh-cac-nganh-cong-nghiep-nen-tang-tu-chu-nguyen-lieu-san-xuat-485994.html
+- [3] Cục Thống kê: Xu hướng tích cực của sản xuất công nghiệp năm 2025. https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/xu-huong-tich-cuc-cua-san-xuat-cong-nghiep-nam-2025/
+- [4] VnEconomy: Sản xuất công nghiệp năm 2025 tăng 9,2%, mức cao nhất trong 7 năm. https://vneconomy.vn/san-xuat-cong-nghiep-nam-2025-tang-92-muc-cao-nhat-trong-7-nam-qua.htm
+- [5] Kinh tế Môi trường: Chỉ số sản xuất toàn ngành công nghiệp tăng 10,4%. https://kinhtemoitruong.vn/chi-so-san-xuat-toan-nganh-cong-nghiep-iip-tang-104-107925.html
+- [6] Nhân Dân: Sản xuất công nghiệp tháng Tư tiếp tục xu hướng tăng trưởng tích cực. https://nhandan.vn/san-xuat-cong-nghiep-thang-tu-tiep-tuc-xu-huong-tang-truong-tich-cuc-post959786.html
+- [7] Doanh nghiệp Hội nhập: Sản xuất công nghiệp tăng tốc mạnh nhất 4 năm. https://doanhnghiephoinhap.vn/san-xuat-cong-nghiep-tang-toc-manh-nhat-4-nam-che-bien-che-tao-tiep-tuc-dan-dat-tang-truong-138486.html
+- [8] Nhân Dân: Sản xuất công nghiệp 11 tháng tăng cao nhất từ năm 2019. https://nhandan.vn/san-xuat-cong-nghiep-11-thang-tang-cao-nhat-tu-nam-2019-post1007426.html
+- [9] Thống kê Huế: Thông cáo tình hình kinh tế - xã hội năm 2024. https://thongkehue.nso.gov.vn/tin-tuc/34
+- [10] Báo Đầu tư: 11,2 tỷ USD nhập khẩu hóa chất, Việt Nam phụ thuộc lớn vào nguồn cung ngoài. https://baodautu.vn/112-ty-usd-nhap-khau-hoa-chat-viet-nam-phu-thuoc-lon-vao-nguon-cung-ngoai-d687857.html
+- [11] Mekong ASEAN: Xuất nhập khẩu cán mốc 930 tỷ USD, thiết lập kỷ lục mới. https://mekongasean.vn/xuat-nhap-khau-can-moc-930-ty-usd-thiet-lap-ky-luc-moi-50489.html
+- [12] Vinanet: Xuất khẩu hóa chất sang các thị trường năm 2025 đạt gần 2,78 tỷ USD. https://vinanet.vn/thuong-mai-cha/xuat-khau-hoa-chat-sang-cac-thi-truong-nam-2025-dat-gan-278-ty-usd-805313.html
+- [13] iasvn.org: Nhập khẩu phân bón từ các thị trường năm 2025 đạt trên 2,19 tỷ USD. https://iasvn.org/nhap-khau-phan-bon-tu-cac-thi-truong-nam-2025-dat-tren-219-ty-usd
+- [14] iasvn.org: Thị trường xuất khẩu phân bón năm 2025. https://iasvn.org/thi-truong-xuat-khau-phan-bon-nam-2025
+- [15] CafeF: Xuất khẩu phân bón 11 tháng năm 2026 theo thị trường. https://cafef.vn/viet-nam-vua-don-mot-tin-cuc-vui-tu-campuchia-188261220231336596.chn
+- [16] Mekong ASEAN: Việt Nam tăng mạnh xuất khẩu phân bón sang ASEAN trong 3 quý đầu năm. https://mekongasean.vn/viet-nam-tang-manh-xuat-khau-phan-bon-sang-asean-trong-3-quy-dau-nam-60724.html
+- [17] Vinachem: Xuất khẩu phân bón vượt 1 tỷ USD, doanh nghiệp giảm dần phụ thuộc. https://www.vinachem.com.vn/tin-thi-truong/tin-thi-truong-sp-vnc/xuat-khau-phan-bon-vuot-1-ty-usd-doanh-nghiep-giam-dan-phu-thuoc.html
+- [18] Vietnam.vn: Kinh tế thương mại 11 tháng năm 2026, chủ động thích ứng với rào cản mới. https://www.vietnam.vn/kinh-te-thuong-mai-11-thang-nam-2026-giu-vung-nhip-tang-truong-chu-dong-thich-ung-voi-rao-can-moi
+- [19] Công báo Chính phủ: Luật Hóa chất số 69/2025/QH15. https://congbao.chinhphu.vn/van-ban/luat-so-69-2025-qh15-45596.htm
+- [20] Vinesh: 5 điều cần biết về Luật Hóa chất số 69/2025/QH15. https://vinesh.vn/5-dieu-ban-can-biet-ve-luat-hoa-chat-so-69-2025-qh15/
+- [21] LuatVietnam: Tóm tắt nội dung mới tại chùm 3 nghị định, 2 thông tư về hóa chất. https://luatvietnam.vn/linh-vuc-khac/tom-tat-noi-dung-moi-tai-chum-3-nghi-dinh-2-thong-tu-ve-hoa-chat-883-106803-article.html
+- [22] Bộ Công Thương: Chiến lược phát triển ngành công nghiệp hóa chất Việt Nam. https://moit.gov.vn/tin-tuc/phat-trien-cong-nghiep/chien-luoc-phat-trien-nganh-cong-nghiep-hoa-chat-viet-nam.html
+- [23] Thư viện Pháp luật: Quyết định 726/QĐ-TTg năm 2022 về Chiến lược phát triển ngành công nghiệp hóa chất. https://thuvienphapluat.vn/van-ban/Dau-tu/Quyet-dinh-726-QD-TTg-2022-Chien-luoc-phat-trien-nganh-cong-nghiep-hoa-chat-den-2030-517617.aspx
+- [24] Cổng Pháp luật quốc gia: Nghị định 05/2025/NĐ-CP sửa đổi Nghị định 08/2022/NĐ-CP. https://phapluat.gov.vn/legal-documents/176645
+- [25] Trung tâm Xúc tiến Thương mại và Đầu tư (ITPC) Thành phố Hồ Chí Minh: Chuẩn bị điều kiện cho vận hành, phát triển thị trường carbon. https://itpc.hochiminhcity.gov.vn/-/chuan-bi-ieu-kien-cho-van-hanh-phat-trien-thi-truong-carbon
+- [26] Báo Pháp luật: Phân bổ hạn ngạch phát thải cho 110 cơ sở, sàn giao dịch carbon chính thức vận hành. https://doanhnhan.baophapluat.vn/phan-bo-511-trieu-tan-co2-cho-110-co-so-phat-thai-lon-san-giao-dich-carbon-chinh-thuc-van-hanh.html
+- [27] VnEconomy: Kiểm kê khí nhà kính 2026, biến thách thức CBAM thành lợi thế. https://vneconomy.vn/kiem-ke-khi-nha-kinh-2026-bien-thach-thuc-cbam-thanh-loi-the-cho-doanh-nghiep-xuat-khau.htm
+- [28] VnEconomy: 4 ngành sẽ chịu tác động mạnh từ CBAM khi xuất khẩu vào EU. https://vneconomy.vn/4-nganh-se-chiu-tac-dong-manh-tu-cbam-khi-xuat-khau-vao-eu.htm
+- [29] Thư viện Pháp luật: Từ ngày 01/7/2025, phân bón phải chịu thuế giá trị gia tăng 5%. https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/tu-ngay-01-7-2025-phan-bon-se-phai-chiu-thue-gtgt-5-12016.html
+- [30] Thời báo Tài chính Việt Nam: Ngành phân bón đón mưa vàng nhờ thuế giá trị gia tăng. https://thoibaotaichinhvietnam.vn/nganh-phan-bon-don-mua-vang-nho-thue-gia-tri-gia-tang-189472-189472.html
+- [31] Thời báo Ngân hàng: Thuế xuất khẩu về 0%, cú hích cho phân bón Việt vươn xa. https://thoibaonganhang.vn/thue-xuat-khau-ve-0-cu-hich-cho-phan-bon-viet-vuon-xa-189254.html
+- [32] Đọc Nhanh: Doanh nghiệp vi phạm môi trường có thể bị phạt tới 2 tỷ đồng theo quy định mới. https://docnhanh.vn/xa-hoi/doanh-nghiep-vi-pham-moi-truong-co-the-bi-phat-toi-2-ty-dong-theo-quy-dinh-moi-tintuc1058181
+- [33] Tin nhanh Chứng khoán: Hóa chất Đức Giang (DGC) lợi nhuận sau thuế 9 tháng giảm 45,9%. https://www.tinnhanhchungkhoan.vn/hoa-chat-duc-giang-dgc-loi-nhuan-sau-thue-9-thang-giam-459-khi-khai-truong-25-van-dung-hoat-dong-post400420.html
+- [34] Báo Pháp luật: Hóa chất Đức Giang (DGC) báo lãi giảm 37%, khai trường quặng tạm dừng hoạt động. https://doanhnhan.baophapluat.vn/hoa-chat-duc-giang-dgc-bao-lai-giam-37-khai-truong-quang-tam-dung-hoat-dong-do-dieu-tra.html
+- [35] Mekong ASEAN: Hóa chất Đức Giang báo lãi 9 tháng giảm gần một nửa. https://mekongasean.vn/hoa-chat-duc-giang-bao-lai-9-thang-giam-gan-mot-nua-61273.html
+- [36] Người Quan Sát: Lãi 9 tháng vượt cả kế hoạch năm, Đạm Cà Mau (DCM) nâng mục tiêu lợi nhuận 2026. https://nguoiquansat.vn/lai-9-thang-vuot-ca-ke-hoach-nam-dam-ca-mau-dcm-nang-muc-tieu-loi-nhuan-2026-them-gan-1-000-ty-dong-326494.html
+- [37] CafeF: Ông lớn ngành phân bón (DPM) 9 tháng đã hoàn thành gấp đôi mục tiêu lợi nhuận, nâng kế hoạch năm 2026. https://cafef.vn/9-thang-da-hoan-thanh-gap-doi-muc-tieu-loi-nhuan-ca-nam-ong-lon-nganh-phan-bon-tang-113-ke-hoach-nam-2026-188261105105540776.chn
+- [38] Investify: Đạm Phú Mỹ nâng kế hoạch lãi (dẫn nhận định Vietcap). https://investify.vn/blog/2026-11-05-dam-phu-my-nang-ke-hoach-lai
+- [39] Người Đưa Tin: Đạm Phú Mỹ nâng gấp đôi mục tiêu lợi nhuận năm 2026. https://www.nguoiduatin.vn/dam-phu-my-nang-gap-doi-muc-tieu-loi-nhuan-nam-2026-204261104141620978.htm
+- [40] DAP-Vinachem: Lập kỷ lục doanh thu, lợi nhuận, vươn lên top đầu Vinachem năm 2025. https://www.dap-vinachem.com.vn/tin-cong-ty/dap-vinachem-lap-ky-luc-doanh-thu-loi-nhuan-vuon-len-top-dau-vinachem-nam-2025
+- [41] CafeF: Vinachem báo doanh thu kỷ lục 60.647 tỷ đồng năm 2025. https://cafef.vn/vinachem-bao-doanh-thu-ky-luc-gan-60647-ty-kiem-toan-neu-y-kien-gi-188260515234755566.chn
+- [42] Báo Chính phủ: Vinachem đạt kết quả kinh doanh cao kỷ lục năm 2025. https://baochinhphu.vn/vinachem-dat-ket-qua-kinh-doanh-cao-ky-luc-nam-2025-102251229163036028.htm
+- [43] VietNamNet: Tổ hợp hóa dầu hơn 5 tỷ USD vận hành lại sau gần 1 năm tạm dừng. https://vietnamnet.vn/to-hop-hoa-dau-hon-5-ty-usd-van-hanh-lai-sau-gan-1-nam-tam-dung-2434115.html
+- [44] CafeF: SCG Thái Lan sẽ sớm tái khởi động nhà máy hóa dầu Long Sơn. https://cafef.vn/scg-thai-lan-se-som-tai-khoi-dong-nha-may-hoa-dau-long-son-5-ty-usd-188261013082716365.chn
+- [45] Tuổi Trẻ: Hóa dầu Long Sơn dự kiến vận hành trở lại vào quý 2/2027. https://tuoitre.vn/hoa-dau-long-son-du-kien-van-hanh-tro-lai-vao-quy-2-2027-100261117151643912.htm
+- [46] EVN: Điều chỉnh giá bán lẻ điện bình quân từ ngày 01/11/2026. https://www.evn.com.vn/d/vi-VN/news/Dieu-chinh-gia-ban-le-dien-binh-quan-tu-ngay-01-thang-11-nam-2026-60-142-510169
+- [47] Vinachem: Giá phân bón thế giới neo cao, nguồn cung qua eo biển Hormuz dần phục hồi. https://vinachem.com.vn/tin-thi-truong/tin-thi-truong-sp-vnc/gia-phan-bon-the-gioi-neo-cao-nguon-cung-phan-lan-qua-eo-bien-hormuz-dan-phuc-hoi.html
+- [48] BNEWS: Giá dầu giảm mạnh nhất kể từ tháng 6/2026. https://bnews.vn/gia-dau-giam-manh-nhat-ke-tu-thang-6-2026/446204.html
+- [49] American Chemistry Council: December 2026 Year-End Outlook. https://www.americanchemistry.com/chemistry-in-america-industry-innovation-impact/news-trends/blog-post/2026/december-2026-year-end-outlook-resilience-amid-disruption
+- [50] Your Europe (EU): Registering chemicals under REACH, FAQ. https://europa.eu/youreurope/business/product-requirements/chemicals/registering-chemicals-reach/faq/index_en.htm
+- [51] Health and Safety Authority (Ireland): REACH registration. https://hsa.ie/your_industry/chemicals/legislation_enforcement/reach/registration/
+- [52] Cefic: Facts and Figures, growth and competitiveness. https://cefic.org/facts-and-figures-of-the-european-chemical-industry/growth-and-competitiveness/
+- [53] FTI Consulting: European Chemical Industry, From Structural Stress to Strategic Reset (4/2026). https://www.fticonsulting.com/germany/-/media/files/insights/reports/2026/apr/european-chemical-industry.pdf
+- [54] U.S. Bureau of Labor Statistics: Industries at a Glance, Chemical Manufacturing. https://www.bls.gov/iag/tgs/iag325.htm
+- [55] Bộ Công Thương: Đẩy mạnh tuyên truyền, phổ biến các quy định trong lĩnh vực hóa chất. https://moit.gov.vn/tin-tuc/day-manh-tuyen-truyen-pho-bien-cac-quy-dinh-trong-linh-vuc-hoa-chat.html
+- [56] Tạp chí Kinh tế Tài chính: Vinachem đạt vượt mức cao các chỉ tiêu kinh doanh. https://tapchikinhtetaichinh.vn/vinachem-dat-vuot-muc-cao-cac-chi-tieu-kinh-doanh-don-luc-thuc-hien-muc-tieu-tang-truong-2-con-so-156909.html
+- [57] Cefic: Chemical Trends Report Q2 2025. https://cefic.org/resources/cefic-chemical-trends-report-q2-2025/
