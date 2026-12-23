@@ -1,0 +1,69 @@
+# Nguồn trích dẫn
+
+Số trong ngoặc vuông ở các file tham chiếu trỏ về danh sách này.
+
+- [U] Umbrex. https://umbrex.com
+- [1] Báo Thế giới và Việt Nam: Việt Nam là nền kinh tế số tăng trưởng nhanh nhất Đông Nam Á (e-Conomy SEA 2026). https://baoquocte.vn/viet-nam-la-nen-kinh-te-so-tang-truong-nhanh-nhat-dong-nam-a-465017.html
+- [2] VietnamPlus: Vietnam digital economy to reach 49 billion USD in 2026. https://en.vietnamplus.vn/vietnams-digital-economy-to-reach-49-billion-usd-in-2026-fastest-growing-in-southeast-asia-post354926.vnp
+- [3] Vietnam Briefing: Vietnam digital economy 2026. https://www.vietnam-briefing.com/news/vietnam-digital-economy-2026.html/
+- [4] Advertising Vietnam: Báo cáo e-Conomy SEA 2026, Việt Nam dẫn đầu khu vực về gắn kết với AI. https://advertisingvietnam.com/article/bao-cao-e-conomy-sea-2026-viet-nam-but-pha-tro-thanh-nen-kinh-te-so-tang-truong-nhanh-nhat-dong-nam
+- [5] Brands Vietnam: Metric, báo cáo toàn cảnh thị trường sàn bán lẻ trực tuyến quý III/2026. https://www.brandsvietnam.com/congdong/topic/metric-bao-cao-toan-canh-thi-truong-san-ban-le-truc-tuyen-quy-iii-2026-du-bao-quy-iv-2026
+- [6] Người Quan Sát: Thương mại điện tử Việt Nam đạt gần 292.000 tỷ đồng sau 6 tháng. https://nguoiquansat.vn/bo-tui-gan-292-000-ty-dong-sau-6-thang-thuong-mai-dien-tu-viet-nam-tang-toc-ngoai-suc-tuong-tuong-306108.html
+- [7] Brands Vietnam: Metric công bố báo cáo thị trường thương mại điện tử Việt Nam 2025. https://www.brandsvietnam.com/congdong/topic/metric-chinh-thuc-cong-bo-bao-cao-thi-truong-thuong-mai-dien-tu-viet-nam-2025
+- [8] Brands Vietnam: YouNet ECI, báo cáo toàn cảnh thương mại điện tử Việt Nam nửa đầu 2026. https://www.brandsvietnam.com/congdong/topic/bao-cao-toan-canh-tmdt-viet-nam-h1-2026-tmdt-tang-truong-chi-19-nguoi-tieu-dung-chi-tieu-than-trong
+- [9] VnEconomy: Giá trị thanh toán không dùng tiền mặt năm 2025 gấp khoảng 28 lần GDP. https://vneconomy.vn/gia-tri-thanh-toan-khong-dung-tien-mat-nam-2025-gap-khoang-28-lan-gdp.htm
+- [10] VietTimes: Người Việt thực hiện 25 tỷ giao dịch không dùng tiền mặt. https://viettimes.vn/het-bo-ngo-voi-ma-qr-nguoi-viet-thuc-hien-25-ty-giao-dich-khong-dung-tien-mat-post200861.html
+- [11] Báo Đấu thầu: 3 tháng đầu năm, thanh toán qua mã QR tăng 52,4% giá trị. https://baodauthau.vn/3-thang-dau-nam-thanh-toan-qua-qr-code-tang-524-gia-tri-post198193.html
+- [12] Báo Thanh tra: Tỷ lệ người dân có tài khoản ngân hàng đạt gần 89%. https://thanhtra.com.vn/tai-chinh-701717FFD/ty-le-nguoi-dan-co-tai-khoan-ngan-hang-dat-gan-89-thanh-toan-so-ngan-hang-but-pha-manh-49ad318e5.html
+- [13] Cục Thống kê: Tỷ trọng giá trị tăng thêm của kinh tế số trong GDP giai đoạn 2021-2025. https://www.nso.gov.vn/tin-tuc-thong-ke/2026/01/thong-cao-bao-chi-ty-trong-gia-tri-tang-them-cua-kinh-te-so-trong-gdp-grdp-giai-doan-2021-2025/
+- [14] VCCI: Yêu cầu thống nhất chỉ tiêu đo lường kinh tế số trong GDP. https://www.vcci.com.vn/news/pho-thu-tuong-ho-quoc-dung-yeu-cau-thong-nhat-chi-tieu-do-luong-kinh-te-so-trong-gdp
+- [15] VTC News: Kinh tế số, động lực tăng trưởng mới. https://vtcnews.vn/kinh-te-so-dong-luc-tang-truong-moi-ar1037154.html
+- [16] DataReportal: Digital 2027 Vietnam. https://datareportal.com/reports/digital-2027-vietnam
+- [17] The Leader: VNG báo lãi hơn 1.000 tỷ đồng từ đầu năm. https://theleader.vn/vng-bao-lai-hon-1000-ty-dong-tu-dau-nam-d48382.html
+- [18] Diễn đàn Doanh nghiệp: Động lực nào thúc đẩy lợi nhuận VNG tăng 148%. https://diendandoanhnghiep.vn/dong-luc-nao-thuc-day-loi-nhuan-vng-tang-148-10186859.html
+- [19] CafeF: 14 triệu người Việt nhắn tin Zalo bằng giọng nói. https://cafef.vn/14-trieu-nguoi-viet-nhan-tin-zalo-theo-cach-nay-188261103191718802.chn
+- [20] VietTimes: Zalo, ứng dụng nắm dữ liệu gần 80 triệu người dùng. https://viettimes.vn/ai-dung-sau-zalo-ung-dung-nam-du-lieu-gan-80-trieu-nguoi-dung-post193124.html
+- [21] MoMo: Thông cáo báo chí Better Choice Awards 2026. https://www.momo.vn/tin-tuc/thong-cao-bao-chi/momo-co-cu-an-ba-tai-better-choice-awards-2026-9073
+- [22] VnEconomy: Vốn đầu tư mạo hiểm vào startup Việt tăng mạnh, AI trở thành tâm điểm. https://vneconomy.vn/techconnect/von-dau-tu-mao-hiem-vao-startup-viet-tang-manh-ai-tro-thanh-tam-diem.htm
+- [23] VCCI, Báo Đầu tư: Thị trường khởi nghiệp Việt Nam vào giai đoạn tái cơ cấu. https://www.vcci.com.vn/tin-tuc/thi-truong-khoi-nghiep-viet-nam-vao-giai-doan-tai-co-cau
+- [24] Diễn đàn Doanh nghiệp: Startup Việt, nút thắt không chỉ nằm ở dòng vốn. https://diendandoanhnghiep.vn/startup-viet-nut-that-khong-chi-nam-o-dong-von-10189043.html
+- [25] LuatVietnam: Luật Bảo vệ dữ liệu cá nhân mới nhất và văn bản hướng dẫn. https://luatvietnam.vn/linh-vuc-khac/luat-bao-ve-du-lieu-ca-nhan-moi-nhat-va-van-ban-huong-dan-883-106497-article.html
+- [26] Duane Morris Vietnam: The first Law on Artificial Intelligence, what you must know. https://blogs.duanemorris.com/vietnam/2026/03/03/vietnam-the-first-law-on-artificial-intelligence-what-you-must-know/
+- [27] RedMonk: DORA 2025, State of AI-assisted Software Development. https://redmonk.com/rstephens/2025/12/18/dora2025/
+- [28] DORA: State of AI-assisted Software Development 2025. https://dora.dev/research/2025/dora-report/
+- [29] The Motley Fool: 3M Q4 2025 earnings call transcript. https://www.fool.com/earnings/call-transcripts/2026/01/20/3m-mmm-q4-2025-earnings-call-transcript/
+- [30] David Skok, For Entrepreneurs: SaaS Metrics 2.0, Detailed Definitions. https://www.forentrepreneurs.com/saas-metrics-2-definitions-2/
+- [31] Pendo: Feature adoption benchmarking. https://www.pendo.io/pendo-blog/feature-adoption-benchmarking/
+- [32] Amplitude: The Product Benchmark Report 2025. https://info.amplitude.com/rs/138-CDN-550/images/the-product-benchmark-report.pdf
+- [33] Mixpanel: Monthly active users and stickiness benchmarks. https://mixpanel.com/blog/mau/
+- [34] MeasuringU: The Product-Market Fit item. https://measuringu.com/product-market-fit-item/
+- [35] Intercom, Sean McBride: RICE, simple prioritization for product managers. https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers
+- [36] W3C: Web Content Accessibility Guidelines (WCAG) 2.2. https://www.w3.org/TR/WCAG22/
+- [37] Lenny Rachitsky, Casey Winters: What is good retention. https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29
+- [38] MeasuringU: 5 ways to interpret a SUS score. https://measuringu.com/interpret-sus-score/
+- [39] Schwaber, Sutherland: The 2020 Scrum Guide. https://scrumguides.org/scrum-guide.html
+- [40] Digital Applied: SaaS marketing statistics 2026, dẫn khảo sát Benchmarkit. https://www.digitalapplied.com/blog/saas-marketing-statistics-2026-data-points-trends
+- [41] Gerald van Belle: Statistical Rules of Thumb, chương Sample Size. http://vanbelle.org/chapters/webchapter2.pdf
+- [42] Kohavi, Deng, Vermeer: A/B Testing Intuition Busters, KDD 2022. https://exp-platform.com/abtestingintuitionbusters/
+- [43] VnExpress International: IT industry suffers from lack of high-level talent. https://e.vnexpress.net/news/tech/tech-news/it-industry-suffers-from-lack-of-high-level-talent-surfeit-of-entry-level-coders-5067869.html
+- [44] Trung tâm WTO và Hội nhập: Nền kinh tế số Đông Nam Á hướng tới quy mô 368 tỷ USD trong năm 2026. https://trungtamwto.vn/tin-tuc/33835-nen-kinh-te-so-dong-nam-a-huong-toi-quy-mo-368-ty-usd-trong-nam-2026
+- [45] Agility at Scale: WSJF, Weighted Shortest Job First. https://agility-at-scale.com/safe/lpm/wsjf-weighted-shortest-job-first/
+- [46] Euronext Corporate Solutions: EU Omnibus Directive, CSRD and CSDDD. https://www.corporatesolutions.euronext.com/blog/eu-omnibus-directive-csrd-csddd
+- [47] Usercentrics: EU AI Act high-risk delay and Article 50 transparency. https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/
+- [48] VietnamPlus: Zalo có 81,3 triệu người dùng hằng tháng. https://www.vietnamplus.vn/zalo-co-813-trieu-nguoi-dung-hang-thang-post1127226.vnp
+- [49] Doanh nghiệp Hội nhập: TikTok Shop vượt Shopee về doanh số dịp Tết Bính Ngọ 2026. https://doanhnghiephoinhap.vn/tiktok-shop-vuot-shopee-ve-doanh-so-dip-tet-binh-ngo-2026-128033.html
+- [50] VnEconomy: Google, nền kinh tế số Việt Nam dự kiến đạt 39 tỷ USD vào năm 2025. https://vneconomy.vn/google-nen-kinh-te-so-viet-nam-du-kien-dat-39-ty-usd-vao-nam-2025.htm
+- [51] ISPMA: Software Product Management Body of Knowledge, SPM Framework. https://ispma.org/bok/
+- [52] Pragmatic Institute: Pragmatic Framework Definitions. https://www.pragmaticinstitute.com/wp-content/uploads/2020/08/Pragmatic_Framework_Defintitions_1812.2.pdf
+- [53] Castellion, Markham: New product failure rates, influence of argumentum ad populum and self-interest, Journal of Product Innovation Management 30(5). https://doi.org/10.1111/j.1540-5885.2012.01009.x
+- [54] Google: The Site Reliability Workbook, Implementing SLOs. https://sre.google/workbook/implementing-slos/
+- [55] Baymard Institute: Cart abandonment rate statistics. https://baymard.com/lists/cart-abandonment-rate
+- [56] Userpilot: SaaS Product Metrics Benchmark Report. https://userpilot.com/saas-product-metrics/
+- [57] Chargebee: What is SaaS Quick Ratio. https://chargebee.com/resources/glossaries/what-is-saas-quick-ratio
+- [58] Android Developers: Android vitals. https://developer.android.com/topic/performance/vitals
+- [59] web.dev: Web Vitals. https://web.dev/articles/vitals
+- [60] Silicon Valley Product Group: The Product Operating Model, an introduction. https://www.svpg.com/the-product-operating-model-an-introduction/
+- [61] Zheng và cộng sự: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena, 2023. https://arxiv.org/abs/2306.05685
+- [62] EY Việt Nam: Bản tin pháp luật tháng 7/2025, Luật Bảo vệ dữ liệu cá nhân. https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/legal-alert-july-2025-personal-data-protection-law-vn.pdf
+- [63] Ngân hàng Nhà nước Việt Nam: Triển khai thi hành Luật Bảo vệ dữ liệu cá nhân. https://sbv.gov.vn/en/w/triển-khai-thi-hành-luật-bảo-vệ-dữ-liệu-cá-nhân-1
+- [64] Green Software Foundation: Software Carbon Intensity Specification. https://sci.greensoftware.foundation/
