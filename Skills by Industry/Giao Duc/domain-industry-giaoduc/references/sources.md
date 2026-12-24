@@ -1,0 +1,85 @@
+# Nguồn của mã [n]
+
+Mỗi file PT đã có sẵn danh sách nguồn riêng ở cuối; file này dùng khi cần tra toàn bộ. Số thứ tự trùng với Phụ lục D của ebook. Số liệu chốt ở 12/2026.
+
+**Mức kiểm tra.** Khi rà soát tháng 12/2026, 15 nguồn không có ghi chú phía sau (không tính Umbrex) đã được mở lại và đối chiếu với bài gốc. Nguồn ghi "chưa mở lại bài gốc" lấy từ vòng nghiên cứu ban đầu: tra lại trước khi dùng cho tài liệu công khai hoặc quyết định tốn tiền.
+
+- [1] [VnExpress: Điểm trung bình thi tốt nghiệp trung học phổ thông 2026 ở 12 môn](https://vnexpress.net/diem-trung-binh-thi-tot-nghiep-thpt-2026-o-12-mon-thi-chi-tiet-nhat-5091845.html)
+- [2] [Sài Gòn Giải Phóng: Công bố phổ điểm thi tốt nghiệp 2025, Toán trung bình 4,78](https://www.sggp.org.vn/cong-bo-pho-diem-cac-mon-thi-tot-nghiep-thpt-2025-mon-toan-co-diem-trung-binh-478-post803849.html) · chưa mở lại bài gốc
+- [3] [Afamily: Tỷ lệ trúng tuyển đại học bằng học bạ giảm từ 40% xuống 29,9%](https://afamily.vn/ty-le-thi-sinh-trung-tuyen-dai-hoc-bang-hoc-ba-giam-tu-40-xuong-299-236261216153408739.chn)
+- [4] [Umbrex](https://umbrex.com)
+- [5] [Báo Chính phủ: Phổ điểm trung học phổ thông 2026 có sự phân hóa cao](https://baochinhphu.vn/gstskh-nguyen-dinh-duc-pho-diem-thpt-2026-co-su-phan-hoa-cao-va-phan-anh-sat-hon-nang-luc-thuc-chat-cua-thi-sinh-102260701001626677.htm) · chưa mở lại bài gốc
+- [6] [Sài Gòn Giải Phóng: Công bố PISA 2025, gần 60% học sinh chưa đạt mức đọc hiểu cơ bản](https://www.sggp.org.vn/cong-bo-pisa-2025-gan-60-hoc-sinh-viet-nam-duoc-khao-sat-chua-dat-muc-doc-hieu-co-ban-post870741.html)
+- [7] [Phụ nữ Việt Nam: PISA 2025, học sinh Việt Nam chăm học, kiên trì](https://phunuvietnam.vn/pisa-2025-hoc-sinh-viet-nam-cham-hoc-kien-tri-thich-ung-nhanh-voi-cong-nghe-238260908201443326.htm) · chưa mở lại bài gốc
+- [8] [Tuổi Trẻ: Hàng chục ngàn sinh viên bỏ học đại học mỗi năm](https://tuoitre.vn/hang-chuc-ngan-sinh-vien-bo-hoc-dai-hoc-moi-nam-100261017173633846.htm)
+- [9] [LuatVietnam: Thông tư 89/2026/TT-BGDĐT về đánh giá học sinh](https://luatvietnam.vn/giao-duc/thong-tu-89-2026-tt-bgddt-sua-doi-quy-dinh-danh-gia-hoc-sinh-tieu-hoc-va-trung-hoc-451705-d1.html)
+- [10] [Thư viện Pháp luật: Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15](https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx?tab=1) · chưa mở lại bài gốc
+- [11] [LuatVietnam: Thông tư 95/2026/TT-BGDĐT về tuyển sinh](https://luatvietnam.vn/giao-duc/thong-tu-95-2026-tt-bgddt-quy-dinh-moi-ve-tuyen-sinh-va-dao-tao-nganh-giao-duc-456116-d1.html)
+- [12] [CafeF: Miễn học phí công lập toàn quốc](https://cafef.vn/mien-hoc-phi-cong-lap-toan-quoc-dau-moc-lich-su-cua-nganh-giao-duc-nam-2025-188260102082844625.chn) · chưa mở lại bài gốc
+- [13] [Thư viện Pháp luật: Thống kê giáo dục và đào tạo năm học 2025-2026](https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/thong-tin-huu-ich/116698/thong-ke-tinh-hinh-giao-duc-va-dao-tao-nam-hoc-2025-2026)
+- [14] [Báo Lâm Đồng: Khắc phục tình trạng thừa, thiếu giáo viên trên cả nước](https://baolamdong.vn/khac-phuc-tinh-trang-thua-thieu-giao-vien-tren-ca-nuoc-466383.html) · chỉ thấy đoạn trích
+- [15] [Nguyễn Trí Hiển: Vietnam EdTech Report 2026](https://www.nguyentrihien.com/2026/02/vietnam-edtech-elearning-report-2026.html) · chưa mở lại bài gốc
+- [16] [Vantage Branding: EdTech branding Vietnam](https://vantagebranding.com.sg/feeds/blog/edtech-branding-vietnam) · chưa mở lại bài gốc
+- [17] [Giáo dục Việt Nam: Dự kiến giảm 50,5% số cơ sở giáo dục sau sắp xếp](https://giaoduc.net.vn/bo-giao-duc-va-dao-tao-ca-nuoc-du-kien-giam-505-so-co-so-giao-duc-sau-sap-xep-post262421.gd)
+- [18] [Công Thương: Năm học mới, kỳ vọng chuyển biến mạnh mẽ](https://congthuong.vn/nam-hoc-moi-ky-vong-chuyen-bien-manh-me-thuc-chat-hon-471677.html) · chưa mở lại bài gốc
+- [19] [Giáo dục Thủ đô: Chiến lược phát triển giáo dục đại học 2026-2035](https://giaoducthudo.giaoducthoidai.vn/thu-tuong-chinh-phu-ban-hanh-chien-luoc-phat-trien-giao-duc-dai-hoc-222544.html)
+- [20] [Cục Thống kê: Kết quả Khảo sát mức sống dân cư năm 2024](https://www.nso.gov.vn/tin-tuc-thong-ke/2025/05/thong-cao-bao-chi-ket-qua-khao-sat-muc-song-dan-cu-nam-2024/)
+- [21] [VietnamPlus: Năm 2026 chi ngân sách cho giáo dục dự kiến tăng 134.000 tỷ đồng](https://www.vietnamplus.vn/nam-2026-tong-chi-ngan-sach-cho-giao-duc-du-kien-tang-them-134000-ty-dong-post1057464.vnp) · chưa mở lại bài gốc
+- [22] [Phân tích phổ điểm kỳ thi tốt nghiệp trung học phổ thông 2026 (dẫn GS Nguyễn Đình Đức)](https://thcsquangtrung.baoloc.edu.vn/chi-tiet-tin-tuc/?param=pho-diem-ky-thi-tot-nghiep-thpt-nam-2026-a45c13ac-79ef-424a-b896-b72624f1520d) · chưa mở lại bài gốc
+- [23] [Thiếu niên Tiền phong: Các trường công bố chỉ tiêu lớp 10 Hà Nội 2026](https://thieunien.vn/ca-c-truo-ng-cong-bo-chi-tieu-lo-p-10-ha-no-i-tbd67102.html) · chưa mở lại bài gốc
+- [24] [Báo Lâm Đồng: Chỉ tiêu tuyển sinh lớp 10 công lập Hà Nội 2026](https://baolamdong.vn/chi-tiet-chi-tieu-tuyen-sinh-vao-10-cua-cac-truong-cong-lap-tai-ha-noi-nam-2026-436123.html) · chưa mở lại bài gốc
+- [25] [CafeF: Nhìn lại kỳ thi vào lớp 10 năm 2026 tại Hà Nội và Thành phố Hồ Chí Minh](https://cafef.vn/nhin-lai-ky-thi-vao-lop-10-nam-2026-tai-ha-noi-va-tphcm-gan-280000-thi-sinh-va-nhieu-con-so-biet-noi-khac-188260603112405248.chn) · chưa mở lại bài gốc
+- [26] [Công Luận: Thi vào lớp 10 công lập 2026, áp lực và xu hướng học nghề](https://congluan.vn/thi-vao-lop-10-cong-lap-2026-ap-luc-don-dinh-xu-huong-re-huong-hoc-nghe-lan-rong-post345026.html) · chưa mở lại bài gốc
+- [27] [Giáo dục Thủ đô: Cập nhật 116 ngành đào tạo tiến sĩ](https://giaoducthudo.giaoducthoidai.vn/bo-gd-dt-cap-nhat-116-nganh-dao-tao-tien-si-quy-mo-ngay-mot-mo-rong-225666.html) · chưa mở lại bài gốc
+- [28] [Tuổi Trẻ: Năm 2025 đào tạo nghề 2,2 triệu người, 80% tốt nghiệp có việc làm](https://tuoitre.vn/nam-2025-dao-tao-giao-duc-nghe-nghiep-2-2-trieu-nguoi-80-hoc-vien-tot-nghiep-co-viec-lam-20251212145108669.htm) · chưa mở lại bài gốc
+- [29] [VietnamPlus: Giáo dục nghề nghiệp, thị trường khát lao động, trường khó tuyển sinh](https://www.vietnamplus.vn/giao-duc-nghe-nghiep-thi-truong-khat-lao-dong-truong-van-kho-tuyen-sinh-post1105287.vnp) · chưa mở lại bài gốc
+- [30] [Đại Đoàn Kết: Gỡ điểm nghẽn tuyển sinh trong giáo dục nghề nghiệp](https://daidoanket.vn/go-diem-nghen-tuyen-sinh-trong-giao-duc-nghe-nghiep.html) · chưa mở lại bài gốc
+- [31] [Công dân và Khuyến học: Sinh viên Việt Nam tại Mỹ lập kỷ lục mới](https://congdankhuyenhoc.vn/du-hoc-my-giam-suc-hut-sinh-vien-viet-nam-van-lap-ky-luc-moi-179261117095621542.htm) · chưa mở lại bài gốc
+- [32] [VBPO: EdTech là gì, quy mô thị trường EdTech Việt Nam](https://vbpo.com.vn/edtech-la-gi/) · chưa mở lại bài gốc
+- [33] [Vietnam Investment Review: Vietnam M&A July 2025, Galaxy Education](https://vir.com.vn/vietnam-sees-786-million-in-july-ma-across-key-sectors-134657.html) · chưa mở lại bài gốc
+- [34] [Duolingo: Thư gửi cổ đông quý III/2026](https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067)
+- [35] [FPT: Kết quả kinh doanh năm 2025](https://fpt.com/en/news/fpts-profit-before-tax-of-vnd-13039-billion-representing-yoy-growth-of-178)
+- [36] [Người Quan Sát: VCBS chỉ ra mảng giáo dục FPT tăng trưởng âm 4 quý liên tiếp](https://nguoiquansat.vn/vcbs-chi-ra-van-de-tai-fpt-mang-cong-nghe-giam-toc-giao-duc-tang-truong-am-4-quy-lien-tiep-325843.html) · chưa mở lại bài gốc
+- [37] [Giáo dục Việt Nam: Quy mô người học và tài chính Trường Đại học Hoa Sen](https://giaoduc.net.vn/5-nam-gan-day-quy-mo-nguoi-hoc-cua-truong-dai-hoc-hoa-sen-co-bien-dong-nhe-post255927.gd)
+- [38] [Người Đưa Tin: Lợi nhuận quý IV/2025 của SED giảm 97%](https://www.nguoiduatin.vn/loi-nhuan-quy-iv-2025-cua-sed-boc-hoi-97-doanh-thu-giam-hon-nua-204260209152829587.htm)
+- [39] [NMQuan: Kết quả kinh doanh quý III/2026](https://nmquan.vn/data/ket-qua-kinh-doanh/quy-3-2026) · chưa mở lại bài gốc
+- [40] [Pháp luật Việt Nam: Fahasa quý III/2026](https://doanhnhan.baophapluat.vn/fahasa-fhs-loi-nhuan-fahasa-tang-28-trong-quy-iii-2026-hang-ton-kho-tien-sat-1-100-ty-dong.md) · chỉ thấy đoạn trích
+- [41] [Pháp luật (Tuổi Trẻ): Quốc hội thông qua 3 luật giáo dục](https://tuoitre.vn/plo/quoc-hoi-thong-qua-3-luat-giao-duc-khong-cap-bang-thcs-tu-2026-mien-hoc-phi-cong-lap-post886169.html) · chưa mở lại bài gốc
+- [42] [Giáo dục Thủ đô: Chính sách giáo dục có hiệu lực từ tháng 1/2026](https://giaoducthudo.giaoducthoidai.vn/chinh-sach-giao-duc-co-hieu-luc-tu-thang-1-nam-2026-197364.html) · chưa mở lại bài gốc
+- [43] [EY Việt Nam: Nghị định 356/2025/NĐ-CP về bảo vệ dữ liệu cá nhân](https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/nghi-dinh-so-356-2025-nd-cp-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-thi-hanh-luat-bao-ve-du-lieu-ca-nhan) · chưa mở lại bài gốc
+- [44] [Thư viện Pháp luật: Quy định mới về dạy thêm, học thêm trong nhà trường từ 15/5/2026](https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/109579/quy-dinh-moi-ve-day-them-hoc-them-trong-nha-truong-tu-15-5-2026) · chưa mở lại bài gốc
+- [45] [Dân trí: Sửa đổi Thông tư 29 về dạy thêm, học thêm](https://dantri.com.vn/giao-duc/bo-gddt-sua-doi-thong-tu-29-ve-day-them-hoc-them-20260318092136457.htm) · chưa mở lại bài gốc
+- [46] [Báo Chính phủ: Một bộ sách giáo khoa thống nhất từ năm học 2026-2027](https://baochinhphu.vn/ket-noi-tri-thuc-voi-cuoc-song-la-sach-giao-khoa-thong-nhat-toan-quoc-tu-nam-hoc-20262027-10225122622052997.htm) · chưa mở lại bài gốc
+- [47] [CafeF: Dự kiến từ 2027 thi tốt nghiệp trên máy tính tại nơi đủ điều kiện](https://cafef.vn/du-kien-tu-2027-thi-tot-nghiep-thpt-tren-may-tinh-tai-noi-du-dieu-kien-188260728222950833.chn) · chưa mở lại bài gốc
+- [48] [Giáo dục Việt Nam: Cả nước có bao nhiêu giáo viên mầm non, phổ thông](https://giaoduc.net.vn/ca-nuoc-co-bao-nhieu-giao-vien-mam-non-pho-thong-post262522.gd) · chỉ thấy đoạn trích
+- [49] [Thanh tra: Cả nước thiếu hơn 100 nghìn giáo viên](https://thanhtra.com.vn/giao-duc-A6BAEB6CD/ca-nuoc-thieu-hon-100-nghin-giao-vien-ab6de7c97.html) · chưa mở lại bài gốc
+- [50] [Thư viện Pháp luật: Tổng hợp điểm trung bình thi tốt nghiệp 2026 tất cả các môn](https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/tong-hop-diem-trung-binh-thi-tot-nghiep-thpt-2026-tat-ca-cac-mon-diem-trung-binh-cac-mon-thi-tot-ng-661377-277494.html) · chưa mở lại bài gốc
+- [51] [Công an Đà Nẵng: Tỷ lệ đỗ tốt nghiệp trung học phổ thông 2026 đạt 97,31%](https://cadn.com.vn/da-nang-ty-le-do-tot-nghiep-thpt-nam-2026-dat-9731-post344202.html) · chưa mở lại bài gốc
+- [52] [Education Endowment Foundation: One to one tuition](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/one-to-one-tuition) · chưa mở lại bài gốc
+- [53] [Education Endowment Foundation: Small group tuition](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/small-group-tuition) · chưa mở lại bài gốc
+- [54] [Thư viện Pháp luật: Số lượng thí sinh đăng ký thi tốt nghiệp 2026 theo môn](https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/cong-bo-so-luong-thi-sinh-dang-ky-thi-tot-nghiep-thpt-2026-theo-mon-day-du-chi-tiet-nhu-the-nao-100055-267368.html) · chưa mở lại bài gốc
+- [55] [Pháp luật (Tuổi Trẻ): Hơn 56% thí sinh dưới điểm trung bình môn Toán 2025](https://tuoitre.vn/plo/soc-voi-pho-diem-toan-thi-tot-nghiep-thpt-nam-2025-hon-56-thi-sinh-duoi-diem-trung-binh-post860506.html) · chưa mở lại bài gốc
+- [56] [VietNamNet: Khoảng 70% thí sinh Việt Nam đạt IELTS 5.5-7.0](https://vietnamnet.vn/khoang-70-thi-sinh-viet-nam-thi-ielts-dat-muc-diem-5-5-7-0-2436724.html) · chưa mở lại bài gốc
+- [57] [Pháp luật (Tuổi Trẻ): Khảo sát mức sống dân cư 2024, học thêm chiếm 21,4% chi giáo dục](https://tuoitre.vn/plo/nam-2024-thu-nhap-binh-quan-cua-nguoi-viet-tang-manh-dat-54-trieu-dong-post850420.html) · chưa mở lại bài gốc
+- [58] [Đời sống Pháp luật: Nhóm ngành có đông thí sinh nhập học nhất năm 2026](https://doisongphapluat.com.vn/khong-phai-cong-nghe-thong-tin-day-moi-la-nhom-nganh-co-dong-thi-sinh-nhap-hoc-nhat-nam-2026-a740866.html) · chưa mở lại bài gốc
+- [59] [An ninh Thủ đô: Nhóm ngành đào tạo đại học chiếm số lượng nhập học áp đảo 2026](https://anninhthudo.vn/nhom-nganh-dao-tao-dai-hoc-nao-chiem-so-luong-nhap-hoc-ap-dao-ky-tuyen-sinh-2026-post680655.antd) · chưa mở lại bài gốc
+- [60] [Vietnam.vn: Những thay đổi quan trọng trong tuyển sinh đại học 2027](https://www.vietnam.vn/nhung-thay-doi-quan-trong-trong-tuyen-sinh-dai-hoc-2027) · chưa mở lại bài gốc
+- [61] [VOV: Xét học bạ giảm 10,1 điểm, đại học siết phương thức tuyển sinh](http://vov.vn/xa-hoi/xet-hoc-ba-giam-101-diem-dai-hoc-siet-phuong-thuc-tuyen-sinh-post1359146.vov) · chưa mở lại bài gốc
+- [62] [VNIS Education: Vietnamese students in the US, Open Doors 2026](https://vnis.education/en/united-states/studyportals-us-study-interest-up-40-after-midterms/) · chưa mở lại bài gốc
+- [63] [Hiệp hội Tư vấn viên Học đường Hoa Kỳ: Tỷ lệ học sinh trên tư vấn viên 2024-2025](https://www.schoolcounselor.org/getmedia/62807f33-a020-4c4f-ac6f-bf284803fd97/pr_ratios-24-25.pdf) · chưa mở lại bài gốc
+- [64] [UNICEF Việt Nam: Khảo sát sức khỏe tâm thần vị thành niên quốc gia](https://www.unicef.org/vietnam/press-releases/children-adolescents-parents-and-teachers-viet-nam-require-skills-and-resources) · chưa mở lại bài gốc
+- [65] [Education Week: School psychologists and counselors ratio](https://www.edweek.org/leadership/data-does-your-state-have-enough-school-psychologists-and-counselors/2022/03) · chưa mở lại bài gốc
+- [66] [Đại học Tôn Đức Thắng: Công khai mức độ đáp ứng Chuẩn cơ sở giáo dục đại học 2025](https://tdtu.edu.vn/cong-khai-thong-tin/muc-do-dap-ung-chuan-co-so-giao-duc-dai-hoc) · chưa mở lại bài gốc
+- [67] [Dân Việt: Cả nước còn thiếu hơn 100.000 giáo viên](https://danviet.vn/bo-truong-hoang-minh-son-ca-nuoc-con-thieu-hon-100000-giao-vien-d1460890.html) · chưa mở lại bài gốc
+- [68] [Báo Mới: Than thiếu giáo viên nhưng còn hơn 40.000 biên chế chưa tuyển](https://baomoi.com/than-thieu-giao-vien-nhung-ca-nuoc-con-hon-40-000-bien-che-chua-tuyen-dung-c55680592.epi) · chưa mở lại bài gốc
+- [69] [Văn Hóa: Giáo dục AI đại trà từ năm học 2026-2027](https://baovanhoa.vn/doi-song/giao-duc-ai-dai-tra-tu-nam-hoc-20262027-257693.html) · chưa mở lại bài gốc
+- [70] [Afamily: Nguyên nhân thiếu 104.500 giáo viên](https://afamily.vn/bo-truong-bo-gddt-neu-nguyen-nhan-thieu-104500-giao-vien-236260920144943244.chn)
+- [71] [DealStreetAsia: KKR, EQuest và Phú Mỹ Hưng](https://www.dealstreetasia.com/stories/kkr-equest-phu-my-hung-489590) · chưa mở lại bài gốc
+- [72] [EY Việt Nam: Nghị định 330 về xử phạt vi phạm dữ liệu cá nhân](https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-decree-330-providing-sanctions-for-personal-data-protection.pdf) · chưa mở lại bài gốc
+- [73] [Tiền Phong: Tuyển sinh đại học, học bạ giảm hơn 10%](https://tienphong.vn/tuyen-sinh-dai-hoc-hoc-ba-giam-hon-10-nganh-nao-dang-hut-thi-sinh-post1903495.tpo) · chưa mở lại bài gốc
+- [74] [Giáo dục Việt Nam: Tỷ lệ thôi học theo Chuẩn cơ sở giáo dục đại học (Thông tư 01/2024)](https://giaoduc.net.vn/truong-dai-hoc-kho-khong-che-ty-le-thoi-hoc-duoi-10-15-vi-nam-ngoai-kha-nang-post245003.gd) · chưa mở lại bài gốc
+- [75] [Higher Ed Dive: Persistence rate, National Student Clearinghouse 2026](https://www.highereddive.com/news/persistence-rate-tops-77-the-highest-level-in-a-decade-report-finds/823706/) · chưa mở lại bài gốc
+- [76] [VOH: Tỷ lệ tốt nghiệp đúng hạn tại các trường đại học](https://voh.com.vn/doi-song/tram-tin-chieu-1810-giao-duc-y-te-chuyen-bien-moi-khanh-hoa-xu-phat-42-nguoi-nuoc-ngoai-vi-pham-xuat-nhap-canh-674161.html) · chưa mở lại bài gốc
+- [77] [Chính sách Cuộc sống: Giáo dục đại học năm học 2025-2026](https://chinhsachcuocsong.vnanet.vn/nam-hoc-2025-2026-giao-duc-dai-hoc-va-dao-tao-nhan-luc-chien-luoc-co-chuyen-bien-ro-net/94965.html) · chưa mở lại bài gốc
+- [78] [HTV: Mục tiêu tuyển sinh giáo dục nghề nghiệp năm 2027](https://htv.vn/bo-gd-dt-dat-muc-tieu-tuyen-sinh-giao-duc-nghe-nghiep-tang-4-lan-trong-nam-2027-22226120512340982.htm) · chưa mở lại bài gốc
+- [79] [The Chronicle of Higher Education: Rethinking low completion rates in MOOCs](https://www.chronicle.com/blogs/wiredcampus/rethinking-low-completion-rates-in-moocs) · chưa mở lại bài gốc
