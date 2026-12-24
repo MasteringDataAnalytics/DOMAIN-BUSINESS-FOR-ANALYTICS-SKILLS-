@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Công cụ tính chỉ số phân tích dữ liệu ngành Thương mại điện tử (skill domain-industry-thuongmaidientu).
+"""Công cụ tính chỉ số phân tích dữ liệu phòng Thương mại điện tử (skill domain-department-ecommerce).
 
 Cách dùng:
   python3 scripts/ecom_metrics.py list                 # liệt kê lệnh kèm ví dụ đầu vào

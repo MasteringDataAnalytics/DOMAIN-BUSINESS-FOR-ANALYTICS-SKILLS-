@@ -1,4 +1,4 @@
-# Bảng tra 40 phân tích ngành thương mại điện tử
+# Bảng tra 40 phân tích phòng Thương mại điện tử
 
 Tìm theo câu hỏi kinh doanh, rồi mở `references/pt/PTnn.md`. Câu hỏi là một hiện tượng cần tìm nguyên nhân thì xem `diagnosis.md` trước.
 
